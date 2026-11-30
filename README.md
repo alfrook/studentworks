@@ -1,4 +1,4 @@
-# ForestHill Student Painters website
+# Student Works Painting website
 
 A fast website made of plain HTML, CSS, JavaScript and SVG drawings. It has no frameworks, no paid services, no API keys and no map tiles.
 

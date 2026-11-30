@@ -1,384 +1,1796 @@
-<!doctype html>
-<html lang="en-CA" class="no-js">
+<!DOCTYPE html>
+<html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>ForestHill Student Painters · Professional Painting in Forest Hill, Toronto</title>
-  <meta name="description" content="Student-powered painting, professional results. Exterior and interior painting, doors, decks and fences in Forest Hill and surrounding areas of Toronto. Book a free quote: 647-388-8488.">
-  <link rel="canonical" href="https://alfrook.github.io/studentworks/">
-  <meta property="og:type" content="website">
-  <meta property="og:site_name" content="ForestHill Student Painters">
-  <meta property="og:title" content="ForestHill Student Painters · Professional Painting in Forest Hill">
-  <meta property="og:description" content="Student-powered painting, professional results. Exteriors, interiors, doors, decks and fences in Forest Hill, Toronto. Book a free quote.">
-  <meta property="og:url" content="https://alfrook.github.io/studentworks/">
-  <meta property="og:image" content="https://alfrook.github.io/studentworks/images/og-image-1200.jpg">
-  <meta property="og:image:width" content="1200">
-  <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="A navy house with white trim in Forest Hill, with the ForestHill Student Painters logo.">
-  <meta property="og:locale" content="en_CA">
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="theme-color" content="#ffffff">
-  <link rel="icon" href="favicon.svg" type="image/svg+xml">
-  <link rel="apple-touch-icon" href="apple-touch-icon.png">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400..700&family=Montserrat:wght@400..700&family=Playfair+Display:ital,wght@0,700;1,700;1,800&display=swap">
-  <link rel="stylesheet" href="css/styles.css">
-  <link rel="stylesheet" href="css/home.css">
-  <link rel="stylesheet" href="css/site.css">
-  <script type="module" src="js/reveal.js"></script>
-  <link rel="preload" as="image" href="images/logo-fhsp.png">
-  <script>document.documentElement.className = "js";</script>
-  <script type="module" src="js/story.js"></script>
-  <script type="module" src="js/book.js"></script>
-  <script type="module" src="js/reviews.js"></script>
-  <!-- FILM: the story plays this video (instead of the drawings) while "use" is true. It plays on its own, no scrolling.
-       hold: seconds the logo shows before the film starts. rate: playback speed (1 = normal; the video is about 14 s).
-       end: seconds on the last shot before it zooms back out to the logo.
-       scrub: how many screens of scrolling it takes to go through the whole film once it has ended (more = slower).
-       duration: the film's length in seconds (a fallback; the real length is read from the file).
-       Set "use" to false to go back to the drawn, scroll-driven story (that one has words; the film is just the film). -->
-  <script type="application/json" id="film-data">
-  { "use": true, "src": "images/film/film.mp4", "duration": 6.9, "scrub": 6, "hold": 0.4, "rate": 1, "end": 0.15 }
-  </script>
-  <script>/* decide the film layout before anything is drawn, so the page doesn't jump when the script loads */
-    try { if (!matchMedia("(prefers-reduced-motion: reduce)").matches && JSON.parse(document.getElementById("film-data").textContent).use) document.documentElement.classList.add("film-on"); } catch (e) {}</script>
-  <!-- STORY-DATA:START --><script type="application/json" id="story-data">{"beats":[{"key":"siding","scene":"house","label":"Exteriors","colour":"Deep navy, white trim","hex":"#1f3557","hex2":"#f7f7f5","caption":"Washed, scraped and primed. Two coats of blue, then crisp white trim."},{"key":"door","scene":"house","label":"Doors","colour":"Sunflower yellow","hex":"#efb11d","caption":"The first thing your guests see."},{"key":"garage","scene":"house","label":"Garage doors","colour":"Black","hex":"#1f2021","caption":"Every panel edge cut in by hand."},{"key":"walls","scene":"kitchen","label":"Interiors","colour":"Bright white","hex":"#fbfbf9","caption":"Dated beige walls, made bright white.","hex2":"#ffffff","before":"#cdbb94","before2":"#b59d72"},{"key":"fence","scene":"house","label":"Fences","colour":"Cedar stain","hex":"#9a6b43","caption":"Stained on both sides, top to bottom."},{"key":"deck","scene":"house","label":"Decks and balconies","colour":"Rich walnut stain","hex":"#7a3f1d","hex2":"#141414","caption":"We pressure wash decks.","preps":[{"key":"deckwash","label":"Pressure washed","colour":"Raw wood","hex":"#a8865d"},{"key":"decksand","label":"Sanded","colour":"Smooth bare cedar","hex":"#dcbb8e"}],"before":"#77826f","stages":["Weathered","Pressure washed","Sanded","Stained"],"alsoPaint":["balcony"]}],"house":{"viewBox":[-838.1,-353.0,1788.7,1267.0],"wipes":{"fence":{"bbox":[-100.1,140.5,903.4,789.0],"travel":1230.5},"siding":{"bbox":[-449.1,-276.0,343.5,482.0],"travel":1057.9},"door":{"bbox":[-236.1,148.8,-179.6,266.0],"travel":97.5},"garage":{"bbox":[-272.5,285.0,-91.3,478.0],"travel":248.8},"deckwash":{"bbox":[30.6,211.0,575.6,562.0],"travel":667.8},"decksand":{"bbox":[30.6,211.0,575.6,562.0],"travel":667.8},"deck":{"bbox":[28.9,211.0,577.3,562.0],"travel":671.2},"balcony":{"bbox":[97.3,176.5,312.3,414.0],"travel":298.1}},"anchors":{"fence":[614.9,575.0],"siding":[-199.2,145.0],"kitchen":[-99.6,257.5],"door":[-207.8,210.0],"garage":[-181.9,381.0],"deck":[303.1,381.0],"balcony":[203.5,262.5]}},"kitchen":{"viewBox":[-386.8,-222.0,1050.7,828.0],"wipes":{"walls":{"bbox":[-350.4,-184.0,627.5,364.0],"travel":1169.7}},"anchors":{"walls":[311.8,60.0]}}}</script><!-- STORY-DATA:END -->
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "HousePainter",
-    "name": "ForestHill Student Painters",
-    "slogan": "Student-Powered Painting. Professional Results.",
-    "url": "https://alfrook.github.io/studentworks/",
-    "logo": "https://alfrook.github.io/studentworks/images/logo-fhsp.png",
-    "image": "https://alfrook.github.io/studentworks/images/og-image-1200.jpg",
-    "telephone": "+1-647-388-8488",
-    "email": "paintwithfrook@gmail.com",
-    "description": "Student-run house painting in Forest Hill, Toronto: exterior siding and trim, front and garage doors, interior walls and trim, decks and fences.",
-    "founder": { "@type": "Person", "name": "Alexander Frook" },
-    "areaServed": [{ "@type": "Place", "name": "Forest Hill, Toronto" }, { "@type": "Place", "name": "Lawrence Park, Toronto" }, { "@type": "Place", "name": "Deer Park, Toronto" }, { "@type": "Place", "name": "Casa Loma, Toronto" }, { "@type": "Place", "name": "Yorkville, Toronto" }, { "@type": "Place", "name": "Rosedale, Toronto" }, { "@type": "Place", "name": "Leaside, Toronto" }, { "@type": "Place", "name": "Midtown Toronto, Toronto" }],
-    "knowsAbout": ["Exterior painting", "Interior painting", "Door painting", "Deck staining", "Fence staining", "Pressure washing"],
-    "hasOfferCatalog": { "@type": "OfferCatalog", "name": "Painting services", "itemListElement": [
-      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Exterior painting" } },
-      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Door painting" } },
-      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Interior painting" } },
-      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Deck and fence staining" } }
-    ] }
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Student Works Painting</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@125,700;125,800;125,900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --paper: #FFFFFF;
+    --soft: #F3F3F1;
+    --ink: #121417;
+    --muted: #5B6168;
+    --red: #E52027;
+    --red-dark: #A50309;
+    --charcoal: #2E2E2E;
+    --navy: #0A0A0A;
+    --line: #DADBD8;
+    color-scheme: light;
+    box-sizing: border-box;
+    padding-top: env(safe-area-inset-top, 0px);
+    padding-bottom: env(safe-area-inset-bottom, 0px);
   }
-  </script>
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --paper: #101214; --soft: #171A1D; --ink: #F1F2F2; --muted: #A3A9AF; --line: #2B3035;
+      color-scheme: dark;
+    }
+  }
+  :root[data-theme="dark"] {
+    --paper: #101214; --soft: #171A1D; --ink: #F1F2F2; --muted: #A3A9AF; --line: #2B3035;
+    color-scheme: dark;
+  }
+  html { scroll-padding-top: calc(env(safe-area-inset-top, 0px) + 64px); scroll-behavior: smooth; }
+  *, *::before, *::after { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--paper); color: var(--ink);
+    font-family: "Be Vietnam Pro", system-ui, -apple-system, "Segoe UI", sans-serif;
+    font-size: 17px; line-height: 1.6;
+  }
+  
+  h1, h2, h3 { font-family: "Be Vietnam Pro", "Arial Black", system-ui, sans-serif; margin: 0; line-height: 1.02; letter-spacing: -0.02em; }
+  p { margin: 0 0 1em; max-width: 62ch; }
+  a { color: inherit; }
+  :focus-visible { outline: 3px solid var(--red); outline-offset: 3px; }
+
+  .wrap { width: min(1120px, 100% - 40px); margin-inline: auto; }
+  section { padding: 88px 0; }
+  h2 { font-size: clamp(2.1rem, 6vw, 3.4rem); font-weight: 900; margin-bottom: 18px; }
+  .lede { color: var(--muted); font-size: 1.15rem; }
+  .ph { border-bottom: 1.5px dashed var(--red); }
+
+  /* header */
+  header.bar { position: sticky; top: calc(env(safe-area-inset-top, 0px) + 12px); z-index: 50; color: #fff; margin-bottom: -80px; pointer-events: none; }
+  .bar .wrap { display: flex; align-items: center; justify-content: space-between; gap: 14px; height: 68px; background: var(--red); border: 1px solid rgba(255,255,255,.2); border-radius: 999px; padding: 0 8px 0 18px; box-shadow: 0 8px 30px rgba(0,0,0,.25); pointer-events: auto; }
+  .brand { font-family: "Be Vietnam Pro", sans-serif; font-weight: 900; font-size: 1.15rem; letter-spacing: -0.01em; text-decoration: none; white-space: nowrap; display: flex; align-items: center; gap: 10px; }
+  .brand .logo { height: 48px; width: auto; display: block; }
+  .logo-fallback { font-family: "Be Vietnam Pro", sans-serif; font-weight: 900; }
+  .bar nav { display: none; gap: 28px; font-weight: 600; font-size: 0.98rem; }
+  .bar nav a { text-decoration: none; opacity: 0.85; }
+  .bar nav a:hover { opacity: 1; }
+  @media (min-width: 760px) { .bar nav { display: flex; } }
+
+  .btn { display: inline-block; background: var(--red); color: #fff; font-family: "Be Vietnam Pro", sans-serif; font-weight: 700; font-size: 1rem; padding: 14px 26px; border-radius: 999px; text-decoration: none; border: 2px solid var(--red); cursor: pointer; }
+  .btn:hover { filter: brightness(1.08); }
+  .bar .btn { background: var(--navy); border-color: var(--navy); }
+  .btn.small { padding: 10px 20px; font-size: 0.92rem; border-radius: 999px; }
+  .btn.ghost { background: transparent; border-color: #fff; color: #fff; }
+
+  /* hero: swap the background-image line for a real photo */
+  .hero {
+    position: relative; min-height: min(88vh, 760px); display: flex; flex-direction: column; justify-content: flex-end; color: #fff; text-align: center;
+    background:
+      linear-gradient(180deg, rgba(0,0,0,.05) 0%, rgba(0,0,0,.12) 35%, rgba(0,0,0,.88) 100%),
+      url("hero-roller.jpg") center 34% / cover no-repeat,
+      #1b1b1b;
+    }
+  .hero { overflow: hidden; }
+  .hero-inner { flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: flex-end; padding: 140px 20px 40px; }
+  .pill { display: inline-block; border: 1px solid rgba(255,255,255,.35); background: rgba(255,255,255,.08); border-radius: 999px; padding: 6px 16px; font-family: "Be Vietnam Pro", sans-serif; font-weight: 700; font-size: .85rem; margin-bottom: 22px; }
+  .stats { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px 48px; margin-top: 44px; }
+  .stats b { display: block; font-family: "Be Vietnam Pro", sans-serif; font-weight: 900; font-size: 2.2rem; line-height: 1; }
+  .stats span { font-size: .85rem; opacity: .85; }
+  .hero h1 { font-size: clamp(2.9rem, 11vw, 7.5rem); font-weight: 900; text-shadow: 0 2px 24px rgba(0,0,0,.35); }
+  .hero h1 span { display: block; }
+  .hero p { margin: 22px auto 0; font-size: 1.2rem; max-width: 46ch; opacity: .92; }
+  .hero .actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin-top: 30px; }
+
+  /* process */
+  .process { background: var(--soft); }
+  .steps { display: grid; gap: 20px; margin-top: 32px; }
+  @media (min-width: 820px) { .steps { grid-template-columns: repeat(3, 1fr); } }
+  .step { background: var(--paper); border: 1px solid var(--line); border-radius: 16px; overflow: hidden; }
+  .step .shot { aspect-ratio: 4 / 3; background: repeating-linear-gradient(135deg, #cfd2d0 0 14px, #dcdedc 14px 28px); display: grid; place-items: center; color: #6b7177; font-weight: 600; font-size: .85rem; }
+  .step .shot.has-img { background: none; }
+  .step .shot img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .step .body { padding: 20px 22px 24px; position: relative; }
+  .step .num { position: absolute; top: -20px; left: 22px; width: 40px; height: 40px; border-radius: 50%; background: var(--red); color: #fff; display: grid; place-items: center; font-family: "Be Vietnam Pro", sans-serif; font-weight: 900; }
+  .step h3 { font-size: 1.4rem; font-weight: 900; margin: 10px 0 6px; }
+  .step p { margin: 0; color: var(--muted); font-size: 1rem; }
+
+  /* partner */
+  .partner { background: var(--soft); padding: 72px 0; }
+  .partner-grid { display: grid; gap: 32px; align-items: center; }
+  @media (min-width: 820px) { .partner-grid { grid-template-columns: 340px 1fr; gap: 64px; } }
+  .partner-logo { background: #0B2C6B; border-radius: 16px; overflow: hidden; min-height: 170px; display: grid; place-items: center; color: #fff; font-size: 1.6rem; font-weight: 800; }
+  .partner-logo .logo { width: 100%; height: auto; display: block; }
+
+  /* jobs: paint-chip cards */
+  .jobs { display: grid; gap: 20px; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); margin-top: 32px; }
+  .job { background: var(--paper); border: 1px solid var(--line); border-radius: 16px; overflow: hidden; display: flex; flex-direction: column; }
+  .job .photo { aspect-ratio: 4 / 5; overflow: hidden; display: flex; align-items: center; justify-content: center; color: rgba(0,0,0,.35); font-size: .85rem; font-weight: 600; }
+  .job .photo img { width:100%; height:100%; object-fit:cover; display:block; }
+  .job .photo.dk { color: rgba(255,255,255,.55); }
+  .job .label { padding: 14px 16px 16px; border-top: 6px solid var(--red); }
+  .job .chipname { font-family: "Be Vietnam Pro", sans-serif; font-weight: 700; font-size: .8rem; color: var(--muted); margin-bottom: 4px; }
+  .job h3 { font-size: 1.15rem; font-weight: 800; margin-bottom: 4px; }
+  .job p { margin: 0; font-size: .95rem; color: var(--muted); line-height: 1.4; }
+  .note { margin-top: 22px; font-size: .92rem; color: var(--muted); }
+
+  /* crew */
+  .crew-bg { background: var(--soft); }
+  .crew { display: grid; gap: 20px; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); margin-top: 32px; }
+  .member .portrait { aspect-ratio: 1 / 1; background: repeating-linear-gradient(135deg, #cfd2d0 0 14px, #dcdedc 14px 28px); display: grid; place-items: center; color: #6b7177; font-size: .85rem; font-weight: 600; }
+  .member h3 { font-size: 1.15rem; font-weight: 800; margin-top: 12px; }
+  .member p { margin: 2px 0 0; color: var(--muted); font-size: .95rem; }
+
+  /* about */
+  .about-grid { display: grid; gap: 40px; }
+  @media (min-width: 820px) { .about-grid { grid-template-columns: 1.1fr 1fr; gap: 72px; align-items: center; } }
+  .photo-box { aspect-ratio: 4 / 5; background: repeating-linear-gradient(135deg, #cfd2d0 0 14px, #dcdedc 14px 28px); display: grid; place-items: center; color: #6b7177; font-weight: 600; font-size: .9rem; text-align: center; padding: 20px; }
+  .promise { border-left: 6px solid var(--red); padding-left: 18px; margin-top: 28px; font-family: "Be Vietnam Pro", sans-serif; font-weight: 900; font-size: 1.7rem; line-height: 1.1; }
+
+  /* reviews */
+  .reviews { display: grid; gap: 20px; margin-top: 32px; }
+  @media (min-width: 820px) { .reviews { grid-template-columns: repeat(3, 1fr); } }
+  .review { margin: 0; background: var(--soft); border-radius: 16px; padding: 28px; border-top: 6px solid var(--red); }
+  .review blockquote { margin: 0 0 18px; font-size: 1.05rem; }
+  .review figcaption { font-family: "Be Vietnam Pro", sans-serif; font-weight: 800; }
+
+  /* book */
+  .book { background: var(--navy); color: #fff; }
+  .book .lede { color: rgba(255,255,255,.8); }
+  .book-grid { display: grid; gap: 40px; }
+  @media (min-width: 820px) { .book-grid { grid-template-columns: 1fr 1fr; gap: 72px; } }
+  .field { margin-bottom: 16px; }
+  label { display: block; font-weight: 600; font-size: .95rem; margin-bottom: 6px; }
+  input, select, textarea { width: 100%; font: inherit; color: #121417; background: #fff; border: 2px solid transparent; border-radius: 2px; padding: 13px 14px; }
+  textarea { min-height: 100px; resize: vertical; }
+  .status { margin-top: 14px; min-height: 1.4em; font-size: .95rem; color: rgba(255,255,255,.85); }
+  .direct { margin-top: 20px; }
+  .direct a { font-weight: 600; }
+
+  footer { background: #000000; color: #C8D0DC; padding: 28px 0 40px; font-size: .92rem; }
+
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+  /* everything centered */
+  section, .hero { text-align: center; }
+  section p, .hero p, .lede { margin-left: auto; margin-right: auto; }
+  .steps, .jobs, .crew, .reviews { justify-items: stretch; }
+  .jobs { grid-template-columns: repeat(auto-fit, minmax(230px, 260px)); justify-content: center; }
+  .crew { grid-template-columns: repeat(auto-fit, minmax(200px, 230px)); justify-content: center; }
+  .step .body, .job .label, .review { text-align: center; }
+  .step .num { left: 50%; margin-left: -20px; }
+  .job .label { border-top-width: 6px; }
+  .promise { border-left: 0; padding-left: 0; display: inline-block; border-top: 6px solid var(--red); padding-top: 14px; }
+  .partner-grid, .about-grid, .book-grid { grid-template-columns: 1fr !important; justify-items: center; gap: 28px; }
+  .partner-logo { width: min(340px, 100%); }
+  .about .photo-box, .photo-box { width: min(360px, 100%); }
+  .book-grid > div { width: min(560px, 100%); }
+  form { text-align: left; }
+  .stats, .hero .actions { justify-content: center; }
+
+  /* partner + about layouts (not centered) */
+  .partner { text-align: left; }
+  .partner p, .partner .lede { margin-left: 0; margin-right: 0; }
+  .partner-top { display: grid; gap: 28px; align-items: start; }
+  @media (min-width: 820px) { .partner-top { grid-template-columns: minmax(300px, 460px) 1fr; gap: 56px; } .partner-copy { text-align: right; } .partner-copy p { margin-left: auto; } }
+  .partner .partner-logo { width: 100%; max-width: 460px; min-height: 0; background: #0B2C6B; border-radius: 16px; overflow: hidden; display: block; }
+  .partner .partner-logo .logo { width: 100%; height: auto; display: block; }
+  .products { display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); margin-top: 40px; }
+  .products article { background: var(--paper); border: 1px solid var(--line); border-radius: 16px; padding: 20px; border-top: 6px solid var(--red); }
+  .products h3 { font-size: 1.1rem; font-weight: 800; margin-bottom: 2px; }
+  .products span { display: block; font-size: .8rem; font-weight: 700; color: var(--red); margin-bottom: 10px; }
+  .products p { margin: 0; font-size: .95rem; color: var(--muted); line-height: 1.45; }
+  .partner .fine { margin: 18px 0 0; font-size: .85rem; color: var(--muted); }
+
+  #about { text-align: left; }
+  #about p { margin-left: 0; margin-right: 0; }
+  #about .about-grid { grid-template-columns: 1fr !important; justify-items: stretch; gap: 32px; align-items: center; }
+  @media (min-width: 820px) { #about .about-grid { grid-template-columns: 1fr 1.1fr !important; gap: 56px; } }
+  .about-photo { width: 100%; height: auto; border-radius: 16px; display: block; }
+  #about .promise { display: block; border-top: 0; border-left: 6px solid var(--red); padding: 4px 0 4px 18px; }
+  .slider { position: relative; max-width: 760px; margin: 32px auto 0; }
+  .track { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; border-radius: 16px; border: 1px solid var(--line); background: var(--paper); }
+  .track::-webkit-scrollbar { display: none; }
+  .slide { flex: 0 0 100%; scroll-snap-align: start; }
+  .shots { display: grid; gap: 4px; background: #000; }
+  .shots.n2 { grid-template-columns: 1fr 1fr; }
+  .shots figure { margin: 0; position: relative; aspect-ratio: 4 / 5; }
+  .shots.n1 figure { aspect-ratio: 4 / 3; width: 100%; }
+  .shots.n1 { display: block; }
+  .shots img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .shots figcaption { position: absolute; left: 10px; top: 10px; background: var(--red); color: #fff; font-weight: 800; font-size: .8rem; letter-spacing: .04em; text-transform: uppercase; padding: 5px 10px; border-radius: 999px; }
+  .slide .label { padding: 16px 18px 20px; border-top: 6px solid var(--red); text-align: center; }
+  .slide .chipname { font-weight: 700; font-size: .8rem; color: var(--muted); margin-bottom: 4px; }
+  .slide h3 { font-size: 1.25rem; font-weight: 800; margin-bottom: 4px; }
+  .slide p { margin: 0; color: var(--muted); }
+  .sl-btn { position: absolute; top: 40%; z-index: 2; width: 44px; height: 44px; border-radius: 50%; border: 0; background: var(--red); color: #fff; font-size: 1.8rem; line-height: 1; cursor: pointer; box-shadow: 0 2px 10px rgba(0,0,0,.35); }
+  .sl-btn.prev { left: 10px; } .sl-btn.next { right: 10px; }
+  .dots { display: flex; justify-content: center; gap: 8px; margin-top: 16px; }
+  .dots button { width: 10px; height: 10px; border-radius: 50%; border: 0; padding: 0; background: #c9c9c6; cursor: pointer; }
+  .dots button.on { background: var(--red); width: 26px; border-radius: 999px; }
+  .book { background: #0A0A0A; border-top: 6px solid var(--red); }
+  .kicker { display: inline-block; background: var(--red); color: #fff; font-weight: 800; font-size: .78rem; letter-spacing: .08em; text-transform: uppercase; padding: 6px 14px; border-radius: 999px; margin-bottom: 14px; }
+  .perks { list-style: none; padding: 0; margin: 22px 0; display: grid; gap: 12px; text-align: left; }
+  .perks li { display: flex; align-items: center; gap: 12px; font-weight: 600; }
+  .perks b { flex: 0 0 30px; height: 30px; border-radius: 50%; background: var(--red); color: #fff; display: grid; place-items: center; font-size: .9rem; }
+  .callnow { display: block; margin-top: 8px; padding: 18px 20px; border: 2px solid var(--red); border-radius: 16px; color: #fff; text-decoration: none; text-align: center; }
+  .callnow span { display: block; font-size: .9rem; opacity: .85; }
+  .callnow strong { display: block; font-size: 1.9rem; font-weight: 800; letter-spacing: .01em; margin-top: 2px; }
+  .callnow:hover { background: var(--red); }
+  .card-form { background: #fff; color: #111; border-radius: 20px; padding: 26px 22px; box-shadow: 0 18px 50px rgba(0,0,0,.45); border-top: 6px solid var(--red); text-align: left; }
+  .card-form h3 { font-size: 1.4rem; font-weight: 800; margin: 0 0 16px; text-align: center; }
+  .card-form label { color: #111; font-weight: 700; }
+  .card-form input, .card-form select, .card-form textarea { border: 2px solid #d8d8d4; border-radius: 8px; background: #fafaf8; }
+  .card-form input:focus, .card-form select:focus, .card-form textarea:focus { outline: none; border-color: var(--red); }
+  .card-form .status { color: #333; text-align: center; }
+  .card-form .btn { width: 100%; }
+  .owner-bg { background: var(--soft); }
+  .owner-grid { display: grid; gap: 28px; justify-items: center; align-items: center; }
+  .owner-photo { width: min(340px, 86%); aspect-ratio: 1 / 1; border-radius: 20px; border: 4px solid var(--red); background: #fff; display: grid; place-items: center; text-align: center; color: #888; font-weight: 600; overflow: hidden; }
+  .owner-photo img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 30%; display: block; }
+  .owner-text { text-align: left; max-width: 560px; }
+  .owner-text h2 { margin-bottom: 4px; }
+  .owner-text .role { color: var(--red); font-weight: 800; margin: 0 0 16px; }
+  @media (min-width: 820px) { .owner-grid { grid-template-columns: 320px 1fr; gap: 56px; justify-items: start; } }
+  .owner-fig { margin: 0; width: min(340px, 86%); text-align: center; }
+  .owner-fig .owner-photo { width: 100%; }
+  .owner-fig figcaption { margin-top: 14px; }
+  .owner-fig figcaption b { display: block; font-weight: 800; font-size: 1.1rem; }
+  .owner-fig figcaption span { display: block; color: var(--muted); font-size: .98rem; line-height: 1.45; margin-top: 4px; }
+  @media (min-width: 820px) { .owner-grid { grid-template-columns: 340px 1fr; } }
+  /* ===== motion & polish ===== */
+  .progress { position: fixed; top: 0; left: 0; height: 3px; width: 100%; transform-origin: 0 50%; transform: scaleX(0); background: var(--red); z-index: 100; pointer-events: none; }
+  header.bar .wrap { transition: transform .45s cubic-bezier(.2,.7,.2,1), box-shadow .45s, background .45s, height .45s; }
+  header.bar.scrolled .wrap { height: 58px; transform: scale(.975); box-shadow: 0 10px 40px rgba(0,0,0,.35); background: var(--red); }
+  header.bar.scrolled .brand .logo { height: 40px; transition: height .45s; }
+
+  /* hero entrance */
+  .fx .hero h1 span { opacity: 0; transform: translateY(40px); filter: blur(10px); animation: heroIn 1s cubic-bezier(.2,.7,.2,1) forwards; }
+  .fx .hero h1 span:nth-child(2) { animation-delay: .18s; }
+  .fx .hero p, .fx .hero .actions, .fx .hero .stats { opacity: 0; transform: translateY(24px); animation: heroIn .9s cubic-bezier(.2,.7,.2,1) forwards; }
+  .fx .hero p { animation-delay: .42s; } .fx .hero .actions { animation-delay: .56s; } .fx .hero .stats { animation-delay: .7s; }
+  @keyframes heroIn { to { opacity: 1; transform: none; filter: none; } }
+
+  /* scroll reveal */
+  .fx .rv { opacity: 0; transform: translateY(34px) scale(.985); filter: blur(6px); transition: opacity .9s cubic-bezier(.2,.7,.2,1), transform .9s cubic-bezier(.2,.7,.2,1), filter .9s cubic-bezier(.2,.7,.2,1); transition-delay: var(--d, 0s); will-change: opacity, transform; }
+  .fx .rv.in { opacity: 1; transform: none; filter: none; }
+
+  /* buttons: lift + light sweep */
+  .btn { position: relative; overflow: hidden; transition: transform .25s cubic-bezier(.2,.7,.2,1), box-shadow .25s, filter .25s; }
+  .btn::after { content: ""; position: absolute; inset: 0; background: linear-gradient(110deg, transparent 30%, rgba(255,255,255,.38) 50%, transparent 70%); transform: translateX(-120%); transition: transform .7s; }
+  .btn:hover { transform: translateY(-2px); box-shadow: 0 10px 28px rgba(229,32,39,.45); filter: none; }
+  .btn:hover::after { transform: translateX(120%); }
+  .btn:active { transform: translateY(0) scale(.98); }
+
+  /* cards: lift + glow */
+  .step, .products article, .review, .member { transition: transform .35s cubic-bezier(.2,.7,.2,1), box-shadow .35s; }
+  .step:hover, .products article:hover, .review:hover { transform: translateY(-6px); box-shadow: 0 18px 44px rgba(0,0,0,.14); }
+  .products article:hover { border-top-color: var(--red-dark); }
+
+  /* slider polish */
+  .track { box-shadow: 0 24px 60px rgba(0,0,0,.18); }
+  .shots img { transition: transform 1.4s cubic-bezier(.2,.7,.2,1); }
+  .slide:hover .shots img { transform: scale(1.05); }
+  .shots { overflow: hidden; }
+  .sl-btn { transition: transform .25s, background .25s; } .sl-btn:hover { transform: scale(1.1); background: var(--red-dark); }
+  .dots button { transition: width .35s cubic-bezier(.2,.7,.2,1), background .35s; }
+
+  /* owner photo: parallax + soft ring */
+  .owner-photo { box-shadow: 0 0 0 8px rgba(229,32,39,.12), 0 28px 60px rgba(0,0,0,.28); }
+  .owner-photo img, .about-photo { will-change: transform; }
+  .about-photo { box-shadow: 0 24px 60px rgba(0,0,0,.22); }
+
+  /* phone button glow */
+  .callnow { transition: background .3s, transform .3s, box-shadow .3s; animation: glow 3s ease-in-out infinite; }
+  .callnow:hover { transform: translateY(-3px); }
+  @keyframes glow { 0%,100% { box-shadow: 0 0 0 0 rgba(229,32,39,0); } 50% { box-shadow: 0 0 34px 2px rgba(229,32,39,.38); } }
+  .card-form { transition: transform .4s cubic-bezier(.2,.7,.2,1); }
+  input:focus, select:focus, textarea:focus { box-shadow: 0 0 0 4px rgba(229,32,39,.18); transition: box-shadow .25s, border-color .25s; }
+
+  /* headings: slightly tighter, gradient accent bar */
+  h2 { letter-spacing: -0.035em; }
+  .kicker { box-shadow: 0 6px 18px rgba(229,32,39,.35); }
+
+  @media (prefers-reduced-motion: reduce) {
+    .fx .rv, .fx .hero h1 span, .fx .hero p, .fx .hero .actions, .fx .hero .stats { opacity: 1 !important; transform: none !important; filter: none !important; animation: none !important; transition: none !important; }
+    .callnow { animation: none !important; }
+  }
+  /* ===== v2: partner strip, crew, booking ===== */
+  .partner.compact { padding: 44px 0 34px; text-align: left; }
+  .pt-row { display: flex; align-items: center; gap: 22px; flex-wrap: wrap; }
+  .pt-logo { width: 150px; flex: 0 0 150px; background: #0B2C6B; border-radius: 12px; overflow: hidden; }
+  .pt-logo .logo { width: 100%; display: block; }
+  .pt-copy { flex: 1 1 240px; }
+  .pt-copy p { margin: 8px 0 0; font-weight: 700; font-size: 1.15rem; max-width: none; }
+  .cans { margin-top: 26px; overflow: hidden; -webkit-mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent); mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent); }
+  .cans-track { display: flex; gap: 14px; width: max-content; animation: cans 38s linear infinite; }
+  .cans-track img { height: 150px; width: auto; background: #fff; border-radius: 14px; padding: 8px; box-shadow: 0 8px 24px rgba(0,0,0,.12); }
+  @keyframes cans { to { transform: translateX(-50%); } }
+  .partner.compact .fine { margin-top: 14px; }
+
+  .crew { grid-template-columns: repeat(auto-fit, minmax(150px, 190px)); gap: 22px 18px; }
+  .member .portrait { border-radius: 16px; color: #8b9096; background: linear-gradient(160deg, #e6e7e5, #d4d6d3); }
+  .member h3 { font-size: 1.02rem; }
+  .member p { font-size: .88rem; }
+  .member:not(.join):hover .portrait { transform: translateY(-4px); box-shadow: 0 14px 30px rgba(0,0,0,.18); }
+  .member .portrait { transition: transform .35s cubic-bezier(.2,.7,.2,1), box-shadow .35s; }
+  a.member.join { text-decoration: none; color: inherit; display: block; }
+  a.member.join .portrait { background: var(--red); color: #fff; font-size: 3rem; font-weight: 900; }
+  a.member.join:hover .portrait { transform: translateY(-4px); box-shadow: 0 16px 36px rgba(229,32,39,.45); }
+  a.member.join .arrow { display: inline-block; transition: transform .3s; }
+  a.member.join:hover .arrow { transform: translateX(8px); }
+  a.member.join h3 { color: var(--red); }
+
+  .book { position: relative; overflow: hidden; padding: 104px 0; }
+  .book .wrap { position: relative; z-index: 1; }
+  .book-glow { position: absolute; inset: -20%; z-index: 0; background: radial-gradient(40% 40% at 18% 20%, rgba(229,32,39,.42), transparent 70%), radial-gradient(35% 35% at 85% 80%, rgba(229,32,39,.28), transparent 70%); animation: drift 14s ease-in-out infinite alternate; }
+  @keyframes drift { to { transform: translate3d(3%, -3%, 0) scale(1.08); } }
+  .book h2 { color: #fff; font-size: clamp(2.3rem, 7vw, 3.8rem); }
+  .perks { gap: 14px; margin: 28px 0; }
+  .perks li { background: rgba(255,255,255,.06); border: 1px solid rgba(255,255,255,.12); border-radius: 16px; padding: 14px 16px; align-items: center; -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px); transition: transform .3s, background .3s; }
+  .perks li:hover { transform: translateX(6px); background: rgba(255,255,255,.1); }
+  .perks b { flex: 0 0 38px; height: 38px; font-size: 1.05rem; box-shadow: 0 0 0 5px rgba(229,32,39,.25); }
+  .perks strong { display: block; font-weight: 800; }
+  .perks span { display: block; font-size: .92rem; opacity: .75; }
+  .callnow { background: var(--red); border-color: var(--red); border-radius: 18px; padding: 20px; }
+  .callnow strong { font-size: 2.2rem; }
+  .callnow:hover { background: var(--red-dark); border-color: var(--red-dark); }
+  .card-form { border-radius: 24px; padding: 32px 26px; box-shadow: 0 30px 80px rgba(0,0,0,.55), 0 0 0 1px rgba(255,255,255,.06); }
+  .card-form h3 { font-size: 1.7rem; margin-bottom: 2px; }
+  .form-sub { text-align: center; color: #666; margin: 0 auto 20px; font-size: .95rem; }
+  .card-form .btn { width: 100%; padding: 17px 26px; font-size: 1.08rem; box-shadow: 0 10px 26px rgba(229,32,39,.4); }
+  .privacy { text-align: center; font-size: .82rem; color: #777; margin: 14px auto 0; }
+  #reviews { background: var(--paper); }
+  @media (prefers-reduced-motion: reduce) { .cans-track, .book-glow { animation: none !important; } }
+  @media (max-width: 600px) { .crew { grid-template-columns: repeat(2, 1fr); gap: 20px 14px; } }
+  /* ===== v3: black + red glow everywhere ===== */
+  :root, :root:not([data-theme="light"]) { --paper: #0A0A0A; --soft: #101010; --ink: #F4F4F2; --muted: #A9ADB2; --line: #262626; color-scheme: dark; }
+  body { background: #0A0A0A; color: var(--ink); }
+  section { position: relative; overflow: hidden; background: #0A0A0A; isolation: isolate; }
+  section::before { content: ""; position: absolute; inset: -25%; z-index: -1; pointer-events: none;
+    background: radial-gradient(38% 36% at 14% 18%, rgba(229,32,39,.34), transparent 70%), radial-gradient(32% 32% at 88% 82%, rgba(229,32,39,.22), transparent 70%);
+    animation: drift 16s ease-in-out infinite alternate; }
+  section:nth-of-type(even)::before { background: radial-gradient(36% 34% at 86% 16%, rgba(229,32,39,.32), transparent 70%), radial-gradient(34% 34% at 10% 86%, rgba(229,32,39,.2), transparent 70%); animation-duration: 19s; }
+  .book::before { display: none; }
+  .process, .partner, .crew-bg, .owner-bg, #reviews { background: #0A0A0A; }
+  section { border-top: 1px solid rgba(255,255,255,.06); }
+  .book { border-top: 6px solid var(--red); }
+  .lede { color: #B9BDC2; }
+  .step, .review, .track { background: rgba(255,255,255,.05); border-color: rgba(255,255,255,.12); -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px); }
+  .step:hover, .review:hover { box-shadow: 0 18px 44px rgba(229,32,39,.22); }
+  .step .shot { background: repeating-linear-gradient(135deg, #1b1b1b 0 14px, #232323 14px 28px); color: #777; }
+  .member .portrait { background: linear-gradient(160deg, #262626, #161616); color: #6d7176; border: 1px solid rgba(255,255,255,.08); }
+  .slide .label { background: transparent; }
+  .partner.compact { background: #0A0A0A; }
+  .cans-track img { box-shadow: 0 8px 28px rgba(229,32,39,.28); }
+  .owner-photo { background: #151515; box-shadow: 0 0 0 8px rgba(229,32,39,.18), 0 28px 70px rgba(229,32,39,.28); }
+  .sl-btn { box-shadow: 0 2px 14px rgba(229,32,39,.45); }
+  .dots button { background: #3a3a3a; }
+  .dots button.on { background: var(--red); }
+  .about-photo { box-shadow: 0 24px 60px rgba(229,32,39,.25); }
+  #about p { color: #D4D6D9; }
+  .promise { color: #fff; }
+  footer { border-top: 1px solid rgba(255,255,255,.08); }
+  .review { border-top: 6px solid var(--red); }
+  .cans-track { animation: cans 34s linear infinite; }
+  .cans-track img { height: 230px; width: auto; background: #fff; padding: 0; border-radius: 26px; margin-right: 22px; flex: none; filter: none; box-shadow: 0 18px 44px rgba(229,32,39,.30), 0 0 0 1px rgba(255,255,255,.10); }
+  @keyframes cans { to { transform: translateX(-25%); } }
+  .cans { padding: 18px 0 8px; }
+
+  /* project portfolios band */
+  .port { background: var(--red); padding: 56px 0; position: relative; z-index: 1; }
+  .port::before { display: none !important; }
+  .port-in { display: grid; gap: 28px; align-items: center; }
+  .port h2 { color: #fff; margin: 0; font-size: clamp(34px, 8vw, 46px); line-height: 1.02; text-transform: uppercase; letter-spacing: -.01em; }
+  .port-cards { display: grid; gap: 16px; grid-template-columns: 1fr; }
+  .port-card { position: relative; display: block; border-radius: 26px; overflow: hidden; aspect-ratio: 16 / 10; box-shadow: 0 14px 34px rgba(0,0,0,.28); transition: transform .35s ease, box-shadow .35s ease; }
+  .port-card img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform .6s ease; }
+  .port-card::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(0,0,0,0) 45%, rgba(0,0,0,.62)); }
+  .port-card span { position: absolute; left: 22px; bottom: 18px; z-index: 1; color: #fff; font-weight: 700; font-size: 22px; letter-spacing: -.01em; }
+  .port-ph { width: 100%; height: 100%; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 10px; background: radial-gradient(circle at 50% 35%, #3a3a3a, #111); }
+  .port-card, .port-card:hover { text-decoration: none; }
+  .port-ph small { color: rgba(255,255,255,.7); font-size: 13px; letter-spacing: .04em; margin-top: -6px; }
+  .port-card:hover { transform: translateY(-5px); box-shadow: 0 22px 44px rgba(0,0,0,.4); }
+  .port-card:hover img { transform: scale(1.06); }
+  @media (min-width: 900px) { .port-in { grid-template-columns: 290px 1fr; gap: 40px; } .port-cards { grid-template-columns: repeat(3, 1fr); } .port-card { aspect-ratio: 5 / 4; } .port-card span { font-size: 20px; } }
+
+  /* ===== v4: clean white + cool gradient ===== */
+  :root, :root:not([data-theme="light"]), :root[data-theme="dark"] { --paper:#fff; --soft:#F4F7FB; --ink:#0F141A; --muted:#566170; --line:#E2E8EF; color-scheme: light; }
+  body { background:#fff; color:var(--ink); }
+  section { background: linear-gradient(180deg,#ffffff 0%,#F2F6FB 100%); border-top: 0; }
+  section:nth-of-type(even) { background: linear-gradient(180deg,#F2F6FB 0%,#ffffff 100%); }
+  section::before { background: radial-gradient(40% 38% at 12% 16%, rgba(110,165,225,.20), transparent 70%), radial-gradient(34% 34% at 90% 84%, rgba(150,190,235,.18), transparent 70%); }
+  section:nth-of-type(even)::before { background: radial-gradient(38% 36% at 88% 14%, rgba(120,170,230,.18), transparent 70%), radial-gradient(34% 34% at 10% 88%, rgba(229,32,39,.05), transparent 70%); }
+  .process, .partner, .crew-bg, .owner-bg, #reviews, .partner.compact { background: transparent; }
+  .hero { background: linear-gradient(180deg, rgba(0,0,0,.05) 0%, rgba(0,0,0,.12) 35%, rgba(0,0,0,.82) 100%), url("hero-roller.jpg") center 34% / cover no-repeat, #1b1b1b; }
+  .hero::before { display: none; }
+  .lede { color: var(--muted); }
+  .hero .lede, .hero p { color: #fff; }
+  .step, .review, .track, .job { background:#fff; border: 1px solid var(--line); -webkit-backdrop-filter:none; backdrop-filter:none; box-shadow: 0 12px 34px rgba(30,60,100,.08); }
+  .step:hover, .review:hover { box-shadow: 0 18px 44px rgba(30,60,100,.14); }
+  .step .shot { background: repeating-linear-gradient(135deg,#eef2f7 0 14px,#e6ecf3 14px 28px); color:#8a95a3; }
+  .member .portrait { background: linear-gradient(160deg,#EEF3F9,#DFE8F2); color:#8a95a3; border:1px solid var(--line); }
+  .cans-track img { box-shadow: 0 12px 30px rgba(30,60,100,.14), 0 0 0 1px var(--line); }
+  .owner-photo { background:#fff; box-shadow: 0 0 0 8px rgba(229,32,39,.10), 0 26px 60px rgba(30,60,100,.20); }
+  .about-photo { box-shadow: 0 24px 60px rgba(30,60,100,.20); }
+  #about p { color: var(--muted); }
+  .promise { color: var(--ink); }
+  .dots button { background:#cdd6e0; }
+  .sl-btn { box-shadow: 0 4px 14px rgba(30,60,100,.25); }
+  .job .photo.dk { color: rgba(0,0,0,.4); }
+  .book { background: linear-gradient(180deg,#F2F6FB 0%,#E7EFF8 100%); color: var(--ink); border-top: 6px solid var(--red); }
+  .book-glow { background: radial-gradient(40% 40% at 18% 20%, rgba(110,165,225,.30), transparent 70%), radial-gradient(35% 35% at 85% 80%, rgba(229,32,39,.08), transparent 70%); }
+  .book h2 { color: var(--ink); }
+  .book .lede { color: var(--muted); }
+  .perks li { background:#fff; border:1px solid var(--line); box-shadow: 0 8px 24px rgba(30,60,100,.07); -webkit-backdrop-filter:none; backdrop-filter:none; }
+  .perks li:hover { background:#fff; }
+  .perks span { opacity: 1; color: var(--muted); }
+  .card-form { box-shadow: 0 24px 60px rgba(30,60,100,.16), 0 0 0 1px var(--line); }
+  .status { color: var(--muted); }
+  .callnow, .callnow strong, .callnow span { color:#fff; }
+  .direct, .direct a { color: var(--ink); }
+  footer { background:#F2F6FB; color: var(--muted); border-top: 1px solid var(--line); }
+  section.port, section.port:nth-of-type(even), section.port:nth-of-type(odd) { background: var(--red); }
+  .port h2 { color: #fff; }
+
+  /* ===== v9: cream theme + serif headings sitewide ===== */
+  :root, :root:not([data-theme="light"]), :root[data-theme="dark"] { --paper:#FFFFFF; --soft:#F5F5F7; --ink:#1D1D1F; --muted:#6E6E73; --line:#E5E5EA; color-scheme: light; }
+  body { background:#FFFFFF; color: var(--ink); }
+  section { background: linear-gradient(180deg,#FFFFFF 0%,#F5F5F7 100%); }
+  section:nth-of-type(even) { background: linear-gradient(180deg,#F5F5F7 0%,#FFFFFF 100%); }
+  section::before { background: radial-gradient(40% 38% at 12% 16%, rgba(255,255,255,0), transparent 70%), radial-gradient(34% 34% at 90% 84%, rgba(255,255,255,0), transparent 70%); }
+  section:nth-of-type(even)::before { background: radial-gradient(38% 36% at 88% 14%, rgba(255,255,255,0), transparent 70%), radial-gradient(34% 34% at 10% 88%, rgba(229,32,39,.04), transparent 70%); }
+  .process, .partner, .crew-bg, .owner-bg, #reviews, .partner.compact { background: transparent; }
+  section.port, section.port:nth-of-type(even), section.port:nth-of-type(odd) { background: var(--red); }
+  .step, .review, .track, .job { background:#FFFFFF; border:1px solid var(--line); box-shadow: 0 14px 36px rgba(0,0,0,.09); }
+  .step:hover, .review:hover { box-shadow: 0 20px 46px rgba(0,0,0,.16); }
+  .step .shot { background: repeating-linear-gradient(135deg,#f3e9dc 0 14px,#ecdfce 14px 28px); color:#9a8d7e; }
+  .member .portrait { background: linear-gradient(160deg,#F7EEE2,#EBDDCB); color:#9a8d7e; border:1px solid var(--line); }
+  .cans-track img { box-shadow: 0 12px 30px rgba(0,0,0,.16), 0 0 0 1px var(--line); }
+  .owner-photo { box-shadow: 0 0 0 8px rgba(229,32,39,.10), 0 26px 60px rgba(0,0,0,.24); }
+  .about-photo { box-shadow: 0 24px 60px rgba(0,0,0,.22); }
+  .dots button { background:#dccdb9; }
+  .sl-btn { box-shadow: 0 4px 14px rgba(0,0,0,.28); }
+  .book { background: linear-gradient(180deg,#F5F5F7 0%,#EDEDF0 100%); }
+  .book-glow { background: radial-gradient(40% 40% at 18% 20%, rgba(255,255,255,0), transparent 70%), radial-gradient(35% 35% at 85% 80%, rgba(229,32,39,.07), transparent 70%); }
+  .perks li { background:#FFFFFF; border:1px solid var(--line); box-shadow: 0 8px 24px rgba(0,0,0,.08); }
+  .card-form { background:#FFFFFF; box-shadow: 0 24px 60px rgba(0,0,0,.18), 0 0 0 1px var(--line); }
+  .card-form input, .card-form select, .card-form textarea { background:#fff; border-color:#e3d6c5; }
+  footer { background:#F5F5F7; color: var(--muted); border-top:1px solid var(--line); }
+
+  /* v12 bigger hero buttons, no stats */
+  .hero .actions { gap: 16px; margin-top: 36px; }
+  .hero .actions .btn { font-size: clamp(1.15rem, 4.6vw, 1.5rem); padding: 20px 38px; min-height: 64px; }
+  @media (min-width: 820px) { .hero .actions .btn { font-size: 1.5rem; padding: 24px 52px; min-height: 76px; } }
+
+  /* ===== v13: Behr-style flow ===== */
+  :root { --pad: clamp(72px, 12vw, 140px); }
+  section { padding-top: var(--pad); padding-bottom: var(--pad); }
+  .eyebrow { display:block; font-size:.95rem; font-weight:600; color:var(--ink); margin:0 0 14px; letter-spacing:0; text-align:left; }
+  section h2, .owner-text h2 { font-weight: 300; font-size: clamp(2.6rem, 8.2vw, 5.6rem); line-height: 1.02; letter-spacing: -.04em; text-align:left; margin:0 0 22px; color: var(--ink); }
+  section .lede { text-align:left; margin-left:0; max-width: 40ch; color: var(--muted); font-size: clamp(1.05rem,2.2vw,1.3rem); }
+  .wrap { max-width: 1240px; }
+  /* statement */
+  .statement { background:#fff !important; }
+  .statement p { font-size: clamp(2rem, 6.2vw, 4.4rem); font-weight: 300; line-height: 1.12; letter-spacing: -.035em; max-width: 18em; margin: 0 auto; text-align:center; color: var(--ink); }
+  /* process: hairline rows */
+  .process { background:#fff !important; padding-top: 0; }
+  .steps { display:block !important; margin-top: 40px; border-bottom: 1px solid var(--line); }
+  .step, .step:hover { display:grid; gap: 22px; background:none; border:0; border-top:1px solid var(--line); border-radius:0; box-shadow:none; transform:none; padding: 36px 0; overflow:visible; text-align:left; -webkit-backdrop-filter:none; backdrop-filter:none; }
+  @media (min-width: 820px) { .step { grid-template-columns: 1fr 1fr; gap: 64px; align-items:center; padding: 56px 0; } }
+  .step .body { order:1; padding:0; text-align:left !important; }
+  .step .shot { order:2; border-radius: 22px; aspect-ratio: 16/10; }
+  .step .num { position:static !important; margin:0 0 10px !important; width:auto; height:auto; background:none !important; color: var(--red); font-size: .95rem; font-weight:700; display:block; text-align:left; }
+  .step .num::before { content:"Step "; }
+  .step h3 { font-size: clamp(2.4rem, 7vw, 4.6rem); font-weight:300; letter-spacing:-.04em; line-height:1; margin: 0 0 14px; }
+  .step p { font-size: clamp(1.05rem,2.2vw,1.25rem); max-width: 34ch; margin:0; text-align:left; }
+  /* jobs */
+  #jobs { background:#fff !important; padding-top: 0; }
+  /* portfolio: stacking full-bleed banners */
+  section#portfolio.port { background:#fff !important; padding-bottom: 40px; overflow: visible; }
+  .port h2 { color: var(--ink) !important; text-transform:none !important; font-size: clamp(2.6rem, 8.2vw, 5.6rem) !important; line-height:1.02 !important; letter-spacing:-.04em !important; margin: 0 0 36px !important; }
+  .port-in { display:block; }
+  .port-cards { display:block; }
+  .port-card, .port-card:hover { position: sticky; top: 92px; display:block; height: min(78vh, 680px); aspect-ratio:auto; border-radius: 32px; margin: 0 0 28px; box-shadow: 0 -10px 40px rgba(0,0,0,.10); transform:none !important; overflow:hidden; }
+  .port-card:nth-child(2) { top: 108px; } .port-card:nth-child(3) { top: 124px; }
+  .port-card::after { background: linear-gradient(90deg, rgba(0,0,0,.55) 0%, rgba(0,0,0,.18) 55%, rgba(0,0,0,0) 100%); }
+  @media (max-width: 819px) { .port-card::after { background: linear-gradient(180deg, rgba(0,0,0,.05) 30%, rgba(0,0,0,.65) 100%); } }
+  .port-card .pc-t { text-align:left; position:absolute; left: clamp(24px,5vw,64px); bottom: clamp(112px,13vw,150px); z-index:1; color:#fff; font-weight:300; font-size: clamp(2.6rem, 8vw, 5.4rem); line-height:1; letter-spacing:-.04em; max-width: 9em; }
+  .port-card .pc-t small { display:block; font-size: clamp(.95rem,2vw,1.2rem); font-weight:400; letter-spacing:0; margin-bottom: 16px; opacity:.92; }
+  .pill { position:absolute; left: clamp(24px,5vw,64px); bottom: clamp(28px,4vw,52px); z-index:1; font-style:normal; background:#fff; color:#111; font-weight:700; font-size:1.05rem; padding: 16px 30px; border-radius:999px; }
+  /* partner, owner, crew, reviews: airier */
+  #partner, #owner, #crew, #reviews { background:#fff !important; }
+  .owner-bg, .crew-bg { background:#fff !important; }
+  #owner { border-top: 1px solid var(--line); }
+  #crew h2, #reviews h2 { text-align:left; }
+  .owner-text h2 { font-size: clamp(2.4rem, 7vw, 4.4rem); }
+  .kicker { background:none; color: var(--ink); box-shadow:none !important; padding:0; font-size:.95rem; letter-spacing:0; text-transform:none; font-weight:600; border-radius:0; }
+  #book h2 { font-weight:800; color:#111 !important; font-size: clamp(2.6rem, 9vw, 4.6rem); line-height:1.02; letter-spacing:-.04em; }
+  #book .lede { color:#333; font-size: clamp(1.1rem,2.4vw,1.3rem); }
+  #book .kicker { color: var(--red); font-weight:800; }
+  /* footer */
+  footer.site-foot { background:#F5F5F7; color: var(--ink); border-top:1px solid var(--line); padding: 72px 0 28px; text-align:left; }
+  .foot-grid { display:grid; gap: 40px; }
+  @media (min-width: 820px) { .foot-grid { grid-template-columns: 1.6fr 1fr 1fr; gap: 64px; } }
+  .foot-brand .logo { border-radius: 12px; height: 44px; width:auto; margin-bottom: 18px; }
+  .foot-brand p { margin: 0 0 8px; max-width: 32ch; color: var(--muted); font-size: 1rem; }
+  .foot-brand .foot-tag { color: var(--ink); font-weight: 700; margin-top: 14px; }
+  footer.site-foot h4 { font-size: .95rem; font-weight: 700; margin: 0 0 16px; }
+  footer.site-foot a { display:block; color: var(--ink); text-decoration:none; font-size: 1rem; padding: 6px 0; }
+  footer.site-foot a:hover { color: var(--red); }
+  .foot-base { margin-top: 56px; padding-top: 22px; border-top: 1px solid var(--line); color: var(--muted); font-size:.9rem; }
+
+  /* v14 one typeface everywhere */
+  html, body, h1, h2, h3, h4, p, a, span, small, em, strong, b, li, label, blockquote, figcaption, nav, button, input, select, textarea, .btn, .pill, .kicker, .eyebrow, .num, .logo-fallback {
+    font-family: "Be Vietnam Pro", system-ui, -apple-system, "Segoe UI", sans-serif !important;
+  }
+
+  /* v15 outline logo hero */
+  .sr-only { position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap; }
+  .hero h1.hero-logo { margin: 0; text-shadow:none; }
+  .hero h1.hero-logo span.sr-only { display:block; }
+  .hero h1.hero-logo img { display:block; width: min(86vw, 640px); height:auto; margin: 0 auto; filter: drop-shadow(0 2px 14px rgba(0,0,0,.35)); }
+  @media (min-width: 820px) { .hero h1.hero-logo img { width: min(60vw, 760px); } }
+
+  /* v16 hero polish */
+  .hero { background: radial-gradient(70% 55% at 50% 56%, rgba(0,0,0,.52), rgba(0,0,0,0) 75%), linear-gradient(180deg, rgba(0,0,0,.18) 0%, rgba(0,0,0,.30) 35%, rgba(0,0,0,.80) 100%), url("hero-roller.jpg") center 34% / cover no-repeat !important; }
+  .hero-inner { justify-content: center; padding-top: 120px; padding-bottom: 72px; }
+  .hero h1.hero-logo img { width: min(78vw, 560px); filter: drop-shadow(0 0 22px rgba(0,0,0,.55)) drop-shadow(0 2px 6px rgba(0,0,0,.45)); }
+  @media (min-width: 820px) { .hero h1.hero-logo img { width: min(46vw, 640px); } }
+  .hero p { margin-top: 30px; font-size: clamp(1.05rem, 2.6vw, 1.35rem); max-width: 34ch; text-shadow: 0 2px 14px rgba(0,0,0,.55); }
+  .hero .actions { margin-top: 34px; }
+  .hero .actions .btn { box-shadow: 0 10px 30px rgba(0,0,0,.28); }
+  .hero .actions .btn.ghost { background: rgba(255,255,255,.10); -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px); border: 2px solid rgba(255,255,255,.9); }
+
+  /* v17 simpler + bolder hero */
+  .hero { background: radial-gradient(75% 60% at 50% 50%, rgba(0,0,0,.45), rgba(0,0,0,0) 80%), linear-gradient(180deg, rgba(0,0,0,.22) 0%, rgba(0,0,0,.28) 50%, rgba(0,0,0,.62) 100%), url("hero-roller.jpg") center 34% / cover no-repeat !important; }
+  .hero h1.hero-logo img { width: min(92vw, 700px); filter: drop-shadow(0 0 26px rgba(0,0,0,.6)); }
+  @media (min-width: 820px) { .hero h1.hero-logo img { width: min(62vw, 860px); } }
+  .hero .actions { margin-top: 44px; }
+  .hero .actions .btn { font-size: clamp(1.25rem, 5vw, 1.7rem); padding: 22px 46px; min-height: 72px; font-weight: 800; }
+  @media (min-width: 820px) { .hero .actions .btn { font-size: 1.6rem; padding: 26px 60px; min-height: 84px; } }
+
+  /* v18 solid red hero + photo card */
+  .hero { background: radial-gradient(60% 70% at 50% 45%, #F0323A 0%, #E52027 55%, #C5161D 100%) !important; min-height: 0; padding-bottom: 8px; }
+  .hero-inner { justify-content:center; padding: 150px 20px 70px; min-height: 0; }
+  .hero h1.hero-logo img { width: min(88vw, 640px); filter: none; }
+  @media (min-width: 820px) { .hero h1.hero-logo img { width: min(50vw, 720px); } .hero-inner { padding: 170px 20px 90px; } }
+  .hero .actions { margin-top: 40px; }
+  .hero .actions .btn { background:#fff; color: var(--red); border: 3px solid #fff; box-shadow: 0 12px 30px rgba(0,0,0,.18); }
+  .hero .actions .btn:hover { background:#111; color:#fff; border-color:#111; }
+  .hero .actions .btn.ghost { background: transparent; color:#fff; border:3px solid #fff; -webkit-backdrop-filter:none; backdrop-filter:none; }
+  .hero .actions .btn.ghost:hover { background:#fff; color: var(--red); }
+  .hero-shot { margin: -1px auto 0; background: #E52027; padding-top: 0; }
+  .hero-shot { height: clamp(320px, 62vh, 640px); border-radius: 0 0 40px 40px; background: url("hero-roller.jpg") center 32% / cover no-repeat; }
+
+  header.bar .wrap { border: 2px solid rgba(255,255,255,.95) !important; box-shadow: 0 8px 26px rgba(0,0,0,.18); }
+
+  /* v19 original logo in hero */
+  .hero h1.hero-logo img { width: min(86vw, 560px); filter: drop-shadow(0 10px 28px rgba(0,0,0,.22)); }
+  @media (min-width: 820px) { .hero h1.hero-logo img { width: min(42vw, 620px); } }
+
+  /* v20 full menu */
+  header.bar .wrap { position: relative; }
+  .bar nav { display:none; gap: 22px; font-weight:700; font-size:.95rem; }
+  .bar nav a { opacity:1; color:#fff; text-decoration:none; white-space:nowrap; }
+  .bar nav a:hover { text-decoration: underline; text-underline-offset: 6px; }
+  @media (min-width: 1120px) { .bar nav { display:flex; } .menu-btn { display:none !important; } }
+  .menu-btn { pointer-events:auto; display:flex; flex-direction:column; justify-content:center; gap:5px; width:48px; height:48px; margin-right: 6px; border:0; border-radius:50%; background:#111; cursor:pointer; padding:0 13px; }
+  .menu-btn span { display:block; height:3px; border-radius:3px; background:#fff; transition: transform .25s, opacity .25s; }
+  .menu-btn[aria-expanded="true"] span:nth-child(1) { transform: translateY(8px) rotate(45deg); }
+  .menu-btn[aria-expanded="true"] span:nth-child(2) { opacity:0; }
+  .menu-btn[aria-expanded="true"] span:nth-child(3) { transform: translateY(-8px) rotate(-45deg); }
+  @media (max-width: 1119px) {
+    .bar nav { position:absolute; top: 78px; left:0; right:0; flex-direction:column; gap:0; padding: 10px 8px; background: var(--red); border: 2px solid rgba(255,255,255,.95); border-radius: 28px; box-shadow: 0 18px 40px rgba(0,0,0,.28); pointer-events:auto; }
+    .bar nav.open { display:flex; }
+    .bar nav a { padding: 15px 18px; font-size: 1.15rem; border-radius: 16px; }
+    .bar nav a:hover, .bar nav a:active { background: rgba(0,0,0,.18); text-decoration:none; }
+  }
+
+  /* v21 menu always visible (no dropdown) */
+  .menu-btn { display:none !important; }
+  @media (max-width: 1119px) {
+    header.bar .wrap { flex-wrap: wrap; height: auto !important; padding: 8px 10px 10px 16px; border-radius: 30px; row-gap: 6px; }
+    .bar nav, .bar nav.open { display:flex; position:static; order:3; flex: 0 0 100%; flex-direction:row; gap:8px; padding: 2px 0 2px; margin: 0; background:none; border:0; border-radius:0; box-shadow:none; overflow-x:auto; -webkit-overflow-scrolling:touch; scrollbar-width:none; pointer-events:auto; -webkit-mask-image: linear-gradient(90deg,#000 88%,transparent 100%); mask-image: linear-gradient(90deg,#000 88%,transparent 100%); }
+    .bar nav::-webkit-scrollbar { display:none; }
+    .bar nav a { flex: 0 0 auto; padding: 9px 15px; font-size: .92rem; border-radius: 999px; background: rgba(0,0,0,.22); }
+    .bar nav a:hover, .bar nav a:active { background: rgba(0,0,0,.4); }
+    .brand .logo { height: 40px; }
+    .hero-inner { padding-top: 190px; }
+  }
+  header.bar.scrolled .wrap { transform:none; }
+
+  @media (max-width: 1119px) { header.bar { margin-bottom: -124px; } }
+
+  /* v22 three links, one row */
+  .bar nav, .bar nav.open { display:flex !important; gap: clamp(14px, 4vw, 34px); }
+  .bar nav a { background:none !important; padding: 8px 2px !important; font-size: clamp(.95rem, 3.8vw, 1.1rem) !important; font-weight:700; }
+  @media (max-width: 1119px) {
+    header.bar { margin-bottom: -80px !important; }
+    header.bar .wrap { flex-wrap: nowrap !important; height: 68px !important; padding: 0 20px 0 16px !important; border-radius: 999px !important; }
+    .bar nav, .bar nav.open { order:0 !important; flex: 0 0 auto !important; -webkit-mask-image:none !important; mask-image:none !important; overflow:visible !important; padding:0 !important; }
+    .bar nav a:hover, .bar nav a:active { background:none !important; text-decoration: underline; text-underline-offset: 6px; }
+    .hero-inner { padding-top: 150px !important; }
+  }
+
+  @media (max-width: 430px) { .brand .logo { height: 32px !important; } header.bar .wrap { padding: 0 14px 0 12px !important; } .bar nav, .bar nav.open { gap: 12px !important; } .bar nav a { font-size: .88rem !important; } }
+
+  /* v23 evenly spaced bar */
+  header.bar .wrap { justify-content: space-evenly !important; }
+  .bar nav, .bar nav.open { display: contents !important; }
+  .bar nav a { flex: 0 0 auto; }
+  header.bar .wrap { padding-left: 24px !important; padding-right: 24px !important; }
+  @media (max-width: 430px) { header.bar .wrap { padding-left: 14px !important; padding-right: 14px !important; } }
+
+  /* v24 logo left, links evenly spread in the rest */
+  header.bar .wrap { justify-content: flex-start !important; }
+  .bar nav, .bar nav.open { display:flex !important; flex: 1 1 auto !important; justify-content: space-evenly !important; gap: 0 !important; margin-left: 12px; }
+  @media (min-width: 820px) { header.bar .wrap { padding-left: 28px !important; padding-right: 28px !important; } .bar nav { margin-left: 40px; } }
+
+  @media (max-width: 430px) { .bar nav a { font-size: .82rem !important; } .brand .logo { height: 30px !important; } .bar nav, .bar nav.open { margin-left: 6px; } header.bar .wrap { padding-right: 10px !important; } }
+
+  .process { padding-top: clamp(64px, 10vw, 120px) !important; }
+
+  /* v25 separate red hero and photo */
+  .hero { border-radius: 0 0 40px 40px; }
+  .hero-shot { margin: 28px auto 0 !important; width: calc(100% - 40px); max-width: 1240px; height: clamp(300px, 58vh, 620px); border-radius: 32px !important; background: url("hero-roller.jpg") center 32% / cover no-repeat !important; box-shadow: 0 18px 48px rgba(0,0,0,.14); }
+
+  /* v26 orbiting paint cans */
+  .orbit { position: relative; height: clamp(470px, 122vw, 660px); max-width: 1100px; margin: 0 auto; }
+  section .orbit-title { position:absolute; left:50%; top:47%; transform: translate(-50%,-50%); z-index:2; width: min(62%, 560px); margin:0; text-align:center; font-weight:900; font-size: clamp(2.2rem, 7.6vw, 5rem); line-height:.98; letter-spacing:-.045em; color:#111; }
+  .orbit-title span { display:block; }
+  .orbit-title .rainbow { background: linear-gradient(90deg,#E52027,#FF8A00,#FFC700,#2BB673,#1E6FD9,#8E44AD); -webkit-background-clip:text; background-clip:text; -webkit-text-fill-color:transparent; color:transparent; padding-bottom:.08em; }
+  .orbit .tile { position:absolute; left:0; top:0; display:block; background:#fff; border-radius: 22px; object-fit: contain; will-change: transform; box-shadow: 0 18px 40px rgba(0,0,0,.18), 0 0 0 1px rgba(0,0,0,.05); pointer-events:none; }
+  #partner .pt-row { margin-top: 8px; }
+
+  .orbit-ring { position:absolute; inset:0; width:100%; height:100%; z-index:0; opacity:.55; pointer-events:none; }
+
+  /* v27 compact Dulux card */
+  #partner { padding-top: clamp(40px,6vw,72px) !important; padding-bottom: clamp(40px,6vw,72px) !important; }
+  .dx-card { position:relative; display:grid; gap: 8px; align-items:center; background:#F5F5F7; border-radius: 36px; padding: 32px 24px 0; overflow:hidden; text-align:left; }
+  .dx-logo { height: 44px; width:auto; border-radius: 10px; display:block; margin: 0 0 18px; }
+  .dx-copy h2, section .dx-copy h2 { font-size: clamp(2.2rem, 7.4vw, 3.8rem); font-weight: 900; line-height: .98; letter-spacing: -.045em; margin: 0 0 14px; color:#111; text-align:left; }
+  .dx-copy .rainbow { background: linear-gradient(90deg,#E52027,#FF8A00,#FFC700,#2BB673,#1E6FD9,#8E44AD); -webkit-background-clip:text; background-clip:text; -webkit-text-fill-color:transparent; color:transparent; }
+  .dx-copy p { margin: 0; color: var(--muted); font-size: 1.05rem; max-width: 30ch; text-align:left; }
+  .dx-cans { position:relative; height: 210px; margin-top: 18px; }
+  .dx-cans img { position:absolute; bottom:-34px; height: 190px; width:auto; background:#fff; border-radius: 22px; box-shadow: 0 16px 34px rgba(0,0,0,.16); transform-origin: 50% 100%; animation: dxfloat 5s ease-in-out infinite; }
+  .dx-cans img:nth-child(1) { left: 4%;  transform: rotate(-14deg); animation-delay: -1s; }
+  .dx-cans img:nth-child(2) { left: 22%; transform: rotate(-7deg);  animation-delay: -2s; z-index:2; }
+  .dx-cans img:nth-child(3) { left: 40%; transform: rotate(0deg);   animation-delay: -3s; z-index:3; height: 210px; }
+  .dx-cans img:nth-child(4) { left: 58%; transform: rotate(7deg);   animation-delay: -4s; z-index:2; }
+  .dx-cans img:nth-child(5) { left: 76%; transform: rotate(14deg);  animation-delay: -5s; }
+  @keyframes dxfloat { 0%,100% { translate: 0 0; } 50% { translate: 0 -10px; } }
+  @media (min-width: 820px) {
+    .dx-card { grid-template-columns: 1fr 1.15fr; padding: 40px 48px 0; gap: 24px; min-height: 340px; }
+    .dx-cans { height: 300px; margin-top: 0; align-self:end; }
+    .dx-cans img { height: 250px; bottom:-40px; }
+    .dx-cans img:nth-child(3) { height: 280px; }
+    .dx-cans img:nth-child(1) { left: 0%; } .dx-cans img:nth-child(2) { left: 19%; } .dx-cans img:nth-child(3) { left: 38%; } .dx-cans img:nth-child(4) { left: 57%; } .dx-cans img:nth-child(5) { left: 76%; }
+  }
+  @media (prefers-reduced-motion: reduce) { .dx-cans img { animation: none; } }
+  #partner .fine { text-align:left; margin-top: 14px; }
+
+  /* v28 cans: spaced row */
+  .dx-cans { display:flex; justify-content:center; align-items:flex-end; height: 190px !important; margin-top: 14px; }
+  .dx-cans img, .dx-cans img:nth-child(n) { position:relative !important; left:auto !important; bottom:-26px !important; height: 150px !important; margin-left: -18px; flex: 0 0 auto; }
+  .dx-cans img:first-child { margin-left:0; }
+  .dx-cans img:nth-child(3) { height: 176px !important; }
+  .dx-cans img:nth-child(1), .dx-cans img:nth-child(5) { display:none; }
+  @media (min-width: 820px) {
+    .dx-cans { height: 300px !important; }
+    .dx-cans img:nth-child(n) { height: 215px !important; margin-left: -22px; bottom:-34px !important; display:block; }
+    .dx-cans img:nth-child(3) { height: 250px !important; }
+  }
+
+  /* v29 fix squeeze */
+  .dx-card { grid-template-columns: minmax(0,1fr); }
+  .dx-copy, .dx-cans { min-width:0; }
+  .dx-cans { overflow: visible; }
+  @media (min-width: 820px) {
+    .dx-card { grid-template-columns: minmax(0,.95fr) minmax(0,1.05fr); }
+    .dx-cans { height: 260px !important; }
+    .dx-cans img:nth-child(n) { height: 168px !important; margin-left: -20px; bottom:-30px !important; }
+    .dx-cans img:nth-child(1) { display:none; }
+    .dx-cans img:nth-child(2) { margin-left:0; }
+    .dx-cans img:nth-child(3) { height: 204px !important; }
+  }
+
+  /* v30 hero matches the rest: white, light */
+  .hero { background: #fff !important; border-radius: 0 !important; color: var(--ink); }
+  .hero-inner { padding: 150px 20px 36px !important; }
+  @media (min-width: 820px) { .hero-inner { padding: 160px 20px 48px !important; } }
+  .hero h1.hero-logo img { filter: drop-shadow(0 14px 26px rgba(0,0,0,.12)); }
+  .hero .actions .btn { background: var(--red); color:#fff; border: 3px solid var(--red); box-shadow: 0 12px 28px rgba(229,32,39,.28); font-weight: 700; }
+  .hero .actions .btn:hover { background:#111; border-color:#111; color:#fff; }
+  .hero .actions .btn.ghost { background: transparent; color: #111; border: 3px solid #111; box-shadow:none; }
+  .hero .actions .btn.ghost:hover { background:#111; color:#fff; }
+  .hero-shot { margin-top: 12px !important; }
+
+  /* v31 painter photo behind the logo */
+  .hero { background: linear-gradient(180deg, rgba(0,0,0,.30) 0%, rgba(0,0,0,.05) 30%, rgba(0,0,0,.05) 62%, rgba(0,0,0,.55) 100%), url("hero-roller.jpg") 38% 30% / cover no-repeat !important; min-height: clamp(640px, 100svh, 900px); border-radius: 0 0 40px 40px !important; display:flex; flex-direction:column; }
+  .hero-inner { flex:1; justify-content: space-between !important; align-items:center; padding: 112px 20px 44px !important; }
+  @media (min-width: 820px) { .hero-inner { padding: 120px 20px 56px !important; } .hero { background-position: 50% 34% !important; } }
+  .hero h1.hero-logo img { width: min(74vw, 460px); filter: drop-shadow(0 10px 30px rgba(0,0,0,.35)); }
+  @media (min-width: 820px) { .hero h1.hero-logo img { width: min(34vw, 520px); } }
+  .hero .actions { margin-top: 0; }
+  .hero .actions .btn { box-shadow: 0 14px 32px rgba(0,0,0,.30); }
+  .hero .actions .btn.ghost { background: rgba(255,255,255,.14); color:#fff; border:3px solid #fff; -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px); }
+  .hero .actions .btn.ghost:hover { background:#fff; color:#111; }
+
+  @media (min-width: 820px) { .hero { background-position: 50% 4% !important; } .hero h1.hero-logo img { width: min(30vw, 460px); } }
+
+  @media (min-width: 820px) { .hero { background-position: 50% 17% !important; } }
+
+  /* v33 zoom on the painter */
+  .hero { background-size: auto 150%, auto 150% !important; }
+  .hero { background: linear-gradient(180deg, rgba(0,0,0,.30) 0%, rgba(0,0,0,.05) 30%, rgba(0,0,0,.05) 62%, rgba(0,0,0,.55) 100%), url("hero-roller.jpg") 32% 31% / auto 150% no-repeat !important; }
+  @media (min-width: 820px) { .hero { background: linear-gradient(180deg, rgba(0,0,0,.30) 0%, rgba(0,0,0,.05) 30%, rgba(0,0,0,.05) 62%, rgba(0,0,0,.55) 100%), url("hero-roller.jpg") 20% 29% / 108% auto no-repeat !important; } }
+
+  @media (min-width: 820px) and (max-height: 820px) { .hero { background: linear-gradient(180deg, rgba(0,0,0,.30) 0%, rgba(0,0,0,.05) 30%, rgba(0,0,0,.05) 62%, rgba(0,0,0,.55) 100%), url("hero-roller.jpg") 20% 12% / 100% auto no-repeat !important; } }
+
+  /* v34 one weight for every heading */
+  h1, h2, h3, section h2, .step h3, .owner-text h2, #book h2, .dx-copy h2, section .dx-copy h2, .card-form h3, .member h3 { font-weight: 800 !important; letter-spacing: -.035em !important; }
+  section h2, .owner-text h2, #book h2 { font-size: clamp(2.3rem, 7.4vw, 4.4rem) !important; line-height: 1.04 !important; }
+  .step h3 { font-size: clamp(2rem, 6vw, 3.4rem) !important; }
+  .dx-copy h2, section .dx-copy h2 { font-size: clamp(2.1rem, 6.6vw, 3.6rem) !important; }
+  .eyebrow, .kicker, #book .kicker { font-weight: 700 !important; }
+
+  /* v35 light weight for every heading */
+  h1, h2, h3, section h2, .step h3, .owner-text h2, #book h2, .dx-copy h2, section .dx-copy h2, .card-form h3, .member h3 { font-weight: 300 !important; letter-spacing: -.04em !important; }
+  .dx-copy .rainbow { font-weight: 300 !important; }
+
+  /* v36 serif headings */
+  h1, h2, h3, section h2, .step h3, .owner-text h2, #book h2, .dx-copy h2, section .dx-copy h2, .card-form h3, .member h3, .dx-copy .rainbow { font-family: "Instrument Serif", Georgia, "Times New Roman", serif !important; font-weight: 400 !important; letter-spacing: -.02em !important; }
+  section h2, .owner-text h2, #book h2 { font-size: clamp(2.8rem, 9vw, 5.2rem) !important; line-height: 1 !important; }
+  .step h3 { font-size: clamp(2.4rem, 7vw, 4rem) !important; }
+  .dx-copy h2, section .dx-copy h2 { font-size: clamp(2.5rem, 8vw, 4.2rem) !important; }
+  .card-form h3 { font-size: 2rem !important; }
+  .member h3 { font-size: 1.15rem !important; font-family: "Be Vietnam Pro", sans-serif !important; font-weight:700 !important; letter-spacing:0 !important; }
+
+  /* v37 serif on the opening page: menu + hero buttons */
+  .bar nav a, .hero .actions .btn { font-family: "Instrument Serif", Georgia, "Times New Roman", serif !important; font-weight: 400 !important; letter-spacing: -.01em !important; }
+  .bar nav a { font-size: clamp(1.15rem, 4.6vw, 1.45rem) !important; }
+  .hero .actions .btn { font-size: clamp(1.7rem, 7vw, 2.2rem) !important; padding: 18px 46px !important; min-height: 70px; }
+  @media (min-width: 820px) { .hero .actions .btn { font-size: 2.1rem !important; padding: 20px 60px !important; min-height: 80px; } }
+  @media (max-width: 430px) { .bar nav a { font-size: 1.12rem !important; } }
+
+  /* ===== v40: cinematic scroll story ===== */
+  :root { --disp: "Archivo", "Be Vietnam Pro", "Arial Black", system-ui, sans-serif; }
+  .story { position: relative; height: 420vh; background: #0b0b0c; }
+  .story-stage, .closer-stage { position: sticky; top: 0; height: 100vh; height: 100svh; overflow: hidden; background: #0b0b0c; }
+  .story .layer, .closer .zoom { position: absolute; inset: 0; }
+  .story .layer img, .closer .zoom img { width: 100%; height: 100%; object-fit: cover; object-position: 34% 30%; display: block; }
+  @media (min-width: 900px) { .story .layer img { object-position: 50% 26%; } }
+  .l-prep  { clip-path: inset(0 calc(100% - var(--a, 0) * 100%) 0 0); }
+  .l-paint { clip-path: inset(0 0 calc(100% - var(--b, 0) * 100%) 0); }
+  .edge { position: absolute; pointer-events: none; opacity: 0; transition: opacity .25s; }
+  .edge-sand { top: 0; bottom: 0; width: 3px; left: calc(var(--a, 0) * 100%); background: rgba(255,255,255,.85); box-shadow: 0 0 24px 6px rgba(255,255,255,.45); }
+  .edge-sand .dust { position: absolute; top: 0; bottom: 0; left: -60px; width: 60px; background: linear-gradient(90deg, rgba(240,236,228,0), rgba(240,236,228,.35)); filter: blur(6px); }
+  .edge-sand .tool { position: absolute; top: 46%; left: -28px; filter: drop-shadow(0 8px 18px rgba(0,0,0,.45)); }
+  .edge-roll { left: 0; right: 0; height: 3px; top: calc(var(--b, 0) * 100%); background: rgba(255,255,255,.9); box-shadow: 0 0 26px 8px rgba(255,255,255,.5); }
+  .edge-roll .tool { position: absolute; left: 50%; top: -22px; transform: translateX(-50%); filter: drop-shadow(0 8px 18px rgba(0,0,0,.45)); }
+  .story.sanding .edge-sand, .story.rolling .edge-roll { opacity: 1; }
+  .story-stage .shade, .closer-stage .shade { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(0,0,0,.45) 0%, rgba(0,0,0,0) 26%, rgba(0,0,0,0) 46%, rgba(0,0,0,.72) 100%); pointer-events: none; }
+  .beats { position: absolute; left: 0; right: 0; bottom: 0; padding: 0 20px calc(env(safe-area-inset-bottom,0px) + 74px); max-width: 1240px; margin: 0 auto; pointer-events: none; }
+  @media (min-width: 900px) { .beats { padding: 0 48px 84px; } }
+  .beat { position: absolute; left: inherit; bottom: inherit; padding: inherit; left: 0; right: 0; opacity: 0; transform: translateY(18px); transition: opacity .45s ease, transform .55s cubic-bezier(.2,.7,.2,1); color: #fff; }
+  .beat.on { opacity: 1; transform: none; pointer-events: auto; }
+  .beat .tag { display: inline-block; font: 700 .78rem/1 "Be Vietnam Pro", sans-serif; letter-spacing: .16em; text-transform: uppercase; color: #fff; background: rgba(229,32,39,.92); padding: 8px 12px; border-radius: 999px; margin-bottom: 14px; }
+  .beat .big, section .beat .big { margin: 0; font-family: var(--disp) !important; font-stretch: 125%; font-variation-settings: "wdth" 125; font-weight: 900 !important; text-transform: uppercase; letter-spacing: -.01em !important; line-height: .92 !important; font-size: clamp(2.5rem, 11.5vw, 7rem) !important; text-shadow: 0 6px 40px rgba(0,0,0,.35); }
+  .beat .big span { display: block; }
+  .beat .big .ol { color: transparent; -webkit-text-stroke: 2px #fff; background: linear-gradient(180deg, rgba(255,255,255,.28), rgba(255,255,255,0) 70%); -webkit-background-clip: text; background-clip: text; }
+  @media (min-width: 900px) { .beat .big .ol { -webkit-text-stroke-width: 3px; } }
+  .beat .sub { margin: 16px 0 0; font: 500 clamp(1rem, 2.4vw, 1.2rem)/1.45 "Be Vietnam Pro", sans-serif; color: rgba(255,255,255,.9); max-width: 36ch; }
+  .beat .cta { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 26px; }
+  .sbtn { display: inline-flex; align-items: center; justify-content: center; min-height: 56px; padding: 0 30px; border-radius: 999px; background: var(--red); color: #fff !important; font: 700 1.05rem/1 "Be Vietnam Pro", sans-serif !important; text-decoration: none; border: 2px solid var(--red); cursor: pointer; transition: transform .2s, background .2s, border-color .2s; box-shadow: 0 14px 34px rgba(229,32,39,.35); }
+  .sbtn:hover { transform: translateY(-2px); }
+  .sbtn.ghost { background: rgba(255,255,255,.08); border-color: rgba(255,255,255,.85); box-shadow: none; -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px); }
+  .sbtn.dark { background: #111; border-color: #111; box-shadow: none; }
+  .rail { position: absolute; right: 16px; top: 50%; transform: translateY(-50%); list-style: none; margin: 0; padding: 0; display: grid; gap: 14px; }
+  .rail li { position: relative; font: 700 .7rem/1 "Be Vietnam Pro", sans-serif; letter-spacing: .14em; text-transform: uppercase; color: rgba(255,255,255,.55); padding-right: 18px; text-align: right; transition: color .3s; }
+  .rail li::after { content: ""; position: absolute; right: 0; top: 50%; width: 8px; height: 8px; margin-top: -4px; border-radius: 50%; background: rgba(255,255,255,.4); transition: background .3s, transform .3s; }
+  .rail li.on { color: #fff; } .rail li.on::after { background: var(--red); transform: scale(1.5); }
+  @media (max-width: 600px) { .rail { top: auto; bottom: 26px; right: 20px; transform: none; display: flex; gap: 14px; } .rail li { padding: 0 0 0 14px; text-align: left; } .rail li::after { right: auto; left: 0; } }
+  .cue { position: absolute; left: 50%; top: 58%; transform: translateX(-50%); color: #fff; display: grid; justify-items: center; gap: 10px; font: 700 .72rem/1 "Be Vietnam Pro", sans-serif; letter-spacing: .2em; text-transform: uppercase; transition: opacity .3s; }
+  .cue i { width: 2px; height: 42px; background: linear-gradient(#fff, rgba(255,255,255,0)); animation: cue 1.6s ease-in-out infinite; transform-origin: top; }
+  @keyframes cue { 0% { transform: scaleY(0); } 60% { transform: scaleY(1); } 100% { transform: scaleY(1); opacity: 0; } }
+  .story.past-start .cue { opacity: 0; }
+  .closer { position: relative; height: 230vh; background: #0b0b0c; }
+  .closer .zoom { transform: scale(calc(1 + var(--z, 0) * .55)); transform-origin: 62% 40%; will-change: transform; }
+  .closer .zoom img { object-position: 60% 35%; }
+  .closer .shade { background: linear-gradient(180deg, rgba(0,0,0,.25), rgba(0,0,0,.05) 35%, rgba(0,0,0,.75)); }
+  @media (prefers-reduced-motion: reduce) {
+    .story { height: auto; } .story-stage { position: relative; }
+    .l-prep, .l-paint { clip-path: none; } .l-before, .l-prep, .edge, .cue, .rail { display: none; }
+    .beat { transition: none; } .closer { height: auto; } .closer-stage { position: relative; }
+  }
+  /* section after the story: ease into white */
+  #process { position: relative; z-index: 1; }
+
+  /* ===== v40: booking drawer ===== */
+  .bk { position: fixed; inset: 0; z-index: 200; pointer-events: none; }
+  .bk-scrim { position: absolute; inset: 0; background: rgba(10,10,12,.55); -webkit-backdrop-filter: blur(4px); backdrop-filter: blur(4px); opacity: 0; transition: opacity .3s; }
+  .bk-panel { position: absolute; top: 0; right: 0; bottom: 0; width: min(460px, 100%); background: #fff; color: #111; display: flex; flex-direction: column; transform: translateX(104%); transition: transform .45s cubic-bezier(.2,.8,.2,1); box-shadow: -30px 0 80px rgba(0,0,0,.3); overflow-y: auto; }
+  @media (max-width: 600px) { .bk-panel { top: auto; width: 100%; max-height: 92svh; border-radius: 26px 26px 0 0; transform: translateY(104%); } }
+  .bk.open { pointer-events: auto; } .bk.open .bk-scrim { opacity: 1; } .bk.open .bk-panel { transform: none; }
+  .bk-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 16px; padding: 26px 26px 14px; }
+  .bk-kicker { font: 700 .75rem/1 "Be Vietnam Pro", sans-serif; letter-spacing: .16em; text-transform: uppercase; color: var(--red); }
+  .bk-head h2, section .bk-head h2 { margin: 8px 0 0 !important; font-family: var(--disp) !important; font-variation-settings: "wdth" 125; font-stretch: 125%; font-weight: 900 !important; text-transform: uppercase; font-size: 1.7rem !important; line-height: 1 !important; letter-spacing: -.01em !important; color: #111; }
+  .bk-x { width: 44px; height: 44px; flex: 0 0 auto; border-radius: 50%; border: 0; background: #F2F2F4; font-size: 1.6rem; line-height: 1; cursor: pointer; color: #111; }
+  .bk-prog { height: 4px; margin: 0 26px; background: #EEE; border-radius: 4px; overflow: hidden; }
+  .bk-prog i { display: block; height: 100%; width: 33%; background: var(--red); border-radius: 4px; transition: width .35s; }
+  #bk-form { padding: 22px 26px 26px; display: flex; flex-direction: column; flex: 1; }
+  .bk-step { border: 0; margin: 0; padding: 0; animation: bkin .35s ease; }
+  @keyframes bkin { from { opacity: 0; transform: translateX(14px); } to { opacity: 1; transform: none; } }
+  .bk-step legend { font: 800 1.35rem/1.2 "Be Vietnam Pro", sans-serif; padding: 0; margin-bottom: 6px; }
+  .bk-hint { margin: 0 0 14px; color: #6E6E73; font-size: .95rem; }
+  .chips { display: flex; flex-wrap: wrap; gap: 10px; margin: 14px 0 18px; }
+  .chip { min-height: 48px; padding: 0 18px; border-radius: 999px; border: 2px solid #E2E2E6; background: #fff; color: #111; font: 600 1rem/1 "Be Vietnam Pro", sans-serif !important; cursor: pointer; transition: border-color .15s, background .15s, color .15s; }
+  .chip:hover { border-color: #111; }
+  .chip[aria-pressed="true"] { background: #111; border-color: #111; color: #fff; }
+  .bk-field { display: grid; gap: 8px; margin-bottom: 16px; font: 600 .95rem/1.2 "Be Vietnam Pro", sans-serif; }
+  .bk-field span { color: #8A8A8F; font-weight: 500; }
+  .bk-field input, .bk-field textarea { width: 100%; box-sizing: border-box; font: 500 1.05rem/1.4 "Be Vietnam Pro", sans-serif !important; padding: 14px 16px; border: 2px solid #E2E2E6; border-radius: 14px; background: #FAFAFB; color: #111; }
+  .bk-field input:focus, .bk-field textarea:focus { outline: none; border-color: var(--red); background: #fff; }
+  .bk-err { color: var(--red); font-weight: 600; min-height: 1.3em; margin: 4px 0 10px; }
+  .bk-nav { display: flex; gap: 12px; margin-top: auto; padding-top: 10px; }
+  .bk-back { min-height: 56px; padding: 0 22px; border-radius: 999px; border: 2px solid #E2E2E6; background: #fff; font: 700 1rem/1 "Be Vietnam Pro", sans-serif !important; cursor: pointer; color: #111; }
+  .bk-next { flex: 1; }
+  .bk-call { display: block; text-align: center; margin-top: 16px; color: #6E6E73; text-decoration: none; font-size: .95rem; }
+  .bk-call b { color: #111; }
+  .bk-done { text-align: center; padding: 24px 0 8px; animation: bkin .4s ease; }
+  .bk-done h3 { font: 800 1.6rem/1.2 "Be Vietnam Pro", sans-serif !important; margin: 18px 0 8px; }
+  .bk-done p { color: #555; margin: 0 0 24px; }
+  .bk-check svg { width: 84px; height: 84px; fill: none; stroke-width: 3.5; stroke-linecap: round; stroke-linejoin: round; }
+  .bk-check circle { stroke: #E52027; stroke-dasharray: 160; stroke-dashoffset: 160; animation: draw .7s ease forwards; }
+  .bk-check path { stroke: #E52027; stroke-dasharray: 40; stroke-dashoffset: 40; animation: draw .4s .55s ease forwards; }
+  @keyframes draw { to { stroke-dashoffset: 0; } }
+  body.bk-lock { overflow: hidden; }
+  .start-card .mini-steps { margin: 18px 0 22px; padding-left: 1.2em; display: grid; gap: 8px; color: #333; font-weight: 600; }
+  .start-card .btn { width: 100%; min-height: 58px; font-size: 1.1rem; }
+
+  section.story, section.closer { overflow: visible !important; padding: 0 !important; }
+  .beats, .beat, .beat .sub { text-align: left; }
+
+  .beat.on { transition-delay: .18s; } .beat { transition-duration: .3s, .45s; }
+
+  .bk [hidden] { display: none !important; }
+
+  .bk-panel { box-shadow: none; visibility: hidden; transition: transform .45s cubic-bezier(.2,.8,.2,1), visibility 0s .45s; } .bk.open .bk-panel { box-shadow: -30px 0 80px rgba(0,0,0,.3); visibility: visible; transition: transform .45s cubic-bezier(.2,.8,.2,1), visibility 0s; }
+
+  /* v41 smoother story */
+  .story { height: 330vh; } .closer { height: 190vh; }
+  .story .layer, .closer .zoom { will-change: clip-path, transform; backface-visibility: hidden; }
+  .edge { transition: opacity .4s ease; }
+  .beat { transition: opacity .5s ease, transform .7s cubic-bezier(.16,1,.3,1) !important; transform: translateY(24px); }
+  .beat.on { transition-delay: .12s !important; }
+  .rail { pointer-events: auto; }
+  .rail li { padding: 0 !important; } .rail li::after { display: none; }
+  .rail button { display: flex; align-items: center; gap: 10px; flex-direction: row-reverse; min-height: 40px; padding: 0 4px; background: none; border: 0; cursor: pointer; font: 700 .72rem/1 "Be Vietnam Pro", sans-serif !important; letter-spacing: .14em; text-transform: uppercase; color: rgba(255,255,255,.6); transition: color .3s; }
+  .rail button::after { content: ""; width: 9px; height: 9px; border-radius: 50%; background: rgba(255,255,255,.45); transition: background .3s, transform .3s; }
+  .rail button.on { color: #fff; } .rail button.on::after { background: var(--red); transform: scale(1.45); }
+  .rail button:hover { color: #fff; }
+  @media (max-width: 600px) { .rail button { flex-direction: row; gap: 7px; } .rail { gap: 6px !important; } }
+  .skip { position: absolute; right: 20px; top: 96px; z-index: 3; padding: 9px 14px; border-radius: 999px; background: rgba(0,0,0,.35); -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px); color: #fff; text-decoration: none; font: 700 .78rem/1 "Be Vietnam Pro", sans-serif; letter-spacing: .08em; border: 1px solid rgba(255,255,255,.35); }
+  @media (min-width: 900px) { .skip { top: 104px; right: 48px; } }
+  .cue { top: auto; bottom: 34%; }
+  html { scroll-behavior: smooth; }
+
+  /* v42: 3D house stage */
+  .story { height: 520vh !important; }
+  .story-stage { background: radial-gradient(120% 80% at 60% 30%, #1d2027 0%, #0b0c0f 60%) !important; }
+  #house3d { position: absolute; inset: 0; width: 100%; height: 100%; display: block; opacity: 0; transition: opacity 1.2s ease; }
+  .story.ready3d #house3d { opacity: 1; }
+  .loading3d { position: absolute; left: 50%; top: 42%; width: 120px; height: 3px; margin-left: -60px; background: rgba(255,255,255,.12); border-radius: 3px; overflow: hidden; transition: opacity .6s; }
+  .loading3d i { display: block; width: 40%; height: 100%; background: #fff; border-radius: 3px; animation: ld 1.1s ease-in-out infinite; }
+  @keyframes ld { 0% { transform: translateX(-100%); } 100% { transform: translateX(260%); } }
+  .story.ready3d .loading3d { opacity: 0; }
+  .story-stage .shade { background: linear-gradient(180deg, rgba(11,12,15,.35) 0%, rgba(11,12,15,0) 22%, rgba(11,12,15,0) 50%, rgba(11,12,15,.78) 100%) !important; }
+  @media (min-width: 900px) { .story-stage .shade { background: linear-gradient(90deg, rgba(11,12,15,.75) 0%, rgba(11,12,15,.2) 45%, rgba(11,12,15,0) 70%), linear-gradient(180deg, rgba(11,12,15,.3), rgba(11,12,15,0) 25%) !important; } }
+  .cue { bottom: 40%; }
+
+  @media (min-width: 900px) { .beat .big, section .beat .big { font-size: clamp(2.6rem, 5.6vw, 5.4rem) !important; } .beat { max-width: 46%; } }
+
+  .rail { top: auto !important; bottom: 26px !important; right: 24px !important; transform: none !important; display: flex !important; gap: 8px !important; } .rail button { flex-direction: row !important; gap: 7px !important; }
+
+  /* ===== v50: chaptered photo story (inspired by reference videos) ===== */
+  .story { height: 560vh !important; background: #0a0a0b; }
+  .story-stage { background: #0a0a0b !important; }
+  .frames { position: absolute; inset: 0; overflow: hidden; }
+  .fr { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 55%; opacity: 0; will-change: opacity, transform; transform-origin: 50% 60%; }
+  .fr:first-child { opacity: 1; }
+  .story-stage .shade { background: linear-gradient(180deg, rgba(0,0,0,.42) 0%, rgba(0,0,0,0) 22%, rgba(0,0,0,0) 48%, rgba(0,0,0,.78) 100%) !important; }
+  @media (min-width: 900px) { .story-stage .shade { background: linear-gradient(90deg, rgba(0,0,0,.62) 0%, rgba(0,0,0,.18) 42%, rgba(0,0,0,0) 65%), linear-gradient(180deg, rgba(0,0,0,.38) 0%, rgba(0,0,0,0) 22%, rgba(0,0,0,0) 70%, rgba(0,0,0,.55) 100%) !important; } }
+  .ring { position: absolute; left: 20px; top: 98px; width: 54px; height: 54px; display: grid; place-items: center; color: #fff; z-index: 3; }
+  .ring svg { position: absolute; inset: 0; transform: rotate(-90deg); fill: none; stroke-width: 2.5; }
+  .ring circle { stroke: rgba(255,255,255,.22); } .ring .ring-fg { stroke: #fff; stroke-dasharray: 119.4; stroke-dashoffset: 119.4; stroke-linecap: round; }
+  .ring-n { font: 700 .82rem/1 "Be Vietnam Pro", sans-serif; } .ring-n::after { content: "%"; font-size: .62rem; opacity: .7; }
+  @media (min-width: 900px) { .ring { left: 48px; top: 108px; } }
+  .chs { position: absolute; left: 0; right: 0; bottom: 0; top: 0; pointer-events: none; }
+  .ch { position: absolute; left: 20px; right: 20px; bottom: calc(env(safe-area-inset-bottom,0px) + 104px); color: #fff; opacity: 0; transform: translateY(26px); transition: opacity .5s ease, transform .8s cubic-bezier(.16,1,.3,1); text-align: left; }
+  .ch.on { opacity: 1; transform: none; transition-delay: .1s; pointer-events: auto; }
+  @media (min-width: 900px) { .ch { left: 48px; right: auto; max-width: 620px; bottom: 120px; } }
+  .ch .tag { display: inline-block; font: 700 .74rem/1 "Be Vietnam Pro", sans-serif; letter-spacing: .16em; text-transform: uppercase; color: rgba(255,255,255,.85); margin-bottom: 14px; }
+  .ch .big, section .ch .big { margin: 0 !important; font-family: "Instrument Serif", Georgia, "Times New Roman", serif !important; font-weight: 400 !important; font-size: clamp(3.1rem, 13vw, 6.8rem) !important; line-height: .95 !important; letter-spacing: -.025em !important; color: #fff !important; text-shadow: 0 8px 40px rgba(0,0,0,.35); text-transform: none; }
+  .ch .big em { font-style: italic; color: #ff5a5f; }
+  .ch .sub { margin: 16px 0 0; font: 500 clamp(1rem, 2.4vw, 1.15rem)/1.5 "Be Vietnam Pro", sans-serif; color: rgba(255,255,255,.9); max-width: 34ch; }
+  .ch .cta { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 24px; }
+  .chbar { position: absolute; left: 20px; right: 20px; bottom: calc(env(safe-area-inset-bottom,0px) + 26px); z-index: 3; }
+  @media (min-width: 900px) { .chbar { left: 48px; right: 48px; bottom: 40px; } }
+  .chbar-line { height: 2px; background: rgba(255,255,255,.2); border-radius: 2px; overflow: hidden; }
+  .chbar-line i { display: block; height: 100%; background: #fff; transform-origin: 0 50%; transform: scaleX(0); }
+  .chbar ol { list-style: none; display: flex; justify-content: space-between; margin: 12px 0 0; padding: 0; }
+  .chbar li { font: 700 .7rem/1 "Be Vietnam Pro", sans-serif; letter-spacing: .12em; text-transform: uppercase; color: rgba(255,255,255,.5); cursor: pointer; padding: 6px 0; transition: color .3s; }
+  .chbar li.done { color: rgba(255,255,255,.75); } .chbar li.on { color: #fff; }
+  .chbar li.on::before { content: ""; display: inline-block; width: 6px; height: 6px; border-radius: 50%; background: #ff5a5f; margin-right: 6px; vertical-align: 1px; }
+  .story .skip { top: 108px; }
+  .cue { bottom: 46% !important; top: auto !important; }
+  .story .rail, .story .loading3d, #house3d { display: none !important; }
+  @media (prefers-reduced-motion: reduce) { .story { height: auto !important; } .story-stage { position: relative; height: 100svh; } .fr { opacity: 0 !important; } .fr:last-child { opacity: 1 !important; } .cue, .skip { display: none; } }
+
+  /* paint this wall + quick quote: same dark, editorial look */
+  .pw, .qq { background: #0a0a0b !important; color: #fff; padding: clamp(72px, 11vw, 130px) 0 !important; overflow: visible !important; }
+  .qq { background: #111214 !important; }
+  .pw-in, .qq-in { display: grid; gap: 34px; align-items: center; }
+  @media (min-width: 900px) { .pw-in { grid-template-columns: minmax(0,.8fr) minmax(0,1.2fr); gap: 56px; } .qq-in { grid-template-columns: minmax(0,1fr) minmax(0,1fr); gap: 56px; } }
+  .pw-kicker { display: block; font: 700 .74rem/1 "Be Vietnam Pro", sans-serif; letter-spacing: .16em; text-transform: uppercase; color: rgba(255,255,255,.65); margin-bottom: 14px; text-align: left; }
+  .pw-h, section .pw-h { margin: 0 !important; font-family: "Instrument Serif", Georgia, serif !important; font-weight: 400 !important; font-size: clamp(2.9rem, 10vw, 5.4rem) !important; line-height: .98 !important; letter-spacing: -.025em !important; color: #fff !important; text-align: left !important; }
+  .pw-h em { font-style: italic; color: #ff5a5f; }
+  .pw-sub { margin: 16px 0 0; color: rgba(255,255,255,.78); font-size: 1.08rem; line-height: 1.5; max-width: 34ch; text-align: left; }
+  .pw-meter { display: flex; align-items: baseline; gap: 10px; margin-top: 26px; }
+  .pw-meter b { font: 400 3.4rem/1 "Instrument Serif", Georgia, serif; color: #fff; }
+  .pw-meter span { color: rgba(255,255,255,.6); font-weight: 600; letter-spacing: .08em; text-transform: uppercase; font-size: .75rem; }
+  .pw-done { margin: 14px 0 0; color: #fff; font-size: 1.05rem; opacity: 0; transform: translateY(8px); transition: opacity .4s, transform .5s; text-align: left; }
+  .pw-done.on { opacity: 1; transform: none; }
+  .pw-link { background: none; border: 0; color: #ff5a5f; font: 700 1.02rem "Be Vietnam Pro", sans-serif !important; cursor: pointer; padding: 0 0 0 6px; }
+  .pw-reset { margin-top: 18px; background: none; border: 1.5px solid rgba(255,255,255,.4); color: #fff; border-radius: 999px; min-height: 44px; padding: 0 18px; font: 600 .95rem "Be Vietnam Pro", sans-serif !important; cursor: pointer; }
+  .pw-box { position: relative; aspect-ratio: 3 / 2; border-radius: 22px; overflow: hidden; box-shadow: 0 30px 80px rgba(0,0,0,.5); background: #222; touch-action: none; }
+  #pw-canvas { width: 100%; height: 100%; display: block; cursor: crosshair; touch-action: none; }
+  .pw-hint { position: absolute; inset: 0; display: grid; place-items: center; pointer-events: none; transition: opacity .4s; }
+  .pw-hint span { background: rgba(0,0,0,.55); -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px); color: #fff; padding: 12px 20px; border-radius: 999px; font-weight: 700; animation: pwh 1.8s ease-in-out infinite; }
+  .pw-hint.off { opacity: 0; }
+  @keyframes pwh { 0%,100% { transform: translateX(-18px); } 50% { transform: translateX(18px); } }
+  .qq-card { background: #1a1b1f; border: 1px solid rgba(255,255,255,.08); border-radius: 24px; padding: 26px; }
+  .qq-q { margin: 0 0 12px; font-weight: 700; color: #fff; text-align: left; }
+  .qq-chips { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 22px; }
+  .qq-chips button { min-height: 46px; padding: 0 18px; border-radius: 999px; border: 1.5px solid rgba(255,255,255,.22); background: transparent; color: #fff; font: 600 .98rem/1 "Be Vietnam Pro", sans-serif !important; cursor: pointer; transition: background .15s, border-color .15s, color .15s; }
+  .qq-chips button:hover { border-color: #fff; }
+  .qq-chips button[aria-pressed="true"] { background: #fff; color: #111; border-color: #fff; }
+  .qq-go { width: 100%; margin-top: 4px; }
+  .qq-err { color: #ff8a8e; min-height: 1.2em; margin: 10px 0 0; font-weight: 600; }
+
+  /* ===== v51: pressure-wash-video inspired tools ===== */
+  .pw-bar { height: 4px; background: rgba(255,255,255,.14); border-radius: 4px; margin-top: 12px; max-width: 320px; overflow: hidden; }
+  .pw-bar i { display: block; height: 100%; width: 0; background: #ff5a5f; border-radius: 4px; transition: width .2s; }
+  .pw-btns { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 20px; }
+  .pw-auto { min-height: 46px; padding: 0 20px; border-radius: 999px; border: 0; background: #fff; color: #111; font: 700 .98rem "Be Vietnam Pro", sans-serif !important; cursor: pointer; }
+  .pw-btns .pw-reset { margin-top: 0; }
+  .cmp { background: #0a0a0b !important; color: #fff; padding: clamp(64px, 10vw, 120px) 0 !important; overflow: visible !important; }
+  .cmp-box { position: relative; margin-top: 30px; aspect-ratio: 16 / 10; border-radius: 24px; overflow: hidden; box-shadow: 0 30px 80px rgba(0,0,0,.5); touch-action: pan-y; user-select: none; cursor: ew-resize; }
+  @media (max-width: 600px) { .cmp-box { aspect-ratio: 4 / 5; } }
+  .cmp-box > img, .cmp-before img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 55%; pointer-events: none; }
+  .cmp-before { position: absolute; inset: 0; clip-path: inset(0 calc(100% - var(--x)) 0 0); }
+  .cmp-handle { position: absolute; top: 0; bottom: 0; left: var(--x); width: 2px; margin-left: -1px; background: #fff; box-shadow: 0 0 18px rgba(0,0,0,.4); pointer-events: none; }
+  .cmp-handle i { position: absolute; top: 50%; left: 50%; width: 52px; height: 52px; margin: -26px 0 0 -26px; border-radius: 50%; background: #fff; box-shadow: 0 8px 26px rgba(0,0,0,.35); }
+  .cmp-handle i::before, .cmp-handle i::after { content: ""; position: absolute; top: 50%; width: 0; height: 0; margin-top: -6px; border: 6px solid transparent; }
+  .cmp-handle i::before { left: 9px; border-right-color: #111; } .cmp-handle i::after { right: 9px; border-left-color: #111; }
+  .cmp-lab { position: absolute; top: 16px; padding: 7px 12px; border-radius: 999px; background: rgba(0,0,0,.5); -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px); color: #fff; font: 700 .72rem/1 "Be Vietnam Pro", sans-serif; letter-spacing: .12em; text-transform: uppercase; pointer-events: none; }
+  .cmp-lab.l { left: 16px; } .cmp-lab.r { right: 16px; }
+  .cmp-range { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; margin: 0; pointer-events: none; }
+  .fin { background: #111214 !important; color: #fff; padding: clamp(64px, 10vw, 120px) 0 !important; overflow: visible !important; }
+  .fin-in { display: grid; gap: 30px; align-items: center; }
+  @media (min-width: 900px) { .fin-in { grid-template-columns: 1fr 1fr; gap: 56px; } }
+  .fin-tabs { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 24px; }
+  .fin-tabs button { min-height: 46px; padding: 0 18px; border-radius: 999px; border: 1.5px solid rgba(255,255,255,.22); background: transparent; color: #fff; font: 600 .98rem/1 "Be Vietnam Pro", sans-serif !important; cursor: pointer; transition: background .15s, color .15s, border-color .15s; }
+  .fin-tabs button[aria-selected="true"] { background: #fff; color: #111; border-color: #fff; }
+  .fin-card { background: #1a1b1f; border: 1px solid rgba(255,255,255,.08); border-radius: 24px; padding: 26px; text-align: center; }
+  .gauge { width: min(320px, 100%); display: block; margin: 0 auto; }
+  .g-track, .g-fill { fill: none; stroke-width: 12; stroke-linecap: round; }
+  .g-track { stroke: rgba(255,255,255,.12); } .g-fill { stroke: #ff5a5f; transition: stroke-dashoffset .7s cubic-bezier(.2,.8,.2,1); }
+  #g-needle { transition: transform .7s cubic-bezier(.34,1.4,.5,1); } #g-needle line { stroke: #fff; stroke-width: 4; stroke-linecap: round; } #g-needle circle { fill: #fff; }
+  .g-scale { display: flex; justify-content: space-between; max-width: 340px; margin: 6px auto 0; font-size: .66rem; letter-spacing: .06em; text-transform: uppercase; color: rgba(255,255,255,.5); font-weight: 700; }
+  .fin-name { font: 400 2.6rem/1 "Instrument Serif", Georgia, serif; margin: 20px 0 8px; color: #fff; }
+  .fin-why { color: rgba(255,255,255,.8); margin: 0 auto 22px; max-width: 40ch; line-height: 1.55; min-height: 4.6em; }
+  .fin-go { width: 100%; }
+  .fq { position: fixed; right: 16px; bottom: calc(env(safe-area-inset-bottom,0px) + 16px); z-index: 90; display: inline-flex; align-items: center; gap: 10px; min-height: 54px; padding: 0 22px; border-radius: 999px; border: 0; background: var(--red); color: #fff; font: 700 1rem/1 "Be Vietnam Pro", sans-serif !important; box-shadow: 0 14px 34px rgba(229,32,39,.45), 0 0 0 1px rgba(255,255,255,.15) inset; cursor: pointer; opacity: 0; transform: translateY(20px) scale(.96); pointer-events: none; transition: opacity .35s, transform .45s cubic-bezier(.2,.8,.2,1); }
+  .fq.on { opacity: 1; transform: none; pointer-events: auto; }
+  .fq-dot { width: 8px; height: 8px; border-radius: 50%; background: #fff; box-shadow: 0 0 0 0 rgba(255,255,255,.7); animation: fqp 2s infinite; }
+  @keyframes fqp { 0% { box-shadow: 0 0 0 0 rgba(255,255,255,.6); } 70% { box-shadow: 0 0 0 10px rgba(255,255,255,0); } 100% { box-shadow: 0 0 0 0 rgba(255,255,255,0); } }
+
+  /* ===== v52: auto-play hero ===== */
+  .story { height: auto !important; }
+  .story-stage { position: relative !important; height: 100svh !important; min-height: 560px; max-height: 1000px; }
+  .fr { opacity: 0 !important; transform: scale(1.0); transition: opacity .9s ease, transform 3.2s cubic-bezier(.2,.6,.2,1) !important; }
+  .fr.on { opacity: 1 !important; transform: scale(1.06); }
+  .fr.past { opacity: 0 !important; }
+  .chbar ol { gap: 8px; margin: 0; }
+  .chbar li { flex: 1; padding: 0 !important; } .chbar li.on::before { display: none !important; }
+  .chbar button { display: block; width: 100%; background: none; border: 0; padding: 10px 0 4px; cursor: pointer; color: rgba(255,255,255,.55); font: 700 .66rem/1 "Be Vietnam Pro", sans-serif !important; letter-spacing: .12em; text-transform: uppercase; text-align: left; position: relative; }
+  .chbar button::before { content: ""; position: absolute; top: 0; left: 0; right: 0; height: 3px; border-radius: 3px; background: rgba(255,255,255,.25); }
+  .chbar button i { position: absolute; top: 0; left: 0; right: 0; height: 3px; border-radius: 3px; background: #fff; transform-origin: 0 50%; transform: scaleX(0); }
+  .chbar button.on, .chbar button.done { color: #fff; }
+  .chbar-line { display: none; }
+  .playb { position: absolute; right: 20px; top: 98px; z-index: 3; width: 44px; height: 44px; border-radius: 50%; border: 1px solid rgba(255,255,255,.4); background: rgba(0,0,0,.35); -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px); cursor: pointer; display: grid; place-items: center; }
+  @media (min-width: 900px) { .playb { right: 48px; top: 108px; } }
+  .playb span { width: 12px; height: 14px; border-left: 4px solid #fff; border-right: 4px solid #fff; box-sizing: border-box; }
+  .playb.paused span { width: 0; height: 0; border: 0; border-left: 13px solid #fff; border-top: 8px solid transparent; border-bottom: 8px solid transparent; margin-left: 4px; }
+  .playb.replay span { width: 16px; height: 16px; border: 3px solid #fff; border-right-color: transparent; border-radius: 50%; margin: 0; }
+  .story .skip, .story .cue { display: none !important; }
+
+  /* ===== v53: ONE theme sitewide (dark, editorial) ===== */
+  html, body, main { background: #0a0a0b !important; color: #fff; }
+  main > section, main > section#jobs, main > section#owner, main > section#crew, main > section#partner, main > section#reviews, main > section.process, main > section.owner-bg, main > section.crew-bg { background: #0a0a0b !important; color: #fff !important; border: 0 !important; }
+  main > section:nth-of-type(even), main > section#owner, main > section#process { background: #111214 !important; }
+  main > section::before, main > section::after, .owner-bg::before, .crew-bg::before, .book-glow { display: none !important; }
+  main > section .wrap { position: relative; z-index: 1; }
+  main > section h2, main > section .owner-text h2 { font-family: "Instrument Serif", Georgia, "Times New Roman", serif !important; font-weight: 400 !important; font-size: clamp(2.9rem, 10vw, 5.4rem) !important; line-height: .98 !important; letter-spacing: -.025em !important; color: #fff !important; text-align: left !important; text-transform: none !important; }
+  main > section h2 em, main > section h3 em { font-style: italic; color: #ff5a5f; }
+  main > section .eyebrow, main > section .kicker, main > section .pw-kicker { display: block !important; font: 700 .74rem/1 "Be Vietnam Pro", sans-serif !important; letter-spacing: .16em !important; text-transform: uppercase !important; color: rgba(255,255,255,.65) !important; background: none !important; padding: 0 !important; margin: 0 0 14px !important; box-shadow: none !important; text-align: left !important; }
+  main > section p, main > section .lede, main > section li, main > section span, main > section small { color: rgba(255,255,255,.8); }
+  main > section strong, main > section b, main > section h3, main > section h4 { color: #fff !important; }
+  main > section h3 { font-family: "Be Vietnam Pro", sans-serif !important; font-weight: 700 !important; letter-spacing: -.01em !important; }
+  main > section .step h3 { font-family: "Instrument Serif", Georgia, serif !important; font-weight: 400 !important; font-size: clamp(2.4rem, 7vw, 3.8rem) !important; }
+  main > section .lede { text-align: left !important; margin-left: 0 !important; }
+  /* cards and panels */
+  main > section .card, main > section .member, main > section .review, main > section .rev, main > section .owner-card, main > section .dx-card, main > section .job, main > section .slide, main > section .apply, main > section .card-form, main > section .tile, main > section article:not(.step) {
+    background: #17181c !important; border: 1px solid rgba(255,255,255,.08) !important; box-shadow: 0 20px 50px rgba(0,0,0,.35) !important; color: #fff !important; }
+  main > section .step { border-color: rgba(255,255,255,.1) !important; }
+  .steps { border-color: rgba(255,255,255,.1) !important; }
+  main > section .dx-copy p, main > section .fine { color: rgba(255,255,255,.6) !important; }
+  main > section .dx-copy h2 { color: #fff !important; }
+  main > section .dx-logo { background: #fff; }
+  main > section a:not(.btn):not(.sbtn) { color: #fff; }
+  main > section img { border-color: rgba(255,255,255,.08) !important; }
+  /* buttons match the hero */
+  main > section .btn { background: var(--red) !important; border-color: var(--red) !important; color: #fff !important; border-radius: 999px !important; }
+  main > section .btn.ghost, main > section .btn.outline { background: transparent !important; border: 1.5px solid rgba(255,255,255,.5) !important; }
+  main > section#process, main > section#jobs { padding-top: clamp(72px, 11vw, 130px) !important; }
+  main > section h2 { margin-bottom: 18px !important; }
+  /* reviews: left aligned, readable */
+  #reviews .wrap > * { text-align: left; }
+  /* top bar sits on dark everywhere */
+  header.bar .wrap { box-shadow: 0 10px 30px rgba(0,0,0,.45) !important; }
+
+  main > section .member .portrait, main > section .member [class*=portrait], main > section .member .ph-img { background: #222429 !important; color: rgba(255,255,255,.35) !important; } main > section .member .portrait svg, main > section .member .portrait * { color: rgba(255,255,255,.35) !important; fill: rgba(255,255,255,.25) !important; }
+
+  /* v54: no-house opening */
+  .fr-roll, .fr-detail, .fr-done { overflow: hidden; }
+  .fr-roll > img, .fr-detail > img, .roll-coat img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+  .roll-coat { position: absolute; inset: 0; clip-path: inset(0 100% 0 0); }
+  .fr-roll.on .roll-coat { animation: coat 2.1s cubic-bezier(.45,.05,.3,1) .25s forwards; }
+  @keyframes coat { to { clip-path: inset(0 0 0 0); } }
+  .roller { position: absolute; top: 0; bottom: 0; width: 26px; left: -40px; background: linear-gradient(90deg, rgba(255,255,255,0), rgba(255,255,255,.55), rgba(255,255,255,0)); filter: blur(2px); }
+  .fr-roll.on .roller { animation: rollr 2.1s cubic-bezier(.45,.05,.3,1) .25s forwards; }
+  @keyframes rollr { from { left: -40px; } to { left: 100%; } }
+  .fr-detail > img { transform: scale(1.6); transform-origin: 30% 40%; }
+  .fr-detail .trim { position: absolute; top: 0; bottom: 0; left: 62%; width: 14%; background: linear-gradient(90deg, #e9e8e3, #ffffff 40%, #dcdbd5); box-shadow: -12px 0 30px rgba(0,0,0,.45); transform: scaleY(0); transform-origin: top; }
+  .fr-detail.on .trim { animation: trim 1.1s cubic-bezier(.2,.8,.2,1) .2s forwards; }
+  @keyframes trim { to { transform: scaleY(1); } }
+  @media (max-width: 899px) { .fr-detail .trim { left: 66%; width: 22%; top: 0; } }
+  .fr-done { background: radial-gradient(90% 70% at 70% 35%, #F0323A 0%, #E52027 45%, #8f1015 100%); }
+  .fr-done .done-logo { position: absolute; width: min(70vw, 520px); left: 50%; top: 32%; transform: translate(-50%,-50%); filter: drop-shadow(0 20px 50px rgba(0,0,0,.35)); }
+  @media (min-width: 900px) { .fr-done .done-logo { left: 72%; top: 46%; width: min(34vw, 520px); } }
+  .fr.on.fr-done { transform: none !important; }
+  /* ===== RED THEME ===== */
+  :root{--red:#E52027;--rd:#C8141C;--rdd:#9E0E14;--redbg:#D9141C}
+  html, body, main { background: #D9141C !important; color: #fff !important; }
+  main > section:not(.story):not(.closer), .pw, .qq, .cmp, .fin, .process, .partner, .crew-bg, .owner-bg, #reviews, #jobs, #crew, #owner, #partner, #process { background: #D9141C !important; color: #fff !important; }
+  main > section:not(.story):not(.closer):nth-of-type(even), .qq, .fin, #owner, #process, #partner { background: #B8101A !important; }
+  section::before { background: radial-gradient(38% 36% at 14% 18%, rgba(255,255,255,.16), transparent 70%), radial-gradient(32% 32% at 88% 82%, rgba(0,0,0,.28), transparent 70%) !important; }
+  section:nth-of-type(even)::before { background: radial-gradient(36% 34% at 86% 16%, rgba(255,255,255,.14), transparent 70%), radial-gradient(34% 34% at 10% 86%, rgba(0,0,0,.3), transparent 70%) !important; }
+  section { border-top-color: rgba(255,255,255,.18) !important; }
+  h1 em, h2 em, h3 em, .big em, .ch .big em { color: #0a0a0b !important; }
+  .story .ch .big em, .story .big em { color: #fff !important; }
+  .lede, .sub, p, .muted { color: rgba(255,255,255,.92); }
+  .step, .review, .track, .job, .products article, .card-form, .member .portrait { background: rgba(0,0,0,.28) !important; border-color: rgba(255,255,255,.25) !important; color: #fff; }
+  .card-form, .card-form label, .card-form h3 { color: #fff !important; }
+  .card-form input, .card-form select, .card-form textarea { color: #111 !important; background: #fff !important; }
+  .step p, .job p, .review blockquote, .chipname, .member p { color: rgba(255,255,255,.9) !important; }
+  .step .num, .kicker, .perks b, .dots button.on { background: #0a0a0b !important; color: #fff !important; }
+  .step, .review, .products article, .job .label, .slide .label { border-top-color: rgba(255,255,255,.9) !important; }
+  .btn, .sbtn:not(.ghost), .sl-btn, .callnow { background: #0a0a0b !important; border-color: #0a0a0b !important; color: #fff !important; box-shadow: 0 10px 28px rgba(0,0,0,.35) !important; }
+  .btn:hover, .sbtn:hover { box-shadow: 0 12px 32px rgba(0,0,0,.5) !important; }
+  .bar .wrap { background: #0a0a0b !important; border-color: rgba(255,255,255,.18) !important; }
+  .bar .btn { background: #E52027 !important; border-color: #E52027 !important; }
+  .progress, .prog { background: #fff !important; }
+  .dots button { background: rgba(255,255,255,.45) !important; }
+  .dots button.on { background: #0a0a0b !important; }
+  .book { background: #0a0a0a !important; border-top: 6px solid #E52027 !important; }
+  .book, .book h2, .book p { color: #fff !important; }
+  .book .btn, .book .callnow { background: #E52027 !important; border-color: #E52027 !important; }
+  footer { background: #0a0a0a !important; color: #ddd; }
+  .partner.compact, .cans { background: transparent !important; }
+  .cans-track img { box-shadow: 0 18px 44px rgba(0,0,0,.35), 0 0 0 1px rgba(255,255,255,.25) !important; }
+  .qq, .qq * { color: #fff; }
+  .qq-chips button { background: rgba(0,0,0,.25) !important; border-color: rgba(255,255,255,.4) !important; color: #fff !important; }
+  .qq-chips button[aria-pressed="true"] { background: #0a0a0b !important; border-color: #0a0a0b !important; }
+
+  /* red theme: beat id-level rules */
+  main > section#jobs, main > section#owner, main > section#crew, main > section#partner, main > section#reviews, main > section#process, main > section#quote, main > section#same-house, main > section#paint-wall, main > section#finish, main > section.process, main > section.partner, main > section.crew-bg, main > section.owner-bg { background: #D9141C !important; color: #fff !important; }
+  main > section#owner, main > section#process, main > section#partner, main > section#quote, main > section#finish, main > section#crew, main > section#reviews { background: #B8101A !important; }
+  main > section#jobs, main > section#same-house, main > section#paint-wall { background: #D9141C !important; }
+  main > section#owner em, main > section#owner h2, main > section#owner .role { color: #fff !important; }
+  main > section#owner em { color: #0a0a0b !important; }
+  main > section#reviews h2, main > section#jobs h2, main > section#crew h2, main > section#process h2, main > section#partner h2 { color: #fff !important; }
+  .eyebrow { color: #fff !important; opacity: .85; }
+  .owner-text .role { color: #fff !important; }
+</style>
+<style>
+  /* new house photos in the story: per-frame focus on the painter */
+  .fr.ph { object-position: var(--op, 50% 46%); }
+  @media (min-width: 900px) { .fr.ph { object-position: 50% 42% !important; } }
+
+</style>
 </head>
-<body id="top" class="home">
-  <a class="skip-link" href="#main">Skip to content</a>
+<body>
 
-  <header class="site-header">
+<div class="progress" id="progress"></div>
+<header class="bar">
+  <div class="wrap">
+    <a class="brand" href="#top"><img class="logo" src="logo-student-works.png" alt="Student Works Painting"></a>
+    <nav aria-label="Sections" id="site-nav">
+      <a href="#jobs">Our jobs</a>
+      <a href="#owner">About us</a>
+      <a href="#reviews">Reviews</a>
+    </nav>
+    <button class="menu-btn" id="menu-btn" type="button" aria-label="Menu" aria-expanded="false" aria-controls="site-nav"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="story" id="story" aria-label="A house being sanded, cleaned, primed and painted">
+    <div class="story-stage">
+      <div class="frames">
+        <video class="fr ph" style="--op:64% 46%" poster="s1-sand.jpg" muted playsinline loop preload="metadata" aria-label="Painter sanding peeling paint off the siding"><source src="s1-sand.mp4" type="video/mp4"></video>
+        <video class="fr ph" style="--op:58% 46%" poster="s2-clean.jpg" muted playsinline loop preload="metadata" aria-label="Painter washing the sanded siding with a long-handled brush"><source src="s2-clean.mp4" type="video/mp4"></video>
+        <video class="fr ph" style="--op:58% 46%" poster="s3-prime.jpg" muted playsinline loop preload="metadata" aria-label="Painter rolling white primer onto taped siding"><source src="s3-prime.mp4" type="video/mp4"></video>
+        <video class="fr ph" style="--op:66% 46%" poster="s4-paint.jpg" muted playsinline loop preload="metadata" aria-label="Painter cutting in crisp trim beside freshly painted white siding"><source src="s4-paint.mp4" type="video/mp4"></video>
+        <div class="fr fr-done"><img src="logo-transparent-w.png" alt="" class="done-logo"></div>
+      </div>
+      <div class="shade" aria-hidden="true"></div>
+      <div class="ring" aria-hidden="true"><svg viewBox="0 0 44 44"><circle cx="22" cy="22" r="19"/><circle class="ring-fg" cx="22" cy="22" r="19"/></svg><b class="ring-n">0</b></div>
+      <div class="chs">
+        <div class="ch" data-ch="0"><span class="tag">01 &middot; Sanding</span><h2 class="big">Sand it <em>smooth.</em></h2><p class="sub">Every flake of loose, peeling paint comes off first.</p></div>
+        <div class="ch" data-ch="1"><span class="tag">02 &middot; Cleaning</span><h2 class="big">Wash it <em>clean.</em></h2><p class="sub">Dust and grime out, so the new coat grips and lasts.</p></div>
+        <div class="ch" data-ch="2"><span class="tag">03 &middot; Priming</span><h2 class="big">Prime it <em>right.</em></h2><p class="sub">Taped, covered and primed, so the colour goes on even.</p></div>
+        <div class="ch" data-ch="3"><span class="tag">04 &middot; Painting</span><h2 class="big">Then we <em>paint.</em></h2><p class="sub">Premium Dulux paint, cut in by hand, top to bottom.</p></div>
+        <div class="ch" data-ch="4"><span class="tag">05 &middot; Done</span><h1 class="big">Do it once. <em>Do it right.</em></h1><p class="sub">Student Works Painting &middot; Forest Hill, Toronto. Residential and commercial.</p>
+          <div class="cta"><button class="sbtn" type="button" data-book>Book a free quote</button><a class="sbtn ghost" href="#jobs">See our jobs</a></div></div>
+      </div>
+      <div class="chbar"><ol><li><button type="button"><i></i>Sand</button></li><li><button type="button"><i></i>Clean</button></li><li><button type="button"><i></i>Prime</button></li><li><button type="button"><i></i>Paint</button></li><li><button type="button"><i></i>Done</button></li></ol></div>
+      <button type="button" class="playb" id="playb" aria-label="Pause"><span class="i-pause"></span></button>
+    </div>
+  </section>
+
+
+  <section id="jobs">
     <div class="wrap">
-      <a class="wordmark" href="./"><img src="images/logo-fhsp-header.png" width="400" height="234" alt="ForestHill Student Painters"></a>
-      <div class="header-actions">
-        <a class="button button--call" href="tel:+16473888488" aria-label="Call 647-388-8488"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg><span>Call</span><span class="call-number"> 647-388-8488</span></a>
-        <a class="button button--header button--cta" href="#book">Book a quote</a>
+      <span class="eyebrow">Recent work</span>
+      <h2>Our <em>jobs.</em></h2>
+      <div class="slider">
+        <button class="sl-btn prev" type="button" aria-label="Previous">&#8249;</button>
+        <div class="track" id="jobs-track"></div>
+        <button class="sl-btn next" type="button" aria-label="Next">&#8250;</button>
+      </div>
+      <div class="dots" id="jobs-dots"></div>
+    </div>
+  </section>
+
+  <section id="owner" class="owner-bg">
+    <div class="wrap owner-grid">
+      <figure class="owner-fig">
+        <div class="owner-photo" id="owner-photo"><img src="alex-portrait.jpg" alt="Alexander Frook"></div>
+      </figure>
+      <div class="owner-text">
+        <span class="kicker">Owner/Operator</span>
+        <h2>Meet <em>Alexander Frook.</em></h2>
+        <p class="role">Owner/Operator, Student Works Painting</p>
+        <p>This coming season, I'll be running the Student Works Painting division in Forest Hill! I'm a graduate of Forest Hill Collegiate Institute and I'm headed into my second year of mechanical engineering at the University of Guelph. I'll be devoting my season to painting homes and servicing past, present and future clients, possibly you! I'm bringing plenty of painting experience from across Grey-Bruce to our neighborhood.</p>
+        <p>It's my goal to run one of the top Student Works divisions in the province this year. Running a successful painting business means combining a large number of projects with top levels of service, quality and customer satisfaction, and that's exactly what I'm aiming for.</p>
+        <p>No matter what type of painting or staining project you have in mind, residential or commercial, we can help with a crew you can count on in the Forest Hill area.</p>
+        <p>I'd welcome the chance to earn your business. <a href="#book" style="color:var(--red);font-weight:800">Book a call</a> and let's talk through your project.</p>
       </div>
     </div>
-  </header>
+  </section>
 
-  <main id="main" tabindex="-1">
-
-    <!-- THE STORY: plays on its own like a video (js/story.js): logo, the film with words above it, then Book a quote -->
-    <section class="story" aria-labelledby="story-title" aria-describedby="story-desc">
-      <h1 class="visually-hidden" id="story-title">ForestHill Student Painters, house painting in Toronto</h1>
-      <p class="visually-hidden" id="story-desc">A short film that plays on its own: Toronto from the air, down into Forest Hill, then a stone house being painted. Navy walls with white trim, a yellow front door, a black garage door and a stained deck. It ends on the ForestHill Student Painters logo.</p>
-
-      <div class="story__track" data-track>
-        <div class="stage" data-stage>
-
-          <div class="hud" aria-hidden="true">
-            <p class="fig" data-hud-eyebrow></p>
-            <p class="hud__lead" data-hud-lead>Located in</p>
-            <div class="hud__slot"><p class="hud__place" data-hud-place>Toronto</p><p class="hud__place hud__place--ghost" data-hud-ghost aria-hidden="true" hidden></p></div>
-            <p class="hud__sub" data-hud-sub>Lake Ontario to Steeles</p>
-            <p class="hud__chip" data-hud-chip><i data-hud-swatch></i><span data-hud-colour></span></p>
-            <ol class="hud__steps" data-hud-steps hidden aria-hidden="true"></ol>
-          </div>
-
-          <!-- the drawings, in their own row: nothing is ever drawn under the words -->
-          <div class="scene-area" data-scene>
-            <div class="layer" data-layer="toronto">
-              <svg class="scene" viewBox="0 0 1000 520" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Map of Toronto, from Lake Ontario north to Steeles Avenue, with the Humber and Don valleys and the main highways.">
-                <g class="cam"><!-- TORONTO:START --><path class="m-land" d="M-600 -600L1600 -600L1600 100L1000 140L930 170L850 215L760 270L680 315L610 352L560 370L500 385L445 395L400 392L330 400L265 405L205 410L170 425L90 455L0 470L-600 480Z"/><path class="m-lake" d="M-600 480L0 470L90 455L170 425L205 410L265 405L330 400L400 392L445 395L500 385L560 370L610 352L680 315L760 270L850 215L930 170L1000 140L1600 100L1600 1400L-600 1400Z"/><path class="m-ripple" d="M560 430L620 430M640 452L700 452M720 410L780 410M300 470L360 470M420 488L480 488M820 330L880 330M900 300L960 300M120 500L180 500M680 500L740 500"/><path class="m-land m-shore" d="M300 424L330 436L372 442L420 443L452 430L456 418L440 416L420 426L380 430L340 426L312 416Z"/><path class="m-land m-shore" d="M470 398L480 420L492 446L506 462L512 458L498 440L486 414L478 396Z"/><path class="m-shoreline" d="M0 470C15 467.5 61.7 462.5 90 455C118.3 447.5 150.8 432.5 170 425C189.2 417.5 189.2 413.3 205 410C220.8 406.7 244.2 406.7 265 405C285.8 403.3 307.5 402.2 330 400C352.5 397.8 380.8 392.8 400 392C419.2 391.2 428.3 396.2 445 395C461.7 393.8 480.8 389.2 500 385C519.2 380.8 541.7 375.5 560 370C578.3 364.5 590 361.2 610 352C630 342.8 655 328.7 680 315C705 301.3 731.7 286.7 760 270C788.3 253.3 821.7 231.7 850 215C878.3 198.3 905 182.5 930 170C955 157.5 988.3 145 1000 140"/><path class="m-ravine" d="M205 410C204.2 403.3 203.2 384.7 200 370C196.8 355.3 187.7 338.3 186 322C184.3 305.7 193.3 289 190 272C186.7 255 172.7 238.7 166 220C159.3 201.3 156 180 150 160C144 140 136.3 120 130 100C123.7 80 116.7 63.3 112 40C107.3 16.7 103.7 -26.7 102 -40"/><path class="m-ravine" d="M472 397C471 390.8 466 372.5 466 360C466 347.5 468 335 472 322C476 309 484.5 294 490 282C495.5 270 502.5 255.3 505 250"/><path class="m-ravine" d="M505 250C500.8 242.5 488.3 220 480 205C471.7 190 461.7 177.5 455 160C448.3 142.5 444.5 120 440 100C435.5 80 431 63.3 428 40C425 16.7 423 -26.7 422 -40"/><path class="m-ravine" d="M505 250C509.2 241.7 523.3 216.7 530 200C536.7 183.3 541.3 168.3 545 150C548.7 131.7 549.5 121.7 552 90C554.5 58.3 558.7 -18.3 560 -40"/><path class="m-park" d="M246 322L270 322L276 350L268 372L248 372L240 346Z"/><path class="m-river" d="M205 410C204.2 403.3 203.2 384.7 200 370C196.8 355.3 187.7 338.3 186 322C184.3 305.7 193.3 289 190 272C186.7 255 172.7 238.7 166 220C159.3 201.3 156 180 150 160C144 140 136.3 120 130 100C123.7 80 116.7 63.3 112 40C107.3 16.7 103.7 -26.7 102 -40"/><path class="m-river" d="M472 397C471 390.8 466 372.5 466 360C466 347.5 468 335 472 322C476 309 484.5 294 490 282C495.5 270 502.5 255.3 505 250"/><path class="m-river" d="M505 250C500.8 242.5 488.3 220 480 205C471.7 190 461.7 177.5 455 160C448.3 142.5 444.5 120 440 100C435.5 80 431 63.3 428 40C425 16.7 423 -26.7 422 -40"/><path class="m-river" d="M505 250C509.2 241.7 523.3 216.7 530 200C536.7 183.3 541.3 168.3 545 150C548.7 131.7 549.5 121.7 552 90C554.5 58.3 558.7 -18.3 560 -40"/><path class="m-limit" d="M0 470L0 0L1000 0L1000 140"/><path class="m-road" d="M400 392L400 -40"/><path class="m-road" d="M40 322C83.3 321.3 240 319 300 318C360 317 363.3 316.7 400 316C436.7 315.3 483.3 315 520 314C556.7 313 603.3 310.7 620 310"/><path class="m-road" d="M40 252C90 251 280 247 340 246C400 245 340 247.3 400 246C460 244.7 613.3 240.7 700 238C786.7 235.3 883.3 231.3 920 230"/><path class="m-road" d="M180 286C206.7 285.5 303.3 283.5 340 283C376.7 282.5 370 283.5 400 283C430 282.5 500 280.5 520 280"/><path class="m-road" d="M363 395L363 246"/><path class="m-road" d="M340 395L340 -40"/><path class="m-road" d="M389 330L389 150"/><path class="m-road" d="M560 330C583.3 323.3 651.7 307.5 700 290C748.3 272.5 803.3 245.8 850 225C896.7 204.2 958.3 175 980 165"/><path class="m-road" d="M330 246L322 160"/><path class="m-hwy" d="M-40 178C-23.3 177 20 175 60 172C100 169 143.3 165.3 200 160C256.7 154.7 316.7 145.3 400 140C483.3 134.7 593.3 133.7 700 128C806.7 122.3 983.3 109.7 1040 106"/><path class="m-hwy" d="M0 448C15 446 61.7 442.3 90 436C118.3 429.7 150.8 416.3 170 410C189.2 403.7 178.3 402 205 398C231.7 394 297.5 389 330 386C362.5 383 376.3 380.7 400 380C423.7 379.3 460 381.7 472 382"/><path class="m-hwy" d="M472 382C473.7 374.2 477.3 353.3 482 335C486.7 316.7 493.3 293.7 500 272C506.7 250.3 515.3 225.3 522 205C528.7 184.7 535.7 162.8 540 150C544.3 137.2 546 159.7 548 128C550 96.3 551.3 -12 552 -40"/><path class="m-hwy" d="M60 452L60 -40"/><path class="m-hwy" d="M172 158C170 145 163.7 113 160 80C156.3 47 151.7 -20 150 -40"/><!-- TORONTO:END --></g>
-              </svg>
-            </div>
-
-            <div class="layer" data-layer="labels">
-              <svg class="scene" viewBox="0 0 1000 520" preserveAspectRatio="xMidYMid meet" aria-hidden="true">
-                <g class="cam"><!-- TORONTO-LABELS:START --><path class="m-fh" d="M334 245L390 245L390 283L334 283Z"/><text class="m-lbl m-lbl--lake" x="640" y="470">Lake Ontario</text><text class="m-lbl m-lbl--area" x="95" y="270">Etobicoke</text><text class="m-lbl m-lbl--area" x="470" y="60">North York</text><text class="m-lbl m-lbl--area" x="790" y="150">Scarborough</text><text class="m-lbl m-lbl--area" x="405" y="372">Downtown</text><text class="m-lbl m-lbl--small" x="130" y="205">Humber River</text><text class="m-lbl m-lbl--small" x="512" y="228">Don Valley</text><text class="m-lbl m-lbl--small" x="600" y="122">Hwy 401</text><text class="m-lbl m-lbl--small" x="310" y="458">Toronto Islands</text><text class="m-lbl m-lbl--fh" x="344" y="232">Forest Hill</text><g class="m-north" transform="translate(960 470)"><circle r="14"/><path d="M0 -10L5 7L0 3L-5 7Z"/><text y="28">N</text></g><!-- TORONTO-LABELS:END --></g>
-              </svg>
-            </div>
-
-            <div class="layer" data-layer="fh" data-src="images/scenes/forest-hill.svg">
-              <svg class="scene" role="img" aria-label="Street map of Forest Hill, between Bathurst Street and Avenue Road, with tree-lined streets and large lots. One house is marked.">
-                <g class="cam"></g>
-              </svg>
-            </div>
-
-            <div class="layer" data-layer="house" data-src="images/scenes/house.svg">
-              <svg class="scene" role="img" aria-label="Drawing of a two-storey house with an attached garage, a front door with a porch, a balcony over a large deck, and a big fenced backyard.">
-                <g class="cam"></g>
-              </svg>
-            </div>
-
-            <div class="layer" data-layer="kitchen" data-src="images/scenes/kitchen.svg">
-              <svg class="scene" role="img" aria-label="Cutaway drawing of an open-plan kitchen and living room: wood cabinets, an island with stools and pendant lights, a sofa under two big windows, a rug, a coffee table, an armchair, a floor lamp and a plant.">
-                <g class="cam"></g>
-              </svg>
-            </div>
-
-            <!-- Film mode: the filmed story (see #film-data), played like a video. Hidden until switched on. -->
-            <video class="film" data-film hidden muted playsinline preload="auto" poster="images/film/poster.webp" aria-hidden="true" tabindex="-1">
-              <source src="images/film/film.mp4" type="video/mp4">
-            </video>
-            <button class="film-play" type="button" data-film-play hidden aria-label="Play the film"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg><span>Play</span></button>
-
-          <!-- Photo plates from data/scenes.json cover the drawings beat by beat, once your photos are in -->
-            <div class="plates" data-plates></div>
-            <div class="grain" aria-hidden="true"></div>
-
-          </div>
-
-          <div class="hud-foot">
-            <span class="scroll-cue" aria-hidden="true">Scroll</span>
-            <button class="story-ctl" type="button" data-story-ctl hidden aria-label="Pause"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="i-pause" d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z"/><path class="i-play" d="M8 5v14l11-7z"/><path class="i-replay" d="M12 5V2L7 6l5 4V7a5 5 0 1 1-5 5H5a7 7 0 1 0 7-7z"/></svg></button>
-            <div class="finale" data-finale inert>
-              <a class="button button--big button--cta" href="#book">Book a quote</a>
-            </div>
-            <span class="progress" aria-hidden="true"><span data-progress></span></span>
-          </div>
-
-          <!-- Opening screen: the logo fills the screen; scrolling zooms into it (js/story.js). -->
-          <div class="splash" data-splash>
-            <img class="splash__logo" data-splash-logo src="images/logo-fhsp.png" width="1100" height="643" alt="ForestHill Student Painters logo" fetchpriority="high">
-            <button type="button" class="splash__replay" data-splash-replay><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5V2L7 6l5 4V7a5 5 0 1 1-5 5H5a7 7 0 1 0 7-7z"/></svg>Watch again</button>
-            <span class="splash__cue" aria-hidden="true"><i>Scroll</i><svg viewBox="0 0 24 24"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
-          </div>
-
-        </div>
-      </div>
-
-      <!-- The same story as still frames: shown when the visitor prefers reduced motion, or without JavaScript. -->
-      <div class="story-steps" aria-labelledby="steps-title">
-        <div class="story-steps__intro">
-          <img class="steps-logo" src="images/logo-fhsp.png" width="1100" height="643" alt="ForestHill Student Painters logo">
-          <h2 id="steps-title" class="caption">We paint Forest Hill and surrounding areas</h2>
-        </div>
-        <ol class="story-steps__list"><!-- STEPS:START --><li class="sstep"><figure><img src="images/scenes/steps/01-toronto.svg" width="800" height="444" loading="lazy" decoding="async" alt="Map of Toronto from Lake Ontario to Steeles Avenue, with the Humber and Don valleys, the main highways and Forest Hill marked."><figcaption><h3>Toronto</h3></figcaption></figure></li><li class="sstep"><figure><img src="images/scenes/steps/02-forest-hill.svg" width="800" height="800" loading="lazy" decoding="async" alt="Street map of part of Forest Hill: curving streets, large lots with houses and street trees, and one lot marked with a red pin."><figcaption><h3>Forest Hill</h3></figcaption></figure></li><li class="sstep"><figure><img src="images/scenes/steps/03-house.svg" width="800" height="594" loading="lazy" decoding="async" alt="Drawing of the unpainted house: three floors, a garage built into the ground floor, a balcony over a big deck, and a fenced backyard."><figcaption><h3>Residential or Commercial</h3></figcaption></figure></li><li class="sstep"><figure><img src="images/scenes/steps/04-siding.svg" width="800" height="765" loading="lazy" decoding="async" alt="Exteriors painted deep navy, white trim."><figcaption><h3>Exteriors</h3></figcaption></figure></li><li class="sstep"><figure><img src="images/scenes/steps/05-door.svg" width="800" height="587" loading="lazy" decoding="async" alt="Doors painted sunflower yellow."><figcaption><h3>Doors</h3></figcaption></figure></li><li class="sstep"><figure><img src="images/scenes/steps/06-garage.svg" width="800" height="587" loading="lazy" decoding="async" alt="Garage doors painted black."><figcaption><h3>Garage doors</h3></figcaption></figure></li><li class="sstep"><figure><img src="images/scenes/steps/07-walls.svg" width="800" height="630" loading="lazy" decoding="async" alt="Interiors painted bright white."><figcaption><h3>Interiors</h3></figcaption></figure></li><li class="sstep"><figure><img src="images/scenes/steps/08-fence.svg" width="800" height="517" loading="lazy" decoding="async" alt="Fences painted cedar stain."><figcaption><h3>Fences</h3></figcaption></figure></li><li class="sstep"><figure><img src="images/scenes/steps/09-deck-1.svg" width="800" height="512" loading="lazy" decoding="async" alt="Decks and balconies, stage 1 of 4: weathered."><figcaption><h3>Decks and balconies: Weathered</h3><p class="hud__chip is-on"><span>1. Weathered</span></p></figcaption></figure></li><li class="sstep"><figure><img src="images/scenes/steps/09-deck-2.svg" width="800" height="512" loading="lazy" decoding="async" alt="Decks and balconies, stage 2 of 4: pressure washed."><figcaption><h3>Decks and balconies: Pressure washed</h3><p class="hud__chip is-on"><span>2. Pressure washed</span></p></figcaption></figure></li><li class="sstep"><figure><img src="images/scenes/steps/09-deck-3.svg" width="800" height="512" loading="lazy" decoding="async" alt="Decks and balconies, stage 3 of 4: sanded."><figcaption><h3>Decks and balconies: Sanded</h3><p class="hud__chip is-on"><span>3. Sanded</span></p></figcaption></figure></li><li class="sstep"><figure><img src="images/scenes/steps/09-deck-4.svg" width="800" height="512" loading="lazy" decoding="async" alt="Decks and balconies, stage 4 of 4: stained."><figcaption><h3>Decks and balconies: Stained</h3><p class="hud__chip is-on"><span>4. Stained</span></p></figcaption></figure></li><li class="sstep"><figure><img src="images/scenes/steps/99-finished.svg" width="800" height="594" loading="lazy" decoding="async" alt="The finished house: exteriors in deep navy, white trim, doors in sunflower yellow, garage doors in black, fences in cedar stain, decks and balconies in rich walnut stain."><figcaption><h3>ForestHill Student Painters</h3></figcaption></figure></li><li class="sstep sstep--end"><a class="button button--big button--cta" href="#book">Book a quote</a></li><!-- STEPS:END --></ol>
-      </div>
-    </section>
-
-
-    <!-- ===== Added sections (brand pass). The story above, the operator and the booking are unchanged. ===== -->
-    <section class="bsec bsec--cream" id="services" aria-labelledby="services-title">
-      <div class="wrap">
-        <div class="bhead reveal">
-          <p class="eyebrow">What we paint</p>
-          <h2 id="services-title">Exterior &amp; interior painting, done properly.</h2>
-          <p>From the front door to the back deck.</p>
-        </div>
-        <div class="work">
-          <figure class="work__ph work__ph--house reveal">
-            <img src="images/work/navy-house.webp" width="1200" height="900" loading="lazy" decoding="async" alt="Alexander standing in front of a finished house with navy siding, white trim and a yellow front door, giving a thumbs up.">
-          </figure>
-          <figure class="work__ph work__ph--ladder reveal" style="--i:1">
-            <img src="images/work/ladder.webp" width="900" height="1200" loading="lazy" decoding="async" alt="Alexander on a ladder, rolling white paint onto the siding of a house.">
-          </figure>
-        </div>
-        <ul class="svc-list">
-          <li class="reveal" style="--i:0"><h3>Exterior</h3><p>Siding and trim, prepped and painted with clean, crisp lines.</p></li>
-          <li class="reveal" style="--i:1"><h3>Doors</h3><p>Front doors and garage doors, prepped and painted for a clean finish.</p></li>
-          <li class="reveal" style="--i:2"><h3>Interior</h3><p>Walls and trim, with clean lines and your floors and furniture protected.</p></li>
-          <li class="reveal" style="--i:3"><h3>Decks &amp; Fences</h3><p>Pressure washed, sanded smooth, then stained.</p></li>
-        </ul>
-      </div>
-    </section>
-
-    <!-- MEET THE OPERATOR -->
-    <section class="section wrap" id="operator" aria-labelledby="operator-title">
-      <div class="operator">
-        <figure class="operator__photo reveal">
-          <!-- To change the photo: replace images/alex-portrait.jpg (square, about 900 x 900). -->
-          <img src="images/alex-portrait.jpg" width="900" height="900" loading="lazy" decoding="async"
-               alt="Alexander Frook, owner and operator of ForestHill Student Painters.">
-        </figure>
-        <div class="operator__text reveal">
-          <p class="eyebrow">Meet the operator</p>
-          <h2 id="operator-title">Alexander Frook</h2>
-          <p class="operator__role">Owner/Operator, ForestHill Student Painters</p>
-          <!-- BIO START: edit these paragraphs freely. Keep it factual. -->
-          <div class="operator__bio">
-            <p>This season, I'm running the Student Works Painting division in Forest Hill! I'm a graduate of Forest Hill Collegiate Institute and I'm headed into my second year of mechanical engineering at the University of Guelph. I'll be devoting my season to painting homes and servicing past, present and future clients, possibly you! I'm bringing plenty of painting experience from across Grey-Bruce to our neighborhood.</p>
-            <p>It's my goal to run one of the top Student Works divisions in the province this year. Running a successful painting business means combining a large number of projects with top levels of service, quality and customer satisfaction, and that's exactly what I'm aiming for.</p>
-            <p>No matter what type of painting or staining project you have in mind, residential or commercial, we can help with a crew you can count on in the Forest Hill area.</p>
-          </div>
-          <!-- BIO END -->
-          <blockquote class="operator__quote"><p>I'd welcome the chance to earn your business.</p></blockquote>
-          <a class="button button--cta" href="#book">Book a quote</a>
-        </div>
-      </div>
-    </section>
-
-    <!-- CLIENT REVIEWS: hidden until data/reviews.json holds at least one real review the client agreed to share (js/reviews.js).
-         To add one, edit data/reviews.json (instructions are inside it). Never add invented reviews. -->
-    <section class="bsec bsec--cream" id="reviews" aria-labelledby="reviews-title" hidden>
-      <div class="wrap">
-        <div class="bhead reveal">
-          <p class="eyebrow">Reviews</p>
-          <h2 id="reviews-title">What our clients say.</h2>
-        </div>
-        <ul class="rev-grid" data-reviews></ul>
-        <p class="rev-more reveal">Worked with us? <a href="mailto:paintwithfrook@gmail.com?subject=Review%20for%20ForestHill%20Student%20Painters">Send us a few words</a> and we may add your review here.</p>
-      </div>
-    </section>
-
-    <section class="bsec" id="process" aria-labelledby="process-title">
-      <div class="wrap">
-        <div class="bhead bhead--center reveal">
-          <p class="eyebrow">How it works</p>
-          <h2 id="process-title">Four steps to a fresh finish.</h2>
-        </div>
-        <ol class="pstep reveal">
-          <li style="--i:0"><span class="pstep__no">01</span><h3>Call</h3><p>Call, text or book online. We&#8217;ll set up a time to talk about your project.</p></li>
-          <li style="--i:1"><span class="pstep__no">02</span><h3>Quote</h3><p>We talk it through and give you a free, clear quote. No pressure, no surprises.</p></li>
-          <li style="--i:2"><span class="pstep__no">03</span><h3>Prep &amp; Paint</h3><p>Cleaning, scraping, sanding and taping first, then even coats and clean lines, with your space protected.</p></li>
-          <li style="--i:3"><span class="pstep__no">04</span><h3>Done Right</h3><p>A final walkthrough, touch-ups and cleanup before we leave.</p></li>
-        </ol>
-      </div>
-    </section>
-
-    <!-- BOOK A QUOTE: js/book.js sends it through FormSubmit to paintwithfrook@gmail.com (cc gr8sk8er@icloud.com).
-         Without JavaScript the form still posts to FormSubmit and lands on thanks.html. -->
-    <section class="section wrap" id="book" aria-labelledby="book-title">
-      <div class="section__head reveal">
-        <p class="eyebrow">Book a quote</p>
-        <h2 id="book-title">Three taps and we'll <span class="hl">contact you!</span></h2>
-      </div>
-
-      <form class="book-form form--card reveal" id="book-form" action="https://formsubmit.co/paintwithfrook@gmail.com" method="POST">
-        <input type="hidden" name="_subject" value="Free call request from website">
-        <input type="hidden" name="_cc" value="gr8sk8er@icloud.com">
-        <input type="hidden" name="_template" value="table">
-        <input type="hidden" name="_next" value="">
-        <p class="honeypot" aria-hidden="true"><label>Leave this empty <input type="text" name="_honey" tabindex="-1" autocomplete="off"></label></p>
-
-        <fieldset class="step-group">
-          <legend><span class="step-no">1 of 3</span>How should we reach you?</legend>
-          <div class="tiles tiles--2">
-            <label class="tile tile--big"><input type="radio" name="contact_method" value="Call me" checked> <span>Call me</span></label>
-            <label class="tile tile--big"><input type="radio" name="contact_method" value="Email me"> <span>Email me</span></label>
-          </div>
-          <div class="form reach">
-            <div class="field">
-              <label for="b-name">Name</label>
-              <input id="b-name" name="name" type="text" autocomplete="name" required>
-            </div>
-            <div class="field" data-when="call">
-              <label for="b-phone">Phone</label>
-              <input id="b-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" required>
-            </div>
-            <div class="field" data-when="email" hidden>
-              <label for="b-email">Email</label>
-              <input id="b-email" name="email" type="email" inputmode="email" autocomplete="email">
-            </div>
-          </div>
-          <div data-when="call">
-            <p class="sub-legend" id="time-legend">Best time to call</p>
-            <div class="tiles" role="radiogroup" aria-labelledby="time-legend">
-            <label class="tile"><input type="radio" name="best_time" value="Any time" checked> <span>Any time</span></label>
-            <label class="tile"><input type="radio" name="best_time" value="Weekday mornings"> <span>Weekday mornings</span></label>
-            <label class="tile"><input type="radio" name="best_time" value="Weekday afternoons"> <span>Weekday afternoons</span></label>
-            <label class="tile"><input type="radio" name="best_time" value="Weekday evenings"> <span>Weekday evenings</span></label>
-            <label class="tile"><input type="radio" name="best_time" value="Weekends"> <span>Weekends</span></label>
-            </div>
-          </div>
-        </fieldset>
-
-        <fieldset class="step-group" data-require-one="Tap at least one: exterior, interior, deck or fence.">
-          <legend><span class="step-no">2 of 3</span>What needs painting or staining?</legend>
-          <div class="tiles tiles--2">
-            <label class="tile"><input type="checkbox" name="project" value="Exterior"> <span>Exterior</span></label>
-            <label class="tile"><input type="checkbox" name="project" value="Interior"> <span>Interior</span></label>
-            <label class="tile"><input type="checkbox" name="project" value="Deck"> <span>Deck</span></label>
-            <label class="tile"><input type="checkbox" name="project" value="Fence"> <span>Fence</span></label>
-          </div>
-        </fieldset>
-
-        <fieldset class="step-group">
-          <legend><span class="step-no">3 of 3</span>Project timeline</legend>
-          <div class="tiles tiles--2">
-            <label class="tile"><input type="radio" name="timeline" value="As soon as possible"> <span>As soon as possible</span></label>
-            <label class="tile"><input type="radio" name="timeline" value="Within a month" checked> <span>Within a month</span></label>
-            <label class="tile"><input type="radio" name="timeline" value="This season"> <span>This season</span></label>
-            <label class="tile"><input type="radio" name="timeline" value="Planning for the future"> <span>Planning for the future</span></label>
-          </div>
-        </fieldset>
-
-        <div class="book-form__send">
-          <button class="button button--big button--cta" type="submit">Book my free quote</button>
-          <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
-          <p class="book-form__note">We only use your details to get back to you about your project.</p>
-        </div>
-      </form>
-
-      <div class="book-done form--card" id="book-done" hidden tabindex="-1">
-        <svg class="book-done__check" viewBox="0 0 52 52" aria-hidden="true"><circle cx="26" cy="26" r="25"/><path d="M15 27l7 7 15-16"/></svg>
-        <h3>Request sent.</h3>
-        <p id="book-done-text">Thanks. We'll be in touch soon.</p>
-      </div>
-    </section>
-
-    <section class="bsec bsec--cream" id="faq" aria-labelledby="faq-title">
-      <div class="wrap wrap--narrow">
-        <div class="bhead bhead--center reveal">
-          <p class="eyebrow">Questions</p>
-          <h2 id="faq-title">Frequently asked questions</h2>
-        </div>
-        <div class="faq">
-          <details class="faq__item reveal"><summary>How does the free quote work?</summary><div class="faq__a"><p>Book with the form above or call or text 647-388-8488. We&#8217;ll contact you at the time you choose, talk through the project and schedule a time to quote your project.</p></div></details>
-          <details class="faq__item reveal"><summary>What areas do you serve?</summary><div class="faq__a"><p>Primarily Forest Hill and the surrounding areas of Toronto.</p></div></details>
-          <details class="faq__item reveal"><summary>How long does a job take?</summary><div class="faq__a"><p>It depends on the size of the job and the weather. We&#8217;ll tell you how long we expect to be on site when we give you your quote.</p><!-- CONFIRM: typical timelines, e.g. a front door, a room, a full exterior. --></div></details>
-          <details class="faq__item reveal"><summary>How does prep work?</summary><div class="faq__a"><p>Prep comes first, because it&#8217;s what makes the paint last: cleaning, scraping, sanding and taping so the new coat bonds and holds up, with floors, furniture and plants protected.</p></div></details>
-          <details class="faq__item reveal"><summary>What paint do you use?</summary><div class="faq__a"><p>It depends on the surface: siding, doors, decks and interior walls each need something different. We&#8217;ll go through the options with you when we give your quote.</p><!-- CONFIRM before naming a paint brand: the parent Student Works site says "Proudly partnered with Dulux", but that has not been confirmed for ForestHill. Only add it if it is true for you. --></div></details>
-          <details class="faq__item reveal"><summary>Do I need to be home?</summary><div class="faq__a"><p>We&#8217;ll sort this out when we book. For interior work someone needs to let us in; for exterior work we just need to be able to reach the areas being painted.</p><!-- CONFIRM: your policy on being home. --></div></details>
-          <details class="faq__item reveal"><summary>What happens if it rains?</summary><div class="faq__a"><p>Exterior paint and stain need dry weather, so rain can move an exterior job. We&#8217;ll keep you posted and agree the new day with you.</p><!-- CONFIRM: how you handle rescheduling. --></div></details>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <footer class="site-footer site-footer--brand">
+  <section id="crew" class="crew-bg">
     <div class="wrap">
-      <div class="foot-grid">
-        <div class="foot-brand">
-          <img src="images/logo-fhsp-header.png" width="400" height="234" alt="ForestHill Student Painters" loading="lazy">
-          <p>Student-Powered Painting. Professional Results.</p>
-        </div>
-        <div>
-          <h2 class="foot-h">Get in touch</h2>
-          <ul class="foot-list">
-            <li><a href="tel:+16473888488">647-388-8488</a></li>
-            <li><a href="mailto:paintwithfrook@gmail.com">paintwithfrook@gmail.com</a></li>
-            <li><a href="#book">Book a quote</a></li>
-          </ul>
-        </div>
-        <div>
-          <h2 class="foot-h">Service areas</h2>
-          <!-- [PLACEHOLDER: confirm this list of neighbourhoods before launch] -->
-          <ul class="foot-list foot-list--areas"><li><a href="#book">Forest Hill</a></li><li><a href="#book">Lawrence Park</a></li><li><a href="#book">Deer Park</a></li><li><a href="#book">Casa Loma</a></li><li><a href="#book">Yorkville</a></li><li><a href="#book">Rosedale</a></li><li><a href="#book">Leaside</a></li><li><a href="#book">Midtown Toronto</a></li></ul>
-        </div>
+      <h2>The <em>crew.</em></h2>
+      <p class="lede">The team that preps, paints and finishes every job.</p>
+      <div class="crew" id="crew-grid"></div>
+    </div>
+  </section>
+
+  <section class="qq" id="quote" aria-label="Free quote in 20 seconds">
+    <div class="wrap qq-in">
+      <div>
+        <span class="pw-kicker">Free quote</span>
+        <h2 class="pw-h">Your quote in <em>20 seconds.</em></h2>
+        <p class="pw-sub">Three taps and we'll call you with a clear, free quote. No pressure.</p>
       </div>
-      <div class="foot-base">
-        <span>© <span data-year>2026</span> ForestHill Student Painters</span>
-        <!-- CONFIRM: add "Licensed & insured" here only once you have confirmed your real coverage. -->
-        <span class="foot-links"><a href="privacy.html">Privacy notice</a><a href="#top">Back to the top ↑</a></span>
+      <div class="qq-card">
+        <p class="qq-q">What are we painting?</p>
+        <div class="qq-chips" data-q="what" data-multi><button type="button">Exterior</button><button type="button">Interior</button><button type="button">Deck or fence</button><button type="button">Commercial</button></div>
+        <p class="qq-q">How big is it?</p>
+        <div class="qq-chips" data-q="size"><button type="button">1-2 rooms</button><button type="button">3-5 rooms</button><button type="button">Whole house</button><button type="button">Not sure</button></div>
+        <p class="qq-q">When are you hoping to start?</p>
+        <div class="qq-chips" data-q="when"><button type="button">As soon as possible</button><button type="button">This spring</button><button type="button">This summer</button><button type="button">Just planning</button></div>
+        <button type="button" class="sbtn qq-go" id="qq-go">Book my free quote call &#8594;</button>
+        <p class="qq-err" id="qq-err" role="alert"></p>
       </div>
     </div>
-  </footer>
+  </section>
+
+  <section class="cmp" id="same-house" aria-label="Before and after comparison">
+    <div class="wrap">
+      <span class="pw-kicker">Before &amp; after</span>
+      <h2 class="pw-h">Same wall. <em>One coat.</em></h2>
+      <p class="pw-sub">Drag the handle to compare.</p>
+      <div class="cmp-box" id="cmp" style="--x:50%">
+        <img src="wall-after.jpg" alt="After: freshly painted siding" loading="lazy" decoding="async">
+        <div class="cmp-before"><img src="wall-before.jpg" alt="Before: worn, faded paint" loading="lazy" decoding="async"></div>
+        <span class="cmp-lab l">Before</span><span class="cmp-lab r">After</span>
+        <div class="cmp-handle" aria-hidden="true"><i></i></div>
+        <input class="cmp-range" type="range" min="0" max="100" value="50" aria-label="Before and after slider">
+      </div>
+    </div>
+  </section>
+
+  <section class="pw" id="paint-wall" aria-label="Paint this wall">
+    <div class="wrap pw-in">
+      <div class="pw-copy">
+        <span class="pw-kicker">Try it</span>
+        <h2 class="pw-h">Paint this <em>wall.</em></h2>
+        <p class="pw-sub">Drag across the old siding to roll on a fresh coat.</p>
+        <div class="pw-meter"><b id="pw-pct">0%</b><span>painted</span></div><div class="pw-bar"><i id="pw-bar"></i></div>
+        <p class="pw-done" id="pw-done">Like the day it was built. <button type="button" class="pw-link" data-book>Book a free quote &#8594;</button></p>
+        <div class="pw-btns"><button type="button" class="pw-auto" id="pw-auto">Paint it for me</button><button type="button" class="pw-reset" id="pw-reset">Start over</button></div>
+      </div>
+      <div class="pw-box">
+        <canvas id="pw-canvas" aria-label="Weathered wall. Drag to paint it." role="img"></canvas>
+        <div class="pw-hint" id="pw-hint"><span>Drag to paint</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="fin" id="finish" aria-label="The right finish for every surface">
+    <div class="wrap fin-in">
+      <div>
+        <span class="pw-kicker">Know your finish</span>
+        <h2 class="pw-h">The right finish for <em>every surface.</em></h2>
+        <p class="pw-sub">Pick a surface to see the sheen we usually recommend, and why.</p>
+        <div class="fin-tabs" role="tablist">
+          <button type="button" role="tab" data-i="0">Siding</button><button type="button" role="tab" data-i="1">Trim &amp; doors</button><button type="button" role="tab" data-i="2">Deck &amp; fence</button><button type="button" role="tab" data-i="3">Interior walls</button><button type="button" role="tab" data-i="4">Ceilings</button><button type="button" role="tab" data-i="5">Kitchens &amp; baths</button>
+        </div>
+      </div>
+      <div class="fin-card">
+        <svg class="gauge" viewBox="0 0 220 130" aria-hidden="true">
+          <path d="M20 115 A90 90 0 0 1 200 115" class="g-track"/>
+          <path d="M20 115 A90 90 0 0 1 200 115" class="g-fill" id="g-fill"/>
+          <g id="g-needle" style="transform-origin:110px 115px"><line x1="110" y1="115" x2="110" y2="38"/><circle cx="110" cy="115" r="7"/></g>
+        </svg>
+        <div class="g-scale"><span>Flat</span><span>Matte</span><span>Eggshell</span><span>Satin</span><span>Semi-gloss</span><span>Gloss</span></div>
+        <p class="fin-name" id="fin-name">Satin</p>
+        <p class="fin-why" id="fin-why"></p>
+        <button type="button" class="sbtn fin-go" data-book>Get a free colour &amp; finish consult</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="process" class="process">
+    <div class="wrap">
+      <span class="eyebrow">How we work</span>
+      <h2>Our 3-step <em>process.</em></h2>
+      <p class="lede">The same system on every job, so the result lasts.</p>
+      <div class="steps">
+        <article class="step"><div class="shot has-img"><img src="step-prep.jpg" alt="Room prepped for painting with floors and furniture covered" loading="lazy"></div><div class="body"><div class="num">1</div><h3>Prep</h3><p>Cleaning, scraping, sanding and taping so the new coat bonds and holds up.</p></div></article>
+        <article class="step"><div class="shot has-img"><img src="step-paint.jpg" alt="Painter smiling and giving a thumbs up on a ladder" loading="lazy"></div><div class="body"><div class="num">2</div><h3>Paint</h3><p>Even coats and clean lines along every edge, with the surrounding space protected.</p></div></article>
+        <article class="step"><div class="shot has-img"><img src="step-finish.jpg" alt="Finished log home exterior" loading="lazy"></div><div class="body"><div class="num">3</div><h3>Finish</h3><p>A final walkthrough, touch-ups and cleanup before we leave. We're not done until you're happy.</p></div></article>
+      </div>
+    </div>
+  </section>
+
+  <section id="partner" class="partner compact">
+    <div class="wrap">
+      <div class="dx-card">
+        <div class="dx-copy">
+          <img class="logo dx-logo" src="logo-dulux-hd.jpg" alt="Dulux logo">
+          <h2>We've Got Your <span class="rainbow">Colour!</span></h2>
+          <p>Proudly partnered with Dulux, a leading Canadian paint brand.</p>
+        </div>
+        <div class="dx-cans" aria-hidden="true">
+          <img src="tile-lifemaster.jpg" alt=""><img src="tile-ultra.jpg" alt=""><img src="tile-diamond-d.jpg" alt=""><img src="tile-diamond.jpg" alt=""><img src="tile-antiscuff.jpg" alt="">
+        </div>
+      </div>
+      <p class="fine">Dulux is a trademark of its owner. Product images from dulux.ca.</p>
+    </div>
+  </section>
+
+  <section id="reviews">
+    <div class="wrap">
+      <h2>What customers <em>say.</em></h2>
+      <p class="lede"><span class="ph">Placeholders below.</span> Replace each one with a real customer review and name.</p>
+      <div class="reviews">
+        <figure class="review"><blockquote>Placeholder review: what the customer said about the crew and the finished job.</blockquote><figcaption>Customer name</figcaption></figure>
+        <figure class="review"><blockquote>Placeholder review: something about how clean and on-time the crew was.</blockquote><figcaption>Customer name</figcaption></figure>
+        <figure class="review"><blockquote>Placeholder review: how the paint job has held up.</blockquote><figcaption>Customer name</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+
+<script>
+  document.querySelectorAll("img.logo").forEach(function (img) {
+    img.addEventListener("error", function () {
+      var t = document.createElement("span");
+      t.className = "logo-fallback"; t.textContent = img.alt.replace(" logo", "");
+      img.replaceWith(t);
+    });
+  });
+  // ======== EDIT THESE ========
+  var CONTACT_EMAIL = "paintwithfrook@gmail.com";
+  var JOBS = [
+    { name: "Owen Sound, Ontario", detail: "Exterior repaint", chip: "Residential", photos: [["slide-blue.jpg", ""]] }
+  ];
+  var CREW = [
+    { name: "Sales Rep", role: "Name coming soon" },
+    { name: "Project Manager", role: "Name coming soon" },
+    { name: "Crew member", role: "Name coming soon" },
+    { name: "Crew member", role: "Name coming soon" },
+    { name: "Crew member", role: "Name coming soon" },
+    { name: "Crew member", role: "Name coming soon" },
+    { name: "Crew member", role: "Name coming soon" },
+    { name: "Crew member", role: "Name coming soon" },
+    { name: "Crew member", role: "Name coming soon" },
+    { name: "Are you looking for a job?", role: "Find out how to join the crew", href: "apply.html", cta: true }
+  ];
+  // ============================
+
+  var track = document.getElementById("jobs-track"), dots = document.getElementById("jobs-dots");
+  JOBS.forEach(function (j, i) {
+    var a = document.createElement("article");
+    a.className = "slide";
+    var imgs = j.photos.map(function (p) {
+      return '<figure><img alt="' + j.name + (p[1] ? ' ' + p[1].toLowerCase() : '') + '" src="' + p[0] + '">' + (p[1] ? '<figcaption>' + p[1] + '</figcaption>' : '') + '</figure>';
+    }).join("");
+    a.innerHTML = '<div class="shots n' + j.photos.length + '">' + imgs + '</div><div class="label"><div class="chipname"></div><h3></h3><p></p></div>';
+    a.querySelector(".chipname").textContent = j.chip;
+    a.querySelector("h3").textContent = j.name;
+    a.querySelector("p").textContent = j.detail;
+    track.appendChild(a);
+    var d = document.createElement("button"); d.type = "button"; d.setAttribute("aria-label", "Go to " + j.name);
+    d.onclick = function () { go(i); }; dots.appendChild(d);
+  });
+  var single = JOBS.length < 2; if (single) { track.querySelectorAll(".label").forEach(function (e) { e.style.display = "none"; }); document.querySelectorAll(".sl-btn, #jobs-dots").forEach(function (e) { e.style.display = "none"; }); }
+  var clone = single ? null : track.firstElementChild.cloneNode(true); if (clone) { clone.setAttribute("aria-hidden", "true"); clone.classList.add("rv-clone"); track.appendChild(clone); }
+  var n = JOBS.length, jumpTimer;
+  function snapBack() {
+    if (Math.round(track.scrollLeft / track.clientWidth) >= n) {
+      track.style.scrollSnapType = "none"; track.scrollLeft = 0;
+      requestAnimationFrame(function () { track.style.scrollSnapType = ""; });
+    }
+  }
+  track.addEventListener("scroll", function () { clearTimeout(jumpTimer); jumpTimer = setTimeout(snapBack, 120); });
+  function cur() { return Math.round(track.scrollLeft / track.clientWidth); }
+  function go(i) { i = Math.max(0, Math.min(JOBS.length, i)); track.scrollTo({ left: i * track.clientWidth, behavior: "smooth" }); }
+  function mark() { var c = cur() % JOBS.length; Array.prototype.forEach.call(dots.children, function (d, k) { d.className = k === c ? "on" : ""; }); }
+  track.addEventListener("scroll", mark); mark();
+  document.querySelector(".sl-btn.prev").onclick = function () { if (cur() <= 0) { track.style.scrollSnapType = "none"; track.scrollLeft = n * track.clientWidth; requestAnimationFrame(function () { track.style.scrollSnapType = ""; go(n - 1); }); } else go(cur() - 1); };
+  document.querySelector(".sl-btn.next").onclick = function () { go(cur() + 1); };
+
+  // autoplay: next photo every 1.74 seconds, pauses while someone is touching or hovering
+  (function () {
+    var holdUntil = 0, visible = true, slider = track.parentNode;
+    function hold(ms) { holdUntil = Date.now() + ms; }
+    ["pointerdown", "touchstart", "wheel"].forEach(function (ev) { track.addEventListener(ev, function () { hold(4500); }, { passive: true }); });
+    slider.addEventListener("mouseenter", function () { holdUntil = Infinity; });
+    slider.addEventListener("mouseleave", function () { hold(1000); });
+    document.querySelectorAll(".sl-btn, .dots button").forEach(function (b) { b.addEventListener("click", function () { hold(4500); }); });
+    if ("IntersectionObserver" in window) new IntersectionObserver(function (e) { visible = e[0].isIntersecting; }, { threshold: 0.4 }).observe(slider);
+    setInterval(function () {
+      if (single || !visible || Date.now() < holdUntil || document.hidden) return;
+      go(cur() + 1);
+    }, 1740);
+  })();
+
+  var cg = document.getElementById("crew-grid");
+  CREW.forEach(function (m) {
+    var d = document.createElement(m.cta ? "a" : "div");
+    d.className = "member" + (m.cta ? " join" : "");
+    if (m.cta) { d.href = m.href; d.innerHTML = '<div class="portrait"><span class="arrow">&#8594;</span></div><h3></h3><p></p>'; }
+    else d.innerHTML = '<div class="portrait"><svg viewBox="0 0 24 24" width="46" height="46" aria-hidden="true"><circle cx="12" cy="8" r="4" fill="currentColor"/><path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7" fill="currentColor"/></svg></div><h3></h3><p></p>';
+    d.querySelector("h3").textContent = m.name;
+    d.querySelector("p").textContent = m.role;
+    cg.appendChild(d);
+  });
+
+
+  // hero text trails the scroll slightly, then settles
+  (function () {
+    var inner = null; /* hero parallax removed */
+    if (!inner || (window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches)) return;
+    var cur = 0, target = 0, running = false;
+    function tick() {
+      cur += (target - cur) * 0.065;
+      if (Math.abs(target - cur) < 0.1) { cur = target; running = false; } else { requestAnimationFrame(tick); }
+      inner.style.transform = "translate3d(0," + cur.toFixed(1) + "px,0)";
+    }
+    function onScroll() {
+      var y = Math.max(0, window.scrollY || window.pageYOffset || 0);
+      target = Math.min(y * 0.35, 260);
+      if (!running) { running = true; requestAnimationFrame(tick); }
+    }
+    window.addEventListener("scroll", onScroll, { passive: true });
+    onScroll();
+  })();
+
+  // ===== motion & polish =====
+  (function () {
+    var root = document.documentElement;
+    var reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    root.classList.add("fx");
+    // tag elements for reveal, with stagger inside grids
+    var groups = [".process .wrap > *", ".pt-row > *", ".cans", "#jobs .wrap > *", ".port-in > *", ".owner-grid > *", "#crew .wrap > *", ".member", "#about .about-grid > *", "#reviews .wrap > *", ".review", ".steps .step", "#book .book-copy > *", "#book .card-form"];
+    groups.forEach(function (sel) {
+      var list = document.querySelectorAll(sel);
+      Array.prototype.forEach.call(list, function (el, i) { if (el.classList.contains("rv")) return; el.classList.add("rv"); el.style.setProperty("--d", (Math.min(i, 6) * 0.09) + "s"); });
+    });
+    var els = document.querySelectorAll(".rv");
+    if ("IntersectionObserver" in window && !reduce) {
+      var io = new IntersectionObserver(function (entries) {
+        entries.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); } });
+      }, { threshold: 0.12, rootMargin: "0px 0px -6% 0px" });
+      Array.prototype.forEach.call(els, function (el) { io.observe(el); });
+    } else { Array.prototype.forEach.call(els, function (el) { el.classList.add("in"); }); }
+
+    var bar = document.querySelector("header.bar"), prog = document.getElementById("progress");
+    var par = [].slice.call(document.querySelectorAll(".owner-photo img, .about-photo"));
+    var ticking = false;
+    function frame() {
+      ticking = false;
+      var y = window.scrollY || window.pageYOffset || 0;
+      var max = Math.max(1, document.documentElement.scrollHeight - window.innerHeight);
+      prog.style.transform = "scaleX(" + Math.min(1, y / max).toFixed(4) + ")";
+      bar.classList.toggle("scrolled", y > 24);
+      if (!reduce) par.forEach(function (el) {
+        var r = el.getBoundingClientRect(), mid = r.top + r.height / 2 - window.innerHeight / 2;
+        if (Math.abs(mid) < window.innerHeight * 1.2) el.style.transform = "translate3d(0," + (mid * -0.06).toFixed(1) + "px,0)" + (el.classList.contains("about-photo") ? "" : " scale(1.08)");
+      });
+    }
+    function req() { if (!ticking) { ticking = true; requestAnimationFrame(frame); } }
+    window.addEventListener("scroll", req, { passive: true }); window.addEventListener("resize", req); frame();
+  })();
+
+  // paint cans: four identical sets so the loop is seamless at any screen width
+  (function () {
+    var t = document.getElementById("cans-track"); if (!t) return;
+    var files = ["tile-diamond-d.jpg", "tile-lifemaster.jpg", "tile-antiscuff.jpg", "tile-ultra.jpg", "tile-diamond.jpg", "tile-kitchen.jpg"];
+    for (var k = 0; k < 4; k++) files.forEach(function (f) { var i = document.createElement("img"); i.src = f; i.alt = ""; i.decoding = "async"; t.appendChild(i); });
+  })();
+</script>
+
+<script>
+  (function () {
+    var btn = document.getElementById("menu-btn"), nav = document.getElementById("site-nav");
+    if (!btn || !nav) return;
+    function set(open) { nav.classList.toggle("open", open); btn.setAttribute("aria-expanded", open ? "true" : "false"); }
+    btn.addEventListener("click", function () { set(!nav.classList.contains("open")); });
+    nav.addEventListener("click", function (e) { if (e.target.tagName === "A") set(false); });
+    document.addEventListener("keydown", function (e) { if (e.key === "Escape") set(false); });
+    document.addEventListener("click", function (e) { if (!nav.contains(e.target) && !btn.contains(e.target)) set(false); });
+  })();
+</script>
+
+
+<button type="button" class="fq" id="fq" data-book><span class="fq-dot"></span>Free quote</button>
+<div class="bk" id="bk" aria-hidden="true">
+  <div class="bk-scrim" data-close></div>
+  <aside class="bk-panel" role="dialog" aria-modal="true" aria-labelledby="bk-title">
+    <div class="bk-head">
+      <div><span class="bk-kicker">Free quote</span><h2 id="bk-title">Book your free call</h2></div>
+      <button class="bk-x" type="button" data-close aria-label="Close">&times;</button>
+    </div>
+    <div class="bk-prog" aria-hidden="true"><i></i></div>
+    <form id="bk-form" novalidate>
+      <fieldset class="bk-step" data-step="0">
+        <legend>What are we painting?</legend>
+        <p class="bk-hint">Pick all that apply.</p>
+        <div class="chips" data-name="project" data-multi>
+          <button type="button" class="chip">Exterior</button><button type="button" class="chip">Interior</button><button type="button" class="chip">Deck or fence</button><button type="button" class="chip">Commercial</button><button type="button" class="chip">Not sure yet</button>
+        </div>
+        <label class="bk-field">Anything else? <span>(optional)</span><textarea name="notes" rows="3" placeholder="Rooms, rough size, timing..."></textarea></label>
+      </fieldset>
+      <fieldset class="bk-step" data-step="1" hidden>
+        <legend>When's best to call?</legend>
+        <div class="chips" data-name="when">
+          <button type="button" class="chip">Weekday mornings</button><button type="button" class="chip">Weekday afternoons</button><button type="button" class="chip">Weekday evenings</button><button type="button" class="chip">Weekends</button>
+        </div>
+      </fieldset>
+      <fieldset class="bk-step" data-step="2" hidden>
+        <legend>Who should we call?</legend>
+        <label class="bk-field">Your name<input name="name" autocomplete="name" placeholder="First and last name"></label>
+        <label class="bk-field">Phone number<input name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="(555) 555-5555"></label>
+      </fieldset>
+      <div class="bk-done" hidden>
+        <div class="bk-check" aria-hidden="true"><svg viewBox="0 0 52 52"><circle cx="26" cy="26" r="24"/><path d="M15 27l7 7 15-15"/></svg></div>
+        <h3>You're booked in<span class="bk-who"></span>.</h3>
+        <p>We'll call you <b class="bk-when"></b> to talk through your project.</p>
+        <button type="button" class="sbtn dark" data-close>Done</button>
+      </div>
+      <p class="bk-err" role="alert"></p>
+      <div class="bk-nav">
+        <button type="button" class="bk-back">Back</button>
+        <button type="submit" class="sbtn dark bk-next">Next</button>
+      </div>
+      <a class="bk-call" href="tel:+16473888488">Rather talk now? Call or text <b>647-388-8488</b></a>
+    </form>
+  </aside>
+</div>
+
+<script>
+  /* auto-playing story: ~2.4s per chapter, tap to jump, pause/replay */
+  (function () {
+    var story = document.getElementById("story"), frames = story.querySelectorAll(".fr"), chs = story.querySelectorAll(".ch"), btns = story.querySelectorAll(".chbar button"), bars = story.querySelectorAll(".chbar button i");
+    var ring = story.querySelector(".ring-fg"), ringN = story.querySelector(".ring-n"), playb = document.getElementById("playb");
+    var N = frames.length, DUR = 2400, C = 2 * Math.PI * 19, reduce = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
+    var idx = 0, t0 = 0, paused = false, held = 0, visible = true, finished = false;
+    function show(i) {
+      idx = i;
+      for (var j = 0; j < N; j++) { frames[j].classList.toggle("on", j === i); frames[j].classList.toggle("past", j < i); chs[j].classList.toggle("on", j === i); btns[j].classList.toggle("on", j === i); btns[j].classList.toggle("done", j < i); bars[j].style.transform = "scaleX(" + (j < i ? 1 : 0) + ")"; }
+    }
+    function setPlay(p) { paused = !p; playb.classList.toggle("paused", paused); playb.setAttribute("aria-label", paused ? (finished ? "Replay" : "Play") : "Pause"); }
+    function tick(now) {
+      requestAnimationFrame(tick);
+      if (paused || !visible || finished) { t0 = now - held; return; }
+      var e = now - t0; held = e; var f = Math.min(1, e / DUR);
+      bars[idx].style.transform = "scaleX(" + f + ")";
+      var p = (idx + f) / (N - 1); if (idx === N - 1) p = 1;
+      ring.style.strokeDashoffset = (C * (1 - Math.min(1, p))).toFixed(2); ringN.textContent = Math.round(Math.min(1, p) * 100);
+      if (f >= 1) {
+        if (idx < N - 1) { show(idx + 1); t0 = now; held = 0; }
+        else { finished = true; setPlay(false); playb.classList.add("replay"); }
+      }
+    }
+    [].forEach.call(btns, function (b, i) { b.addEventListener("click", function () { finished = false; playb.classList.remove("replay"); show(i); t0 = performance.now(); held = 0; if (i === N - 1) { finished = true; bars[i].style.transform = "scaleX(1)"; ring.style.strokeDashoffset = 0; ringN.textContent = 100; setPlay(false); playb.classList.add("replay"); } }); });
+    playb.addEventListener("click", function () {
+      if (finished) { finished = false; playb.classList.remove("replay"); show(0); t0 = performance.now(); held = 0; setPlay(true); return; }
+      setPlay(paused);
+    });
+    if ("IntersectionObserver" in window) new IntersectionObserver(function (e) { visible = e[0].isIntersecting; }, { threshold: 0.3 }).observe(story);
+    show(0);
+    if (reduce) { show(N - 1); finished = true; setPlay(false); playb.classList.add("replay"); return; }
+    t0 = performance.now(); requestAnimationFrame(tick);
+  })();
+
+  /* paint this wall */
+  (function () {
+    var cv = document.getElementById("pw-canvas"), ctx = cv.getContext("2d"), hint = document.getElementById("pw-hint"), pct = document.getElementById("pw-pct"), done = document.getElementById("pw-done"), box = cv.parentNode;
+    var before = new Image(), after = new Image(), mask = document.createElement("canvas"), mctx = mask.getContext("2d"), ready = 0, painting = false, lastPt = null, W = 0, H = 0, dpr = Math.min(devicePixelRatio || 1, 2);
+    before.src = "wall-before.jpg"; after.src = "wall-after.jpg";
+    before.onload = after.onload = function () { if (++ready === 2) size(); };
+    function cover(img) { var r = Math.max(W / img.width, H / img.height), w = img.width * r, h = img.height * r; return [(W - w) / 2, (H - h) / 2, w, h]; }
+    function size() {
+      var r = box.getBoundingClientRect(); W = Math.round(r.width * dpr); H = Math.round(r.height * dpr);
+      var keep = document.createElement("canvas"); keep.width = mask.width || 1; keep.height = mask.height || 1; if (mask.width) keep.getContext("2d").drawImage(mask, 0, 0);
+      cv.width = mask.width = W; cv.height = mask.height = H; if (keep.width > 1) mctx.drawImage(keep, 0, 0, W, H); render();
+    }
+    function render() {
+      if (ready < 2) return;
+      ctx.globalCompositeOperation = "source-over"; ctx.drawImage.apply(ctx, [before].concat(cover(before)));
+      var tmp = render.t || (render.t = document.createElement("canvas")); tmp.width = W; tmp.height = H; var t = tmp.getContext("2d");
+      t.drawImage.apply(t, [after].concat(cover(after))); t.globalCompositeOperation = "destination-in"; t.drawImage(mask, 0, 0);
+      ctx.drawImage(tmp, 0, 0);
+    }
+    function pt(e) { var r = cv.getBoundingClientRect(); return { x: (e.clientX - r.left) * dpr, y: (e.clientY - r.top) * dpr }; }
+    function stroke(a, b) {
+      var w = Math.max(W, H) * 0.09; mctx.lineCap = "round"; mctx.lineJoin = "round"; mctx.strokeStyle = "#000"; mctx.lineWidth = w;
+      mctx.beginPath(); mctx.moveTo(a.x, a.y - 0.01); mctx.lineTo(b.x, b.y); mctx.stroke(); render();
+    }
+    var measureT = 0;
+    function measure() {
+      var s = 48, c = measure.c || (measure.c = document.createElement("canvas")); c.width = s; c.height = s; var x = c.getContext("2d"); x.clearRect(0, 0, s, s); x.drawImage(mask, 0, 0, s, s);
+      var d = x.getImageData(0, 0, s, s).data, n = 0; for (var i = 3; i < d.length; i += 4) if (d[i] > 128) n++;
+      var p = Math.min(100, Math.round(n / (s * s) * 100 / 0.92)); pct.textContent = p + "%"; done.classList.toggle("on", p >= 70);
+      document.getElementById("pw-bar").style.width = p + "%";
+    }
+    cv.addEventListener("pointerdown", function (e) { painting = true; cv.setPointerCapture(e.pointerId); lastPt = pt(e); stroke(lastPt, lastPt); hint.classList.add("off"); });
+    cv.addEventListener("pointermove", function (e) { if (!painting) return; var p = pt(e); stroke(lastPt, p); lastPt = p; clearTimeout(measureT); measureT = setTimeout(measure, 60); });
+    ["pointerup", "pointercancel"].forEach(function (ev) { cv.addEventListener(ev, function () { painting = false; measure(); }); });
+    document.getElementById("pw-auto").addEventListener("click", function () {
+      if (ready < 2) return; hint.classList.add("off");
+      var rows = 9, t0 = performance.now(), dur = 2200, prev = null;
+      (function tick(now) {
+        var t = Math.min(1, (now - t0) / dur), k = t * rows, row = Math.floor(Math.min(k, rows - 0.001)), f = k - row;
+        var x = (row % 2 ? 1 - f : f) * W, y = (row + 0.5) / rows * H, p = { x: x, y: y };
+        if (prev && Math.abs(prev.y - y) < 1) stroke(prev, p); else { if (prev) stroke(prev, p); stroke(p, p); }
+        prev = p; measure(); if (t < 1) requestAnimationFrame(tick);
+      })(t0);
+    });
+    document.getElementById("pw-reset").addEventListener("click", function () { mctx.clearRect(0, 0, W, H); render(); measure(); hint.classList.remove("off"); });
+    addEventListener("resize", function () { clearTimeout(size.t); size.t = setTimeout(size, 150); });
+  })();
+
+  /* 20-second quote -> booking panel */
+  (function () {
+    var groups = document.querySelectorAll(".qq-chips");
+    [].forEach.call(groups, function (g) {
+      var multi = g.hasAttribute("data-multi");
+      [].forEach.call(g.querySelectorAll("button"), function (b) {
+        b.setAttribute("aria-pressed", "false");
+        b.addEventListener("click", function () {
+          var on = b.getAttribute("aria-pressed") === "true";
+          if (!multi) [].forEach.call(g.querySelectorAll("button"), function (o) { o.setAttribute("aria-pressed", "false"); });
+          b.setAttribute("aria-pressed", multi && on ? "false" : "true"); document.getElementById("qq-err").textContent = "";
+        });
+      });
+    });
+    function sel(q) { return [].map.call(document.querySelectorAll('.qq-chips[data-q="' + q + '"] [aria-pressed="true"]'), function (b) { return b.textContent; }); }
+    document.getElementById("qq-go").addEventListener("click", function () {
+      var what = sel("what"); if (!what.length) { document.getElementById("qq-err").textContent = "Pick what we're painting first."; return; }
+      var notes = []; if (sel("size")[0]) notes.push("Size: " + sel("size")[0]); if (sel("when")[0]) notes.push("Start: " + sel("when")[0]);
+      if (window.openBooking) window.openBooking({ projects: what, notes: notes.join(", ") });
+    });
+  })();
+
+  /* booking drawer */
+  (function () {
+    var bk = document.getElementById("bk"), form = document.getElementById("bk-form");
+    var steps = form.querySelectorAll(".bk-step"), done = form.querySelector(".bk-done"), err = form.querySelector(".bk-err");
+    var back = form.querySelector(".bk-back"), next = form.querySelector(".bk-next"), nav = form.querySelector(".bk-nav"), bar = bk.querySelector(".bk-prog i");
+    var step = 0, lastFocus = null;
+    function picked(name) { return [].map.call(form.querySelectorAll('.chips[data-name="' + name + '"] .chip[aria-pressed="true"]'), function (c) { return c.textContent; }); }
+    function show(n) {
+      step = n; err.textContent = "";
+      for (var i = 0; i < steps.length; i++) steps[i].hidden = i !== n;
+      back.style.visibility = n === 0 ? "hidden" : "visible";
+      next.textContent = n === 2 ? "Book my free call" : "Next";
+      bar.style.width = ((n + 1) / 3 * 100) + "%";
+      var f = steps[n].querySelector("input, .chip"); if (f && n === 2) setTimeout(function () { f.focus(); }, 60);
+    }
+    function open(e) {
+      if (e) e.preventDefault();
+      lastFocus = document.activeElement;
+      bk.classList.add("open"); bk.setAttribute("aria-hidden", "false"); document.body.classList.add("bk-lock");
+      if (!done.hidden) reset();
+      setTimeout(function () { bk.querySelector(".bk-x").focus(); }, 80);
+    }
+    function close() {
+      bk.classList.remove("open"); bk.setAttribute("aria-hidden", "true"); document.body.classList.remove("bk-lock");
+      if (lastFocus) lastFocus.focus();
+    }
+    function reset() {
+      form.reset(); [].forEach.call(form.querySelectorAll(".chip"), function (c) { c.setAttribute("aria-pressed", "false"); });
+      done.hidden = true; nav.hidden = false; show(0);
+    }
+    document.addEventListener("click", function (e) {
+      var t = e.target.closest ? e.target.closest('[data-book], a[href="#book"]') : null;
+      if (t) open(e);
+    });
+    window.openBooking = function (o) {
+      open(); reset();
+      [].forEach.call(form.querySelectorAll('.chips[data-name="project"] .chip'), function (c) { c.setAttribute("aria-pressed", o.projects.indexOf(c.textContent) > -1 ? "true" : "false"); });
+      form.notes.value = o.notes || ""; show(1);
+    };
+    [].forEach.call(bk.querySelectorAll("[data-close]"), function (b) { b.addEventListener("click", close); });
+    document.addEventListener("keydown", function (e) {
+      if (!bk.classList.contains("open")) return;
+      if (e.key === "Escape") close();
+      if (e.key === "Tab") {
+        var f = bk.querySelectorAll('button:not([hidden]), input, textarea, a[href]'), vis = [].filter.call(f, function (x) { return x.offsetParent !== null; });
+        if (!vis.length) return;
+        if (e.shiftKey && document.activeElement === vis[0]) { e.preventDefault(); vis[vis.length - 1].focus(); }
+        else if (!e.shiftKey && document.activeElement === vis[vis.length - 1]) { e.preventDefault(); vis[0].focus(); }
+      }
+    });
+    [].forEach.call(form.querySelectorAll(".chips"), function (g) {
+      var multi = g.hasAttribute("data-multi");
+      [].forEach.call(g.querySelectorAll(".chip"), function (c) {
+        c.setAttribute("aria-pressed", "false");
+        c.addEventListener("click", function () {
+          var on = c.getAttribute("aria-pressed") === "true";
+          if (!multi) [].forEach.call(g.querySelectorAll(".chip"), function (o) { o.setAttribute("aria-pressed", "false"); });
+          c.setAttribute("aria-pressed", on && multi ? "false" : "true"); err.textContent = "";
+          if (!multi) setTimeout(function () { show(step + 1); }, 220);
+        });
+      });
+    });
+    back.addEventListener("click", function () { if (step > 0) show(step - 1); });
+    form.addEventListener("submit", function (e) {
+      e.preventDefault();
+      if (step === 0) { if (!picked("project").length && !form.notes.value.trim()) { err.textContent = "Pick at least one, or tell us in the box."; return; } return show(1); }
+      if (step === 1) { if (!picked("when").length) { err.textContent = "Pick a time that works for you."; return; } return show(2); }
+      var name = form.name.value.trim(), phone = form.phone.value.trim();
+      if (!name || phone.replace(/\D/g, "").length < 10) { err.textContent = "Add your name and a 10-digit phone number."; return; }
+      var when = picked("when")[0], project = picked("project").join(", ") + (form.notes.value.trim() ? " | " + form.notes.value.trim() : "");
+      next.disabled = true; next.textContent = "Sending...";
+      fetch("https://formsubmit.co/ajax/" + CONTACT_EMAIL, { method: "POST", headers: { "Content-Type": "application/json", "Accept": "application/json" },
+        body: JSON.stringify({ name: name, phone: phone, best_time: when, project: project, _subject: "Free call request from " + name + " - " + phone, _cc: "gr8sk8er@icloud.com", _template: "table", _captcha: "false" }) })
+        .then(function (r) { if (!r.ok) throw 0; return r.json(); })
+        .then(function () {
+          for (var i = 0; i < steps.length; i++) steps[i].hidden = true;
+          nav.hidden = true; done.hidden = false; bar.style.width = "100%";
+          done.querySelector(".bk-who").textContent = ", " + name.split(" ")[0];
+          done.querySelector(".bk-when").textContent = when.toLowerCase();
+        })
+        .catch(function () { err.innerHTML = 'That didn\'t go through. Please call or text <a href="tel:+16473888488">647-388-8488</a>.'; })
+        .then(function () { next.disabled = false; if (step === 2) next.textContent = "Book my free call"; });
+    });
+    show(0);
+  })();
+</script>
+
+
+
+<script>
+  /* before / after slider */
+  (function () {
+    var box = document.getElementById("cmp"), r = box.querySelector(".cmp-range");
+    function set(v) { box.style.setProperty("--x", v + "%"); }
+    r.addEventListener("input", function () { set(r.value); });
+    var drag = false;
+    function at(e) { var b = box.getBoundingClientRect(), v = Math.max(0, Math.min(100, (e.clientX - b.left) / b.width * 100)); r.value = v; set(v); }
+    box.addEventListener("pointerdown", function (e) { drag = true; box.setPointerCapture(e.pointerId); at(e); });
+    box.addEventListener("pointermove", function (e) { if (drag) at(e); });
+    box.addEventListener("pointerup", function () { drag = false; });
+    // gentle hint sweep the first time it comes into view
+    if ("IntersectionObserver" in window && !(window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches)) {
+      var io = new IntersectionObserver(function (en) {
+        if (!en[0].isIntersecting) return; io.disconnect(); var t0 = performance.now();
+        (function tick(now) { var t = (now - t0) / 1600; if (t > 1 || drag) return; var v = 50 + 22 * Math.sin(t * Math.PI * 2) * (1 - t); r.value = v; set(v); requestAnimationFrame(tick); })(t0);
+      }, { threshold: 0.6 }); io.observe(box);
+    }
+  })();
+
+  /* finish guide */
+  (function () {
+    var D = [
+      ["Satin", 3, "Exterior siding: a satin or low-lustre finish sheds dirt and rain better than flat, while still hiding small dents and uneven boards."],
+      ["Semi-gloss", 4, "Trim and doors: semi-gloss is tough and wipeable, takes knocks from hands and boots, and makes white trim pop against the siding."],
+      ["Stain", 1, "Decks and fences: a semi-transparent or solid stain soaks into the wood instead of sitting on top, so it wears in rather than peeling off."],
+      ["Eggshell", 2, "Living rooms and bedrooms: eggshell has a soft glow, hides wall flaws and still wipes clean, which suits most rooms."],
+      ["Flat", 0, "Ceilings: flat paint kills glare and hides roller marks and drywall seams when light rakes across the ceiling."],
+      ["Satin", 3, "Kitchens and bathrooms: satin stands up to steam, splashes and scrubbing better than lower sheens."]
+    ];
+    var tabs = document.querySelectorAll(".fin-tabs button"), needle = document.getElementById("g-needle"), fill = document.getElementById("g-fill"), L = fill.getTotalLength();
+    fill.style.strokeDasharray = L; 
+    function pick(i) {
+      var d = D[i], f = d[1] / 5;
+      needle.style.transform = "rotate(" + (-90 + 180 * f) + "deg)"; fill.style.strokeDashoffset = L * (1 - f);
+      document.getElementById("fin-name").textContent = d[0]; document.getElementById("fin-why").textContent = d[2];
+      for (var j = 0; j < tabs.length; j++) { tabs[j].setAttribute("aria-selected", j === i ? "true" : "false"); }
+    }
+    [].forEach.call(tabs, function (t) { t.addEventListener("click", function () { pick(+t.getAttribute("data-i")); }); });
+    pick(0);
+  })();
+
+  /* floating quote pill: shows after the opening, hides near the quote and booking sections */
+  (function () {
+    var fq = document.getElementById("fq"), story = document.getElementById("story"), hide = [document.getElementById("quote"), document.getElementById("book")].filter(Boolean), near = 0;
+    hide.forEach(function (h) { if (window.IntersectionObserver) new IntersectionObserver(function (es) { h._v = es[0].isIntersecting; near = hide.some(function (x) { return x._v; }); upd(); }, { threshold: 0.15 }).observe(h); });
+    function upd() { var past = window.scrollY > story.offsetTop + story.offsetHeight * 0.7; fq.classList.toggle("on", past && !near && !document.body.classList.contains("bk-lock")); }
+    addEventListener("scroll", upd, { passive: true }); upd();
+  })();
+</script>
+
+<p class="privacy"><a href="privacy.html">Privacy notice</a></p>
+<script>
+  /* play the active story clip when mp4 files exist; poster photo shows otherwise */
+  (function () {
+    var vids = [].slice.call(document.querySelectorAll("#story video.fr"));
+    function sync(v) { if (v.classList.contains("on")) { try { v.currentTime = 0; var p = v.play(); if (p && p.catch) p.catch(function () {}); } catch (e) {} } else { try { v.pause(); } catch (e) {} } }
+    vids.forEach(function (v) { new MutationObserver(function () { sync(v); }).observe(v, { attributes: true, attributeFilter: ["class"] }); });
+  })();
+</script>
 </body>
 </html>
