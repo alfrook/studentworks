@@ -1715,7 +1715,7 @@
       var when = picked("when")[0], project = picked("project").join(", ") + (form.notes.value.trim() ? " | " + form.notes.value.trim() : "");
       next.disabled = true; next.textContent = "Sending...";
       fetch("https://formsubmit.co/ajax/" + CONTACT_EMAIL, { method: "POST", headers: { "Content-Type": "application/json", "Accept": "application/json" },
-        body: JSON.stringify({ name: name, phone: phone, best_time: when, project: project, _subject: "Free call request from " + name + " - " + phone, _cc: "gr8sk8er@icloud.com", _template: "table", _captcha: "false" }) })
+        body: JSON.stringify({ name: name, phone: phone, best_time: when, project: project, _subject: "Free call request from " + name + " - " + phone, _template: "table", _captcha: "false" }) })
         .then(function (r) { if (!r.ok) throw 0; return r.json(); })
         .then(function () {
           for (var i = 0; i < steps.length; i++) steps[i].hidden = true;

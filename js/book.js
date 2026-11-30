@@ -2,10 +2,9 @@
 //  - Call me: name + phone + best time.  Subject: "Free call request from NAME - PHONE"
 //    (your iPhone text-back automation reads this exact subject: don't change its wording)
 //  - Email me: name + email.             Subject: "Free email request from NAME - EMAIL"
-//  - Always cc'd to gr8sk8er@icloud.com. No prices anywhere.
+//  - No prices anywhere.
 // Without JavaScript the form still posts to FormSubmit and lands on thanks.html.
 const TO = "paintwithfrook@gmail.com";
-const CC = "gr8sk8er@icloud.com";
 
 const form = document.getElementById("book-form");
 if (form) {
@@ -52,7 +51,6 @@ if (form) {
       project: boxes.filter((b) => b.checked).map((b) => b.value).join(", "),
       timeline: form.querySelector('input[name="timeline"]:checked')?.value || "",
       _subject: call ? `Free call request from ${name} - ${v("phone")}` : `Free email request from ${name} - ${v("email")}`,
-      _cc: CC,
       _template: "table",
       _honey: v("_honey"),
     };

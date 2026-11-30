@@ -145,7 +145,7 @@ Search engines and link previews read the page tags, sitemap and schema without 
 
 ## The booking form (FormSubmit, free)
 
-Three steps, almost all taps: **Call me** (name, phone, best time) or **Email me** (name, email); what needs painting or staining (Exterior, Interior, Deck, Fence); and the project timeline. `js/book.js` sends it to **paintwithfrook@gmail.com**, cc **gr8sk8er@icloud.com**, through FormSubmit, and shows a check mark when it's sent.
+Three steps, almost all taps: **Call me** (name, phone, best time) or **Email me** (name, email); what needs painting or staining (Exterior, Interior, Deck, Fence); and the project timeline. `js/book.js` sends it to **paintwithfrook@gmail.com**, through FormSubmit, and shows a check mark when it's sent.
 
 - Call requests arrive with the subject **Free call request from NAME - PHONE** (your iPhone text-back automation reads this; don't reword it in `js/book.js`). Email requests arrive as **Free email request from NAME - EMAIL**.
 - Without JavaScript the form still posts to FormSubmit and lands on `thanks.html` (subject "Free call request from website").
