@@ -32,6 +32,15 @@ h1 em{color:var(--red-soft);font-style:italic}
 .facts .hot{border-color:var(--red);color:var(--text);background:rgba(229,32,39,.12);font-weight:600}
 .facts{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
 .facts span{border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-size:13px;color:var(--mute)}
+.hero .lede+.lede{margin-top:12px}
+.benefits{margin-top:30px;background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:26px 22px}
+.benefits h2{font-family:"Instrument Serif",serif;font-weight:400;font-size:30px;line-height:1.1;margin-bottom:18px}
+.benefits ul{list-style:none;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:14px 24px}
+@media(max-width:560px){.benefits ul{grid-template-columns:1fr}}
+.benefits li{display:flex;gap:12px;align-items:flex-start;font-size:15px;line-height:1.4;color:var(--text)}
+.benefits li svg{flex:none;width:22px;height:22px;padding:4px;border-radius:50%;background:rgba(229,32,39,.14);stroke:var(--red-soft);fill:none;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round;margin-top:1px}
+.contact{margin-top:24px;font-size:15px;color:var(--mute);max-width:560px}
+.contact a{color:var(--text);font-weight:600;text-decoration:underline;text-underline-offset:3px}
 form{padding:12px 0 80px}
 fieldset{border:0;padding:0;margin:0}
 .sec{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:24px 20px;margin-top:18px}
@@ -83,15 +92,30 @@ input:focus,select:focus,textarea:focus{border-color:var(--red-soft);box-shadow:
 <main class="wrap">
   <section id="formView">
     <div class="hero">
-      <div class="eyebrow">Now hiring · 2027 season</div>
-      <h1>Paint with <em>the crew.</em></h1>
-      <p class="big">Want to work in <em>Forest Hill</em> this summer?!</p>
-      <p class="lede">Forget the usual summer job. Spend your days outside, build real skills, and work with people your age. We're a student-run crew painting some of the best homes in Toronto.</p>
+      <div class="eyebrow">Now hiring &middot; 2027 season &middot; Toronto</div>
+      <h1>Join the <em>Student Works</em> crew.</h1>
+      <p class="lede">I&rsquo;m Alex Frook, a Forest Hill Collegiate graduate and mechanical engineering student at the University of Guelph. I run the Student Works Painting division in Forest Hill, and I&rsquo;m building my team for the 2027 season.</p>
+      <p class="lede">I&rsquo;m looking for hardworking, ambitious students who want more than a part-time job: spend your days outside, build real skills, and work with people your age.</p>
       <div class="roles">
         <div class="eyebrow">Open positions</div>
         <div class="facts"><span class="hot">Painter</span><span class="hot">Marketer</span><span class="hot">Sales</span><span class="hot">Production</span></div>
       </div>
-      <div class="facts"><span>Small 2-person crews</span><span>Residential &amp; commercial</span><span>Great people, great summer</span></div>
+      <div class="facts"><span>Small 2-person crews</span><span>Residential &amp; commercial</span><span>No painting experience needed</span></div>
+      <section class="benefits" aria-labelledby="benefits-title">
+        <h2 id="benefits-title">Benefits of the job</h2>
+        <ul>
+          <li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5l4 4 8-9"/></svg><span>Unlimited earning potential</span></li>
+          <li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5l4 4 8-9"/></svg><span>Flexible schedule that works around your classes</span></li>
+          <li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5l4 4 8-9"/></svg><span>Develop high-value sales and communication skills</span></li>
+          <li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5l4 4 8-9"/></svg><span>Gain real-world business experience before graduation</span></li>
+          <li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5l4 4 8-9"/></svg><span>Accelerate your personal and professional growth</span></li>
+          <li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5l4 4 8-9"/></svg><span>Receive one-on-one mentorship and coaching</span></li>
+          <li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5l4 4 8-9"/></svg><span>Surround yourself with ambitious, growth-minded students</span></li>
+          <li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5l4 4 8-9"/></svg><span>Access a network of successful alumni and professionals</span></li>
+          <li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5l4 4 8-9"/></svg><span>Build skills that will benefit you for the rest of your career</span></li>
+        </ul>
+      </section>
+      <p class="contact">Interested, or know someone who might be? Apply below, or text me at <a href="sms:+19054315697">905-431-5697</a>, or send me a DM for more details.</p>
     </div>
 
     <form id="apply" novalidate>
