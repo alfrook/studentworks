@@ -16,7 +16,9 @@
 *{box-sizing:border-box;margin:0}
 html{scroll-behavior:smooth}
 body{background:var(--bg);color:var(--text);font-family:"Be Vietnam Pro",system-ui,sans-serif;line-height:1.55;-webkit-font-smoothing:antialiased}
-.bar{background:var(--red);padding:14px 20px;display:flex;align-items:center;justify-content:space-between}
+.bar{background:var(--red);padding:8px 20px;display:flex;align-items:center;justify-content:space-between}
+.brand{display:inline-flex;align-items:center}
+.brand img{height:48px;width:auto;display:block}
 .bar b{letter-spacing:.14em;font-size:14px;font-weight:700;color:#fff}
 .bar a{color:#fff;font-size:13px;font-weight:500;text-decoration:none;opacity:.9}
 .wrap{max-width:680px;margin:0 auto;padding:0 20px}
@@ -87,7 +89,7 @@ input:focus,select:focus,textarea:focus{border-color:var(--red-soft);box-shadow:
 </head>
 <body>
 
-<div class="bar"><b>STUDENT WORKS</b></div>
+<div class="bar"><a class="brand" href="./" aria-label="Student Works Painting"><img src="logo-student-works.png" alt="Student Works Painting" width="456" height="234"></a></div>
 
 <main class="wrap">
   <section id="formView">
