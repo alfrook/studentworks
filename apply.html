@@ -10,8 +10,8 @@
 <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
 <style>
 :root{
-  --bg:#0a0a0b; --panel:#111214; --line:#26282c; --text:#f4f4f5; --mute:#9a9ca3;
-  --red:#E52027; --red-soft:#ff5a5f; --ok:#3ddc84;
+  --bg:#f6f4ef; --panel:#ffffff; --line:#d9d6cd; --text:#111112; --mute:#5a5b61;
+  --red:#E52027; --red-soft:#c4161d; --ok:#1d7a46;
 }
 *{box-sizing:border-box;margin:0}
 html{scroll-behavior:smooth}
@@ -51,17 +51,17 @@ fieldset{border:0;padding:0;margin:0}
 label,legend{display:block;font-size:14px;font-weight:600;margin-bottom:8px;padding:0}
 .opt{color:var(--mute);font-weight:400}
 input[type=text],input[type=tel],input[type=email],select,textarea{
-  width:100%;background:#0a0a0b;border:1px solid var(--line);color:var(--text);
+  width:100%;background:#fff;border:1px solid var(--line);color:var(--text);
   border-radius:12px;padding:14px 14px;font:inherit;font-size:16px;outline:none;transition:border-color .15s, box-shadow .15s}
 textarea{min-height:130px;resize:vertical}
-select{appearance:none;background-image:linear-gradient(45deg,transparent 50%,#9a9ca3 50%),linear-gradient(135deg,#9a9ca3 50%,transparent 50%);background-position:calc(100% - 20px) 50%,calc(100% - 14px) 50%;background-size:6px 6px;background-repeat:no-repeat;padding-right:38px}
+select{appearance:none;background-image:linear-gradient(45deg,transparent 50%,#5a5b61 50%),linear-gradient(135deg,#5a5b61 50%,transparent 50%);background-position:calc(100% - 20px) 50%,calc(100% - 14px) 50%;background-size:6px 6px;background-repeat:no-repeat;padding-right:38px}
 input:focus,select:focus,textarea:focus{border-color:var(--red-soft);box-shadow:0 0 0 3px rgba(229,32,39,.2)}
 .row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
 @media(max-width:520px){.row{grid-template-columns:1fr}}
 .chips{display:flex;flex-wrap:wrap;gap:8px}
 .chip{position:relative}
 .chip input{position:absolute;opacity:0;inset:0;width:100%;height:100%;cursor:pointer;margin:0}
-.chip span{display:inline-block;border:1px solid var(--line);background:#0a0a0b;border-radius:999px;padding:10px 16px;font-size:14px;color:var(--mute);transition:all .15s;user-select:none}
+.chip span{display:inline-block;border:1px solid var(--line);background:#fff;border-radius:999px;padding:10px 16px;font-size:14px;color:var(--mute);transition:all .15s;user-select:none}
 .chip input:checked + span{background:var(--red);border-color:var(--red);color:#fff;font-weight:600}
 .chip input:focus-visible + span{box-shadow:0 0 0 3px rgba(229,32,39,.35)}
 .err{color:var(--red-soft);font-size:13px;margin-top:6px;display:none}
@@ -70,13 +70,13 @@ input:focus,select:focus,textarea:focus{border-color:var(--red-soft);box-shadow:
 .count{font-size:12px;color:var(--mute);text-align:right;margin-top:4px}
 .hp{position:absolute;left:-9999px;opacity:0;height:0;overflow:hidden}
 .submit{margin-top:26px;width:100%;background:var(--red);color:#fff;border:0;border-radius:999px;padding:18px;font:inherit;font-size:17px;font-weight:600;cursor:pointer;transition:transform .1s, background .15s}
-.submit:hover{background:#c91a21}
+.submit:hover{background:#c4161d}
 .submit:active{transform:scale(.99)}
 .submit[disabled]{opacity:.6;cursor:wait}
 .fine{color:var(--mute);font-size:13px;text-align:center;margin-top:14px}
 .banner{display:none;margin-top:16px;border:1px solid var(--red-soft);border-radius:12px;padding:14px 16px;font-size:14px;color:var(--text);background:rgba(229,32,39,.1)}
 .done{display:none;text-align:center;padding:72px 0 120px}
-.done .tick{width:76px;height:76px;border-radius:50%;background:rgba(61,220,132,.12);border:2px solid var(--ok);margin:0 auto 24px;display:grid;place-items:center}
+.done .tick{width:76px;height:76px;border-radius:50%;background:rgba(29,122,70,.12);border:2px solid var(--ok);margin:0 auto 24px;display:grid;place-items:center}
 .done svg{width:36px;height:36px;stroke:var(--ok);fill:none;stroke-width:3;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:40;stroke-dashoffset:40;animation:draw .6s .15s forwards}
 @keyframes draw{to{stroke-dashoffset:0}}
 .done h2{font-family:"Instrument Serif",serif;font-weight:400;font-size:44px;line-height:1.05}
